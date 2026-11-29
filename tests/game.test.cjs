@@ -89,14 +89,21 @@ test("private roles never give impostors the secret word", () => {
   const round = engine.createRound(
     players,
     ["food"],
-    { ...rules, showHint: true, knowEachOther: true, impostorCount: 2 },
+    {
+      ...rules,
+      showHint: true,
+      oneWordHint: false,
+      knowEachOther: true,
+      impostorCount: 2,
+    },
     [],
   );
   for (const player of players) {
     const role = engine.getRole(round, player.id);
     if (round.impostorIds.includes(player.id)) {
       assert.equal(role.word, null);
-      assert.equal(role.hint, round.word.hint);
+      assert.equal(role.hint, round.impostorHints[player.id].en);
+      assert.equal(role.hintPhrase, round.word.hint);
       assert.equal(role.teammates.length, 1);
     } else {
       assert.equal(role.word, round.word.word);
@@ -117,7 +124,12 @@ test("disabled hints, category, and teammates remain hidden", () => {
   assert.deepEqual(role.teammates, []);
 });
 test("voting eliminates a suspect and resolves both victory conditions", () => {
-  const round = engine.createRound(players, ["food"], rules, []);
+  const round = engine.createRound(
+    players,
+    ["food"],
+    { ...rules, votingEnabled: true },
+    [],
+  );
   const caught = engine.eliminate(round, round.impostorIds[0]);
   assert.equal(caught.winner, "players");
   const innocent = round.players.filter(
@@ -137,7 +149,7 @@ test("saved state validation rejects malformed groups and restores safe defaults
   });
   assert.ok(state.groups.length > 0);
   assert.equal(state.settings.impostorCount, 1);
-  assert.equal(state.settings.showHint, false);
+  assert.equal(state.settings.showHint, true);
   assert.ok(state.selectedCategories.length > 0);
 });
 test("all 26 offline packs have unique IDs, words, and non-spoiling hints", () => {
@@ -310,7 +322,7 @@ test("majority rounds remain playable after a correct vote", () => {
   const round = engine.createRound(
     players.slice(0, 4),
     ["food"],
-    { ...rules, impostorCount: 3 },
+    { ...rules, impostorCount: 3, votingEnabled: true },
     [],
   );
   const next = engine.eliminate(round, round.impostorIds[0]);
@@ -362,7 +374,7 @@ test("Nepali mode translates the secret word, category, and hint without reveali
 test("new settings migrate from old saves and reject invalid values", () => {
   const old = engine.restoreState({ settings: rules });
   assert.equal(old.settings.randomMax, 2);
-  assert.equal(old.settings.oneWordHint, false);
+  assert.equal(old.settings.oneWordHint, true);
   assert.equal(old.settings.hintDifficulty, "medium");
   assert.equal(old.settings.nepaliMode, false);
   const saved = engine.restoreState({
@@ -539,12 +551,19 @@ test("Nepali descriptions are localized and voting can be disabled", () => {
 test("description and voting settings migrate and persist", () => {
   const old = engine.restoreState({ settings: rules }).settings;
   assert.equal(old.showDescription, false);
-  assert.equal(old.votingEnabled, true);
+  assert.equal(old.votingEnabled, false);
   const saved = engine.restoreState({
-    settings: { showDescription: true, votingEnabled: false },
+    settings: { showDescription: true, votingEnabled: true },
   }).settings;
   assert.equal(saved.showDescription, true);
-  assert.equal(saved.votingEnabled, false);
+  assert.equal(saved.votingEnabled, true);
+});
+test("default settings match expected initial rules", () => {
+  assert.equal(engine.defaultSettings.votingEnabled, false);
+  assert.equal(engine.defaultSettings.showHint, true);
+  assert.equal(engine.defaultSettings.oneWordHint, true);
+  assert.equal(engine.defaultSettings.showDescription, false);
+  assert.equal(engine.defaultSettings.showCategory, true);
 });
 test("all words include concrete bilingual descriptions without giving the answer", () => {
   for (const category of engine.categories)
@@ -556,4 +575,211 @@ test("all words include concrete bilingual descriptions without giving the answe
       );
       assert.ok(!word.descriptionNe.includes(word.wordNe), word.wordNe);
     }
+});
+
+test("word difficulty is saved separately from clue difficulty", () => {
+  assert.equal(
+    engine.restoreState({ settings: rules }).settings.wordDifficulty,
+    "easy",
+  );
+  for (const wordDifficulty of ["easy", "medium", "hard"]) {
+    const settings = engine.restoreState({
+      settings: { wordDifficulty, hintDifficulty: "hard" },
+    }).settings;
+    assert.equal(settings.wordDifficulty, wordDifficulty);
+    assert.equal(settings.hintDifficulty, "hard");
+  }
+  assert.equal(
+    engine.restoreState({ settings: { wordDifficulty: "unknown" } }).settings
+      .wordDifficulty,
+    "easy",
+  );
+});
+
+test("every selected pack respects word difficulty, including recent-word fallback", () => {
+  for (const category of engine.categories)
+    for (const wordDifficulty of ["easy", "medium", "hard"]) {
+      for (const random of [() => 0, () => 0.999]) {
+        const round = engine.createRound(
+          players,
+          [category.id],
+          { ...rules, wordDifficulty },
+          [],
+          random,
+        );
+        assert.equal(round.word.difficulty, wordDifficulty, category.id);
+        const exhausted = engine.createRound(
+          players,
+          [category.id],
+          { ...rules, wordDifficulty },
+          category.words.map((w) => w.word),
+          random,
+        );
+        assert.equal(exhausted.word.difficulty, wordDifficulty, category.id);
+      }
+    }
+});
+
+test("each imposter gets a different stable related word in both languages", () => {
+  for (const hintDifficulty of ["easy", "medium", "hard"])
+    for (const nepaliMode of [false, true])
+      for (const oneWordHint of [false, true]) {
+        const round = engine.createRound(
+          players,
+          ["food"],
+          {
+            ...rules,
+            showHint: true,
+            impostorCount: 3,
+            hintDifficulty,
+            nepaliMode,
+            oneWordHint,
+          },
+          [],
+          () => 0.4,
+        );
+        const hints = round.impostorIds.map(
+          (id) => engine.getRole(round, id).hint,
+        );
+        assert.equal(new Set(hints).size, 3);
+        for (const id of round.impostorIds) {
+          const role = engine.getRole(round, id);
+          assert.equal(role.hint.trim().split(/\s+/u).length, 1);
+          assert.equal(engine.getRole(round, id).hint, role.hint);
+          assert.equal(role.word, null);
+          assert.notEqual(
+            role.hint,
+            nepaliMode ? round.word.wordNe : round.word.word,
+          );
+          assert.equal(
+            role.hintPhrase,
+            oneWordHint
+              ? null
+              : nepaliMode
+                ? round.word.hintNe
+                : round.word.hint,
+          );
+        }
+      }
+});
+
+test("a room of twenty can give nineteen imposters distinct clues without changing the secret", () => {
+  const room = Array.from({ length: 20 }, (_, i) => ({
+    id: `large-${i}`,
+    name: `Guest ${i + 1}`,
+  }));
+  for (const nepaliMode of [false, true]) {
+    const round = engine.createRound(
+      room,
+      ["animals"],
+      {
+        ...rules,
+        showHint: true,
+        impostorCount: 19,
+        oneWordHint: true,
+        nepaliMode,
+        votingEnabled: true,
+      },
+      [],
+      () => 0.6,
+    );
+    const hints = round.impostorIds.map((id) => engine.getRole(round, id).hint);
+    assert.equal(new Set(hints).size, 19);
+    const innocent = round.players.find(
+      (p) => !round.impostorIds.includes(p.id),
+    );
+    assert.equal(
+      engine.getRole(round, innocent.id).word,
+      nepaliMode ? round.word.wordNe : round.word.word,
+    );
+    const voted = engine.eliminate(round, round.impostorIds[0]);
+    for (const id of round.impostorIds)
+      assert.equal(
+        engine.getRole(voted, id).hint,
+        engine.getRole(round, id).hint,
+      );
+  }
+});
+
+test("hiding hints also hides the extra phrase", () => {
+  const round = engine.createRound(
+    players,
+    ["food"],
+    { ...rules, showHint: false, oneWordHint: false },
+    [],
+    () => 0,
+  );
+  const role = engine.getRole(round, round.impostorIds[0]);
+  assert.equal(role.hint, null);
+  assert.equal(role.hintPhrase, null);
+});
+
+test("every word has difficulty and nineteen bilingual non-spoiling single-word associations", () => {
+  for (const category of engine.categories) {
+    for (const level of ["easy", "medium", "hard"])
+      assert.ok(
+        category.words.filter((w) => w.difficulty === level).length >= 2,
+        `${category.id}: ${level}`,
+      );
+    for (const word of category.words) {
+      assert.ok(
+        ["easy", "medium", "hard"].includes(word.difficulty),
+        word.word,
+      );
+      const allEn = [],
+        allNe = [];
+      for (const level of ["easy", "medium", "hard"]) {
+        const pool = word.cluePool[level];
+        assert.equal(pool.en.length, level === "easy" ? 7 : 6, word.word);
+        assert.equal(pool.en.length, pool.ne.length, word.word);
+        for (const clue of pool.en) {
+          assert.equal(
+            clue.trim().split(/\s+/u).length,
+            1,
+            `${word.word}: ${clue}`,
+          );
+          assert.ok(
+            !clue.toLowerCase().includes(word.word.toLowerCase()),
+            `${word.word}: ${clue}`,
+          );
+          allEn.push(clue.toLowerCase());
+        }
+        for (const clue of pool.ne) {
+          assert.equal(
+            clue.trim().split(/\s+/u).length,
+            1,
+            `${word.wordNe}: ${clue}`,
+          );
+          assert.match(clue, /[\u0900-\u097f]/u);
+          assert.ok(!clue.includes(word.wordNe), `${word.wordNe}: ${clue}`);
+          allNe.push(clue);
+        }
+      }
+      assert.equal(new Set(allEn).size, 19, word.word);
+      assert.equal(new Set(allNe).size, 19, word.wordNe);
+    }
+  }
+});
+
+test("small groups draw each imposter's word from the selected clue tier", () => {
+  for (const hintDifficulty of ["easy", "medium", "hard"]) {
+    const round = engine.createRound(
+      players,
+      ["food"],
+      { ...rules, showHint: true, impostorCount: 3, hintDifficulty },
+      [],
+      () => 0.3,
+    );
+    const pool = round.word.cluePool[hintDifficulty];
+    for (const id of round.impostorIds) {
+      const en = engine.getRole(round, id).hint;
+      const index = pool.en.indexOf(en);
+      assert.ok(index >= 0);
+      const translated = {
+        ...round,
+        settings: { ...round.settings, nepaliMode: true },
+      };
+      assert.equal(engine.getRole(translated, id).hint, pool.ne[index]);
+    }
+  }
 });

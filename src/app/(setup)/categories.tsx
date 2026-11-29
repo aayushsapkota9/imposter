@@ -24,7 +24,7 @@ export default function CategoriesScreen() {
         : [...prev.selectedCategories, id],
     }));
   return (
-    <Screen>
+    <Screen tab board>
       <View
         style={[s.row, { justifyContent: "space-between", marginBottom: 12 }]}
       >

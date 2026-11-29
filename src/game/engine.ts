@@ -3,6 +3,7 @@ import wordData from "../data/words.json";
 
 export type Player = { id: string; name: string };
 export type Group = { id: string; name: string; players: Player[] };
+export type Difficulty = "easy" | "medium" | "hard";
 export type Settings = {
   showCategory: boolean;
   showHint: boolean;
@@ -12,7 +13,8 @@ export type Settings = {
   showCount: boolean;
   randomMax: number;
   oneWordHint: boolean;
-  hintDifficulty: "easy" | "medium" | "hard";
+  hintDifficulty: Difficulty;
+  wordDifficulty: Difficulty;
   nepaliMode: boolean;
   appearance: Appearance;
   showDescription: boolean;
@@ -26,6 +28,7 @@ export type Category = {
   color: string;
   description: string;
   words: {
+    difficulty: Difficulty;
     word: string;
     wordNe: string;
     hint: string;
@@ -34,6 +37,7 @@ export type Category = {
     descriptionNe: string;
     hints: Record<Settings["hintDifficulty"], string>;
     hintsNe: Record<Settings["hintDifficulty"], string>;
+    cluePool: Record<Difficulty, { en: string[]; ne: string[] }>;
   }[];
 };
 export type SavedState = {
@@ -47,6 +51,7 @@ export type Round = {
   category: Category;
   word: Category["words"][number];
   impostorIds: string[];
+  impostorHints: Record<string, { en: string; ne: string }>;
   firstSpeakerId: string;
   settings: Settings;
   eliminatedIds: string[];
@@ -55,18 +60,19 @@ export type Round = {
 export const categories = wordData as Category[];
 export const defaultSettings: Settings = {
   showCategory: true,
-  showHint: false,
+  showHint: true,
   knowEachOther: false,
   neverFirst: true,
   impostorCount: 1,
   showCount: true,
   randomMax: 2,
-  oneWordHint: false,
+  oneWordHint: true,
   hintDifficulty: "medium",
+  wordDifficulty: "easy",
   nepaliMode: false,
   appearance: "system",
   showDescription: false,
-  votingEnabled: true,
+  votingEnabled: false,
 };
 export const defaultState: SavedState = {
   groups: [
@@ -114,14 +120,21 @@ export function createRound(
     new Set(players.map((p) => p.name.trim().toLowerCase())).size !==
       players.length
   )
-    throw new Error("Give every player a different, non-empty name in Groups.");
+    throw new Error("Each player needs a different name. Check Players.");
   settings = { ...defaultSettings, ...settings };
-  const packs = categories.filter((c) => selected.includes(c.id));
+  const packs = categories.filter(
+    (c) =>
+      selected.includes(c.id) &&
+      c.words.some((w) => w.difficulty === settings.wordDifficulty),
+  );
   if (!packs.length) throw new Error("Choose at least one category.");
   const pick = <T>(items: T[]): T => items[Math.floor(random() * items.length)];
   const category = pick(packs);
-  const unseen = category.words.filter((w) => !recent.includes(w.word));
-  const word = pick(unseen.length ? unseen : category.words);
+  const eligible = category.words.filter(
+    (w) => w.difficulty === settings.wordDifficulty,
+  );
+  const unseen = eligible.filter((w) => !recent.includes(w.word));
+  const word = pick(unseen.length ? unseen : eligible);
   const limit = maxImpostors(players.length);
   const count =
     settings.impostorCount === "random"
@@ -134,6 +147,32 @@ export function createRound(
     [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
   }
   const impostorIds = shuffled.slice(0, count).map((p) => p.id);
+  const levels: Difficulty[] = [
+    settings.hintDifficulty,
+    ...(["easy", "medium", "hard"] as const).filter(
+      (level) => level !== settings.hintDifficulty,
+    ),
+  ];
+  const clues = levels.flatMap((level) => {
+    const pool = word.cluePool[level];
+    const pairs = pool.en.map((en, index) => ({ en, ne: pool.ne[index] }));
+    for (let i = pairs.length - 1; i > 0; i--) {
+      const j = Math.floor(random() * (i + 1));
+      [pairs[i], pairs[j]] = [pairs[j], pairs[i]];
+    }
+    return pairs;
+  });
+  if (
+    clues.length < count ||
+    new Set(clues.map((c) => c.en.toLowerCase())).size !== clues.length ||
+    new Set(clues.map((c) => c.ne)).size !== clues.length
+  )
+    throw new Error(
+      "This word needs more different clues before it can be played.",
+    );
+  const impostorHints = Object.fromEntries(
+    impostorIds.map((id, index) => [id, { ...clues[index] }]),
+  );
   const speakers = settings.neverFirst
     ? players.filter((p) => !impostorIds.includes(p.id))
     : players;
@@ -142,6 +181,7 @@ export function createRound(
     category,
     word,
     impostorIds,
+    impostorHints,
     firstSpeakerId: pick(speakers).id,
     settings: { ...settings },
     eliminatedIds: [],
@@ -156,17 +196,9 @@ export function getRoundText(round: Round) {
       : round.category.name,
   };
 }
-export function getHint(round: Round): string {
-  const { hintDifficulty, oneWordHint, nepaliMode } = round.settings;
-  const short = (nepaliMode ? round.word.hintsNe : round.word.hints)[
-    hintDifficulty
-  ];
-  if (oneWordHint) return short;
-  if (hintDifficulty === "medium")
-    return nepaliMode ? round.word.hintNe : round.word.hint;
-  return nepaliMode
-    ? `“${short}” सम्झनुहोस्।`
-    : `Think about “${short.toLowerCase()}”.`;
+export function getHint(round: Round, playerId = round.impostorIds[0]): string {
+  const clue = round.impostorHints[playerId];
+  return round.settings.nepaliMode ? clue.ne : clue.en;
 }
 export function getRole(round: Round, playerId: string) {
   const isImpostor = round.impostorIds.includes(playerId);
@@ -174,7 +206,14 @@ export function getRole(round: Round, playerId: string) {
     isImpostor,
     word: isImpostor ? null : getRoundText(round).word,
     category: round.settings.showCategory ? getRoundText(round).category : null,
-    hint: isImpostor && round.settings.showHint ? getHint(round) : null,
+    hint:
+      isImpostor && round.settings.showHint ? getHint(round, playerId) : null,
+    hintPhrase:
+      isImpostor && round.settings.showHint && !round.settings.oneWordHint
+        ? round.settings.nepaliMode
+          ? round.word.hintNe
+          : round.word.hint
+        : null,
     categoryIcon: round.settings.showCategory ? round.category.icon : null,
     description:
       isImpostor && round.settings.showDescription
@@ -268,6 +307,13 @@ export function restoreState(value: unknown): SavedState {
   const difficulty = data.settings?.hintDifficulty;
   if (difficulty === "easy" || difficulty === "medium" || difficulty === "hard")
     settings.hintDifficulty = difficulty;
+  const wordDifficulty = data.settings?.wordDifficulty;
+  if (
+    wordDifficulty === "easy" ||
+    wordDifficulty === "medium" ||
+    wordDifficulty === "hard"
+  )
+    settings.wordDifficulty = wordDifficulty;
   const appearance = data.settings?.appearance;
   if (
     appearance === "light" ||

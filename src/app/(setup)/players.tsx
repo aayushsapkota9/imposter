@@ -43,7 +43,7 @@ export default function PlayersScreen() {
     setNewGroup(false);
   };
   return (
-    <Screen scrollEnabled={!dragging}>
+    <Screen tab board scrollEnabled={!dragging}>
       <View
         style={[s.row, { justifyContent: "space-between", marginBottom: 14 }]}
       >

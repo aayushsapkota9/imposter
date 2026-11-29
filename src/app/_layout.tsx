@@ -22,6 +22,7 @@ function Navigation() {
           headerShown: false,
           contentStyle: { backgroundColor: C.bg },
           animation: "fade",
+          animationDuration: 140,
         }}
       />
     </GestureHandlerRootView>

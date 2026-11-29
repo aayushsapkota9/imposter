@@ -213,7 +213,7 @@ export default function SettingsScreen() {
     setState((prev) => ({ ...prev, settings: { ...prev.settings, ...patch } }));
   const toggle = (key: ToggleKey) => update({ [key]: !settings[key] });
   return (
-    <Screen>
+    <Screen tab board>
       <T accessibilityRole="header" style={[s.pageTitle, { marginBottom: 15 }]}>
         Game rules
       </T>
@@ -231,6 +231,35 @@ export default function SettingsScreen() {
           />
         ))}
       </View>
+      <T style={{ fontFamily: "DMMedium", fontSize: 16, marginBottom: 9 }}>
+        Word difficulty
+      </T>
+      <View style={[s.row, { gap: 7 }]}>
+        {(["easy", "medium", "hard"] as const).map((level) => (
+          <Choice
+            key={level}
+            label={level[0].toUpperCase() + level.slice(1)}
+            accessibilityLabel={`${level} words`}
+            selected={settings.wordDifficulty === level}
+            onPress={() => update({ wordDifficulty: level })}
+          />
+        ))}
+      </View>
+      <T
+        style={{
+          color: C.muted,
+          fontSize: 13,
+          lineHeight: 20,
+          marginTop: 8,
+          marginBottom: 22,
+        }}
+      >
+        {settings.wordDifficulty === "easy"
+          ? "Everyday words · B1–B2"
+          : settings.wordDifficulty === "medium"
+            ? "A bigger challenge · C1"
+            : "For word lovers · C2"}
+      </T>
       <View
         style={[s.row, { justifyContent: "space-between", marginBottom: 10 }]}
       >
@@ -294,6 +323,7 @@ export default function SettingsScreen() {
         />
         <Toggle
           label="Show hints to imposters"
+          detail="Each imposter gets a different clue word."
           icon="bulb"
           value={settings.showHint}
           onChange={() => toggle("showHint")}

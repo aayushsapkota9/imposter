@@ -21,8 +21,8 @@ Open the project in a compatible Expo Go app or a development build. Use `npm ru
 
 ## Included
 
-- 26 unique categories and 312 word/hint pairs, including Nepal and Chitwan/Gaindakot.
-- Optional Voting mode (or first speaker → reveal → next round), category name/icon visibility, optional descriptions, optional one-word hints, Easy/Medium/Hard hint difficulty, Nepali words and hints, teammate visibility, an innocent first speaker, count visibility, fixed counts up to all but one player, and random counts with a chosen maximum.
+- 26 categories and 312 bilingual words, including Nepal and Chitwan/Gaindakot. Each word has 19 related clue words in English and Nepali.
+- Optional Voting mode (or first speaker → reveal → next round), category name/icon visibility, optional descriptions, optional one-word hints, separate Easy/Medium/Hard word and clue difficulty, Nepali words and hints, teammate visibility, an innocent first speaker, count visibility, fixed counts up to all but one player, and random counts with a chosen maximum.
 - Multiple saved groups with up to 20 players each; order, settings, and category selection persist locally with AsyncStorage.
 - Animated private cards with swipe gestures and button alternatives. Private cards hide when the app goes into the background. Active rounds are intentionally kept in memory.
 - Multiple-imposter voting, continued clue rounds, early reveal, results, and replay.
@@ -30,22 +30,19 @@ Open the project in a compatible Expo Go app or a development build. Use `npm ru
 
 ## Word packs
 
-Edit `src/data/words.json`. Each category has a unique `id`, a `name`, a `nameNe`, an `icon`, a `color`, a `description`, and a `words` array:
+Edit `src/data/words.json`. Each category keeps a stable ID and contains 12 words: six easy, four medium, and two hard. Word difficulty is saved separately from clue difficulty. English difficulty follows a broad B1/B2 → C1 → C2 progression; these are editorial groupings, not certified CEFR ratings. Movie titles, brands, people, countries, and local places are grouped by familiarity rather than language level.
 
-```json
-{
-  "word": "Momo",
-  "wordNe": "मोमो",
-  "hint": "A steamed little parcel",
-  "hintNe": "बाफमा पकाइने परिकार",
-  "description": "Small filled dumplings cooked with steam.",
-  "descriptionNe": "भित्र पुरण राखेर बाफमा पकाइने सानो परिकार।",
-  "hints": { "easy": "Dumpling", "medium": "Steamed", "hard": "Filling" },
-  "hintsNe": { "easy": "डम्प्लिङ", "medium": "बाफ", "hard": "पुरण" }
-}
-```
+Each word stores:
 
-Hints are shown only to imposters when enabled. Optional `description` and `descriptionNe` sentences provide a clearer clue without naming the answer. Other imposters appear directly in the open card when enabled. Avoid placing the answer in its hint. Previously used words are avoided during a session until the selected pack is exhausted.
+- `word`, `wordNe`, and `difficulty` for the secret and its Nepali translation.
+- `hint` / `hintNe`: a short extra clue phrase, shown when One-word hint is off.
+- `description` / `descriptionNe`: a separate optional explanation.
+- `cluePool`: easy, medium, and hard pools, each containing aligned `en` and `ne` arrays. The pool sizes are 7, 6, and 6; each word has 19 distinct single-word associations per language.
+- `hints` / `hintsNe`: the first association in each tier, retained as concise editorial reference values.
+
+When hints are enabled, each imposter receives a different related word. For example, the group can see **Chicken** while two imposters see **Egg** and **Protein**. These assignments are shuffled once at round creation and stay the same through passing, voting, and language display. Innocent players always share the same secret. The selected clue tier is used first; rooms with more imposters than that tier contains draw from the other tiers so clues never repeat, even with 19 imposters.
+
+Nepali clue arrays must preserve the same meaning and index as their English counterparts. Borrowed words and proper names use familiar Nepali spellings. Avoid fabricated compounds, dictionary-style giveaways, or the full answer anywhere in clues or descriptions. Previously used words are avoided within the selected word difficulty until its pool is exhausted. Other imposters appear directly in the open card when enabled.
 
 ## Code
 

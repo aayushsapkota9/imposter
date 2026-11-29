@@ -20,7 +20,7 @@ export function GameBackdrop() {
         style={[StyleSheet.absoluteFill, { opacity: dark ? 0.18 : 0.1 }]}
         contentFit="cover"
         contentPosition="bottom"
-        transition={180}
+        transition={0}
         priority="high"
         accessible={false}
       />

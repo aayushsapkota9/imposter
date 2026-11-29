@@ -9,7 +9,7 @@ import {
   ViewStyle,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { Href, router, usePathname } from "expo-router";
+import { Href, router } from "expo-router";
 import { Icon } from "./icons";
 import { useGame } from "@/game/store";
 import { useGameTheme } from "./theme";
@@ -221,7 +221,7 @@ export function Avatar({
     </View>
   );
 }
-function GameDock() {
+export function GameDock() {
   const { C, s } = useGameTheme();
   const { group, state, startRound } = useGame();
   const [error, setError] = useState("");
@@ -278,90 +278,130 @@ function GameDock() {
     </View>
   );
 }
+export function SetupHeader({
+  activeRoute = "index",
+  onSelectTab,
+}: {
+  activeRoute?: string;
+  onSelectTab?: (routeName: string) => void;
+}) {
+  const { C, s } = useGameTheme();
+  const { group, state } = useGame();
+  const tabs = [
+    { name: "index", path: "/", label: "Lobby", count: undefined },
+    {
+      name: "players",
+      path: "/players",
+      label: "Players",
+      count: group.players.length,
+    },
+    {
+      name: "categories",
+      path: "/categories",
+      label: "Packs",
+      count: state.selectedCategories.length,
+    },
+    { name: "settings", path: "/settings", label: "Rules", count: undefined },
+  ];
+  return (
+    <View style={s.setupHeader}>
+      <View style={[s.row, { justifyContent: "space-between" }]}>
+        <T style={{ fontFamily: "DMBold", fontSize: 17 }}>Game setup</T>
+        <IconButton
+          icon="help"
+          label="How to play"
+          color={C.muted}
+          onPress={() => router.push("/how-to-play")}
+        />
+      </View>
+      <View accessibilityRole="tablist" style={s.setupTabs}>
+        {tabs.map((item) => {
+          const active = activeRoute === item.name;
+          return (
+            <Pressable
+              key={item.path}
+              accessibilityRole="tab"
+              accessibilityLabel={item.label}
+              aria-selected={active}
+              onPress={() =>
+                onSelectTab
+                  ? onSelectTab(item.name)
+                  : router.navigate(item.path as Href)
+              }
+              style={({ pressed }) => [
+                s.setupTab,
+                active && s.activeTab,
+                pressed && !active && { opacity: 0.7 },
+              ]}
+            >
+              <T
+                style={{
+                  fontFamily: active ? "DMBold" : "DMMedium",
+                  fontSize: 15,
+                  color: active ? C.selectionInk : C.muted,
+                }}
+              >
+                {item.label}
+              </T>
+              {item.count !== undefined && (
+                <T
+                  style={{
+                    fontSize: 12,
+                    lineHeight: 20,
+                    color: active ? C.selectionInk : C.muted,
+                  }}
+                >
+                  {item.count}
+                </T>
+              )}
+            </Pressable>
+          );
+        })}
+      </View>
+    </View>
+  );
+}
 export function Screen({
   children,
   footer,
   scrollEnabled = true,
   game = false,
   staticContent = false,
+  tab = false,
+  board = false,
 }: {
   children: React.ReactNode;
   footer?: React.ReactNode;
   scrollEnabled?: boolean;
   game?: boolean;
   staticContent?: boolean;
+  tab?: boolean;
+  board?: boolean;
 }) {
   const { C, s } = useGameTheme();
-  const pathname = usePathname();
-  const { ready, storageError, retryStorage, group, state } = useGame();
-  const setup = !game && pathname !== "/how-to-play";
+  const { ready, storageError, retryStorage } = useGame();
+  if (tab) {
+    return (
+      <ScrollView
+        scrollEnabled={scrollEnabled}
+        keyboardShouldPersistTaps="handled"
+        showsVerticalScrollIndicator={false}
+        contentContainerStyle={s.content}
+      >
+        {storageError && (
+          <Notice text={storageError} onRetry={retryStorage} />
+        )}
+        {board ? <View style={s.board}>{children}</View> : children}
+      </ScrollView>
+    );
+  }
+  const setup = !game;
   return (
     <View style={{ flex: 1, backgroundColor: C.bg }}>
       <GameBackdrop />
       <SafeAreaView style={s.safe} edges={["top", "left", "right"]}>
         <View style={s.shell}>
-          {setup && (
-            <View style={s.setupHeader}>
-              <View style={[s.row, { justifyContent: "space-between" }]}>
-                <T style={{ fontFamily: "DMBold", fontSize: 17 }}>Game setup</T>
-                <IconButton
-                  icon="help"
-                  label="How to play"
-                  color={C.muted}
-                  onPress={() => router.push("/how-to-play")}
-                />
-              </View>
-              <View accessibilityRole="tablist" style={s.setupTabs}>
-                {[
-                  { path: "/", label: "Lobby", count: undefined },
-                  {
-                    path: "/players",
-                    label: "Players",
-                    count: group.players.length,
-                  },
-                  {
-                    path: "/categories",
-                    label: "Packs",
-                    count: state.selectedCategories.length,
-                  },
-                  { path: "/settings", label: "Rules", count: undefined },
-                ].map((item) => (
-                  <Pressable
-                    key={item.path}
-                    accessibilityRole="tab"
-                    accessibilityLabel={item.label}
-                    aria-selected={pathname === item.path}
-                    onPress={() => router.navigate(item.path as Href)}
-                    style={[s.setupTab, pathname === item.path && s.activeTab]}
-                  >
-                    <T
-                      style={{
-                        fontFamily:
-                          pathname === item.path ? "DMBold" : "DMMedium",
-                        fontSize: 15,
-                        color:
-                          pathname === item.path ? C.selectionInk : C.muted,
-                      }}
-                    >
-                      {item.label}
-                    </T>
-                    {item.count !== undefined && (
-                      <T
-                        style={{
-                          fontSize: 12,
-                          lineHeight: 20,
-                          color:
-                            pathname === item.path ? C.selectionInk : C.muted,
-                        }}
-                      >
-                        {item.count}
-                      </T>
-                    )}
-                  </Pressable>
-                ))}
-              </View>
-            </View>
-          )}
+          {setup && <SetupHeader />}
           {ready ? (
             staticContent ? (
               <View style={[s.content, { flex: 1, paddingTop: 8 }]}>
@@ -380,11 +420,7 @@ export function Screen({
                 {storageError && (
                   <Notice text={storageError} onRetry={retryStorage} />
                 )}
-                {pathname === "/" ? (
-                  children
-                ) : (
-                  <View style={s.board}>{children}</View>
-                )}
+                {board ? <View style={s.board}>{children}</View> : children}
               </ScrollView>
             )
           ) : (

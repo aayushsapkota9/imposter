@@ -8,7 +8,8 @@
     "scheme": "imposter",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/brand/icon.png"
+      "icon": "./assets/brand/icon.png",
+      "bundleIdentifier": "com.anonymous.imposter"
     },
     "android": {
       "adaptiveIcon": {

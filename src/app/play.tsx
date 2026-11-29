@@ -5,6 +5,7 @@ import {
   Animated,
   AppState,
   BackHandler,
+  Easing,
   Platform,
   Pressable,
   StyleSheet,
@@ -88,7 +89,8 @@ export default function PlayScreen() {
     busy.current = true;
     Animated.timing(translation, {
       toValue: -650,
-      duration: 240,
+      duration: 150,
+      easing: Easing.out(Easing.cubic),
       useNativeDriver: Platform.OS !== "web",
     }).start(({ finished }) => {
       if (!finished) {
@@ -106,6 +108,8 @@ export default function PlayScreen() {
   const resetPosition = () =>
     Animated.spring(translation, {
       toValue: 0,
+      speed: 24,
+      bounciness: 6,
       useNativeDriver: Platform.OS !== "web",
     }).start();
   const swipe = usePanGesture({
@@ -363,21 +367,14 @@ export default function PlayScreen() {
                         }}
                       >
                         {role.isImpostor
-                          ? "You are the imposter"
-                          : "You have the word"}
+                          ? "You're the imposter"
+                          : "You know the word"}
                       </T>
                     </View>
                     {(!role.isImpostor || role.hint) && (
                       <View
                         style={{ alignItems: "center", gap: 7, width: "100%" }}
                       >
-                        {role.isImpostor && (
-                          <T style={{ color: C.muted, fontSize: 16 }}>
-                            {round.settings.oneWordHint
-                              ? "One-word hint"
-                              : "Your hint"}
-                          </T>
-                        )}
                         <T
                           style={{
                             color: cardInk,
@@ -390,6 +387,18 @@ export default function PlayScreen() {
                         >
                           {role.isImpostor ? role.hint : role.word}
                         </T>
+                        {role.hintPhrase && (
+                          <T
+                            style={{
+                              color: cardMuted,
+                              fontSize: 18,
+                              lineHeight: 26,
+                              textAlign: "center",
+                            }}
+                          >
+                            {role.hintPhrase}
+                          </T>
+                        )}
                       </View>
                     )}
                     {role.category && (

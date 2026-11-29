@@ -11,17 +11,14 @@ export default function HowToPlay() {
     >
       <Heading title="How to play" subtitle="3–20 players · One phone" />
       {[
-        [
-          "Pass",
-          "Follow the saved player order. Look only when your name appears.",
-        ],
+        ["Pass", "Pass the phone in player order. Your name? Your turn."],
         [
           "Reveal",
-          "Swipe up to see your card. It stays open until you tap Pass. Imposters do not get the word.",
+          "Swipe up for your card, then pass it on. Everyone gets the secret word except the imposters. With hints on, each imposter gets a different related word.",
         ],
         [
           "Clue",
-          "Starting with the announced player, give one subtle clue each. Don’t say the word.",
+          "The starting player goes first. Give one clue each, but keep the secret word to yourself.",
         ],
         [
           "Vote",

@@ -22,7 +22,7 @@ export default function HomeScreen() {
           maxImpostors(group.players.length),
         );
   return (
-    <Screen>
+    <Screen tab>
       <View style={h.identity}>
         <View style={h.heroStage}>
           <View
@@ -143,7 +143,7 @@ export default function HomeScreen() {
                 {state.settings.showCount
                   ? `${count} imposter${typeof count === "number" && count === 1 ? "" : "s"}`
                   : "Hidden imposter count"}{" "}
-                · Hints{" "}
+                · {state.settings.wordDifficulty} words · Hints{" "}
                 {state.settings.showHint
                   ? state.settings.hintDifficulty
                   : "off"}
