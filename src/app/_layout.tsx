@@ -1,18 +1,60 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from 'expo-router';
-import * as SplashScreen from 'expo-splash-screen';
-import { useColorScheme } from 'react-native';
+import { GestureHandlerRootView } from "react-native-gesture-handler";
+import { Stack } from "expo-router";
+import { StatusBar } from "expo-status-bar";
+import { useFonts } from "expo-font";
+import { DMSans_400Regular } from "@expo-google-fonts/dm-sans/400Regular";
+import { DMSans_500Medium } from "@expo-google-fonts/dm-sans/500Medium";
+import { DMSans_700Bold } from "@expo-google-fonts/dm-sans/700Bold";
+import { SafeAreaProvider } from "react-native-safe-area-context";
+import { GameProvider } from "@/game/store";
+import { GameThemeProvider, useGameTheme } from "@/components/game/theme";
+import { palettes } from "@/game/appearance";
+import { ActivityIndicator, useColorScheme, View } from "react-native";
 
-import { AnimatedSplashOverlay } from '@/components/animated-icon';
-import AppTabs from '@/components/app-tabs';
-
-SplashScreen.preventAutoHideAsync();
-
-export default function TabLayout() {
-  const colorScheme = useColorScheme();
+function Navigation() {
+  const { C, dark } = useGameTheme();
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <AnimatedSplashOverlay />
-      <AppTabs />
-    </ThemeProvider>
+    <GestureHandlerRootView style={{ flex: 1, backgroundColor: C.bg }}>
+      <StatusBar style={dark ? "light" : "dark"} />
+      <Stack
+        screenOptions={{
+          title: "Imposter",
+          headerShown: false,
+          contentStyle: { backgroundColor: C.bg },
+          animation: "fade",
+        }}
+      />
+    </GestureHandlerRootView>
+  );
+}
+export default function RootLayout() {
+  const system = useColorScheme();
+  const C = palettes[system === "dark" ? "dark" : "light"];
+  const [loaded, error] = useFonts({
+    DM: DMSans_400Regular,
+    DMMedium: DMSans_500Medium,
+    DMBold: DMSans_700Bold,
+  });
+  if (!loaded && !error)
+    return (
+      <View
+        style={{
+          flex: 1,
+          alignItems: "center",
+          justifyContent: "center",
+          backgroundColor: C.bg,
+        }}
+      >
+        <ActivityIndicator color={C.red} />
+      </View>
+    );
+  return (
+    <SafeAreaProvider>
+      <GameProvider>
+        <GameThemeProvider>
+          <Navigation />
+        </GameThemeProvider>
+      </GameProvider>
+    </SafeAreaProvider>
   );
 }

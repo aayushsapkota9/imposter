@@ -1,0 +1,5878 @@
+[
+  {
+    "id": "animals",
+    "name": "Animals",
+    "icon": "paw",
+    "color": "#E7EEDC",
+    "description": "The wild side of the party.",
+    "words": [
+      {
+        "word": "Elephant",
+        "hint": "An unforgettable memory",
+        "wordNe": "हात्ती",
+        "hints": {
+          "easy": "Trunk",
+          "medium": "Tusks",
+          "hard": "Safari"
+        },
+        "hintsNe": {
+          "easy": "सुँड",
+          "medium": "दाह्रा",
+          "hard": "जङ्गल"
+        },
+        "hintNe": "कहिल्यै नबिर्सने सम्झना",
+        "description": "A large animal with a long trunk and tusks.",
+        "descriptionNe": "लामो सुँड र दाह्रा भएको ठूलो जनावर।"
+      },
+      {
+        "word": "Tiger",
+        "hint": "Striped hunter",
+        "wordNe": "बाघ",
+        "hints": {
+          "easy": "Stripes",
+          "medium": "Claws",
+          "hard": "Jungle"
+        },
+        "hintsNe": {
+          "easy": "धर्का",
+          "medium": "नङ्ग्रा",
+          "hard": "जङ्गल"
+        },
+        "hintNe": "धर्के सिकारी",
+        "description": "A large wild cat with orange fur and black stripes.",
+        "descriptionNe": "सुन्तला रङको भुत्ला र कालो धर्का भएको ठूलो जङ्गली बिरालो।"
+      },
+      {
+        "word": "Penguin",
+        "hint": "Dressed for cold weather",
+        "wordNe": "पेन्गुइन",
+        "hints": {
+          "easy": "Waddle",
+          "medium": "Ice",
+          "hard": "Colony"
+        },
+        "hintsNe": {
+          "easy": "लरखर",
+          "medium": "हिउँ",
+          "hard": "बथान"
+        },
+        "hintNe": "जाडोका लागि तयार",
+        "description": "A black and white bird that waddles and swims in cold seas.",
+        "descriptionNe": "चिसो समुद्रमा पौडिने र लरखर हिँड्ने कालोसेतो चरा।"
+      },
+      {
+        "word": "Giraffe",
+        "hint": "A very high viewpoint",
+        "wordNe": "जिराफ",
+        "hints": {
+          "easy": "Neck",
+          "medium": "Spots",
+          "hard": "Savanna"
+        },
+        "hintsNe": {
+          "easy": "घाँटी",
+          "medium": "थोप्ला",
+          "hard": "घाँसेमैदान"
+        },
+        "hintNe": "धेरै माथिबाट देखिने दृश्य",
+        "description": "A spotted animal with a very long neck that eats leaves.",
+        "descriptionNe": "पात खाने धेरै लामो घाँटी भएको थोप्ले जनावर।"
+      },
+      {
+        "word": "Dolphin",
+        "hint": "An ocean acrobat",
+        "wordNe": "डल्फिन",
+        "hints": {
+          "easy": "Flippers",
+          "medium": "Clicks",
+          "hard": "Ocean"
+        },
+        "hintsNe": {
+          "easy": "पखेटा",
+          "medium": "आवाज",
+          "hard": "समुद्र"
+        },
+        "hintNe": "समुद्रको कलाबाज",
+        "description": "A clever sea animal that jumps above waves and makes clicking sounds.",
+        "descriptionNe": "छालमाथि उफ्रने र आवाज निकाल्ने चलाख समुद्री जनावर।"
+      },
+      {
+        "word": "Kangaroo",
+        "hint": "A built-in baby carrier",
+        "wordNe": "कङ्गारु",
+        "hints": {
+          "easy": "Pouch",
+          "medium": "Hopping",
+          "hard": "Australia"
+        },
+        "hintsNe": {
+          "easy": "थैली",
+          "medium": "उफ्राइ",
+          "hard": "अस्ट्रेलिया"
+        },
+        "hintNe": "बच्चा बोक्ने आफ्नै थैली",
+        "description": "An Australian animal that hops and carries its baby in a pouch.",
+        "descriptionNe": "उफ्रेर हिँड्ने र थैलीमा बच्चा बोक्ने अस्ट्रेलियाली जनावर।"
+      },
+      {
+        "word": "Owl",
+        "hint": "A night watcher",
+        "wordNe": "लाटोकोसेरो",
+        "hints": {
+          "easy": "Hoot",
+          "medium": "Night",
+          "hard": "Forest"
+        },
+        "hintsNe": {
+          "easy": "हुहु",
+          "medium": "रात",
+          "hard": "वन"
+        },
+        "hintNe": "रातको पहरेदार",
+        "description": "A bird with large eyes that hunts at night and hoots.",
+        "descriptionNe": "ठूला आँखा भएको राति सिकार गर्ने हुहु कराउने चरा।"
+      },
+      {
+        "word": "Octopus",
+        "hint": "Many helping hands",
+        "wordNe": "अक्टोपस",
+        "hints": {
+          "easy": "Tentacles",
+          "medium": "Ink",
+          "hard": "Sea"
+        },
+        "hintsNe": {
+          "easy": "भुजा",
+          "medium": "मसी",
+          "hard": "समुद्र"
+        },
+        "hintNe": "धेरै सहयोगी हात",
+        "description": "A sea animal with eight arms that can release ink.",
+        "descriptionNe": "आठ भुजा भएको मसी निकाल्न सक्ने समुद्री जनावर।"
+      },
+      {
+        "word": "Panda",
+        "hint": "A bamboo enthusiast",
+        "wordNe": "पान्डा",
+        "hints": {
+          "easy": "Bamboo",
+          "medium": "Patches",
+          "hard": "China"
+        },
+        "hintsNe": {
+          "easy": "बाँस",
+          "medium": "टाटा",
+          "hard": "चीन"
+        },
+        "hintNe": "बाँस मन पराउने जनावर",
+        "description": "A black and white bear that mainly eats bamboo.",
+        "descriptionNe": "मुख्य रूपमा बाँस खाने कालोसेतो भालु।"
+      },
+      {
+        "word": "Crocodile",
+        "hint": "A patient river predator",
+        "wordNe": "गोही",
+        "hints": {
+          "easy": "Jaws",
+          "medium": "Scales",
+          "hard": "River"
+        },
+        "hintsNe": {
+          "easy": "बङ्गारा",
+          "medium": "कत्ला",
+          "hard": "नदी"
+        },
+        "hintNe": "नदीको धैर्यवान् सिकारी",
+        "description": "A large scaly reptile with strong jaws that waits in rivers.",
+        "descriptionNe": "नदीमा पर्खेर बस्ने बलिया बङ्गारा र कत्ला भएको ठूलो घस्रने जीव।"
+      },
+      {
+        "word": "Butterfly",
+        "hint": "A colorful transformation",
+        "wordNe": "पुतली",
+        "hints": {
+          "easy": "Wings",
+          "medium": "Cocoon",
+          "hard": "Garden"
+        },
+        "hintsNe": {
+          "easy": "पखेटा",
+          "medium": "कोकुन",
+          "hard": "बगैँचा"
+        },
+        "hintNe": "रङ्गीन रूपान्तरण",
+        "description": "A colorful winged insect that grows from a caterpillar.",
+        "descriptionNe": "झुसिलकीराबाट बन्ने रङ्गीन पखेटा भएको कीरा।"
+      },
+      {
+        "word": "Turtle",
+        "hint": "A home on the move",
+        "wordNe": "कछुवा",
+        "hints": {
+          "easy": "Shell",
+          "medium": "Slow",
+          "hard": "Pond"
+        },
+        "hintsNe": {
+          "easy": "खबटा",
+          "medium": "सुस्त",
+          "hard": "पोखरी"
+        },
+        "hintNe": "आफ्नै घर बोकेर हिँड्ने",
+        "description": "A slow animal that carries a hard shell on its back.",
+        "descriptionNe": "ढाडमा कडा खबटा बोकेर बिस्तारै हिँड्ने जनावर।"
+      }
+    ],
+    "nameNe": "जनावरहरू"
+  },
+  {
+    "id": "food",
+    "name": "Food",
+    "icon": "pizza",
+    "color": "#F8E4CF",
+    "description": "A deliciously suspicious round.",
+    "words": [
+      {
+        "word": "Pizza",
+        "hint": "A slice of comfort",
+        "wordNe": "पिज्जा",
+        "hints": {
+          "easy": "Cheese",
+          "medium": "Slice",
+          "hard": "Oven"
+        },
+        "hintsNe": {
+          "easy": "चिज",
+          "medium": "टुक्रा",
+          "hard": "भट्टी"
+        },
+        "hintNe": "टुक्रा पारेर खाने मिठो परिकार",
+        "description": "A round baked dish with sauce, cheese, and toppings.",
+        "descriptionNe": "सस, चिज र अरू सामग्री राखेर भट्टीमा पकाइने गोलो परिकार।"
+      },
+      {
+        "word": "Momo",
+        "hint": "A steamed little parcel",
+        "wordNe": "मःमः",
+        "hints": {
+          "easy": "Dumpling",
+          "medium": "Steam",
+          "hard": "Filling"
+        },
+        "hintsNe": {
+          "easy": "डल्लो",
+          "medium": "बाफ",
+          "hard": "पुरण"
+        },
+        "hintNe": "बाफमा पकाएको सानो पोको",
+        "description": "Small dough parcels filled with meat or vegetables and usually steamed.",
+        "descriptionNe": "मासु वा तरकारी भरेर प्रायः बाफमा पकाइने पीठोका साना पोका।"
+      },
+      {
+        "word": "Sushi",
+        "hint": "A carefully rolled bite",
+        "wordNe": "सुसी",
+        "hints": {
+          "easy": "Seaweed",
+          "medium": "Rice",
+          "hard": "Japan"
+        },
+        "hintsNe": {
+          "easy": "लेउ",
+          "medium": "चामल",
+          "hard": "जापान"
+        },
+        "hintNe": "बेरिएको सानो गाँस",
+        "description": "Japanese bites made with rice, often wrapped in seaweed.",
+        "descriptionNe": "चामलबाट बनाइने र प्रायः समुद्री लेउले बेरिने जापानी परिकार।"
+      },
+      {
+        "word": "Burger",
+        "hint": "Layers between two halves",
+        "wordNe": "बर्गर",
+        "hints": {
+          "easy": "Bun",
+          "medium": "Patty",
+          "hard": "Grill"
+        },
+        "hintsNe": {
+          "easy": "पाउरोटी",
+          "medium": "टिकिया",
+          "hard": "सेकाइ"
+        },
+        "hintNe": "दुई भागबीच धेरै तह",
+        "description": "A patty and vegetables served between two halves of a bun.",
+        "descriptionNe": "पाउरोटीको दुई भागबीच टिकिया र तरकारी राखिने परिकार।"
+      },
+      {
+        "word": "Ice cream",
+        "hint": "A melting treat",
+        "wordNe": "आइसक्रिम",
+        "hints": {
+          "easy": "Cone",
+          "medium": "Frozen",
+          "hard": "Dessert"
+        },
+        "hintsNe": {
+          "easy": "कोन",
+          "medium": "चिसो",
+          "hard": "मिठाई"
+        },
+        "hintNe": "पग्लिने मिठाई",
+        "description": "A cold sweet treat served in scoops or a cone.",
+        "descriptionNe": "चम्चाले झिकेर वा कोनमा राखेर खाइने चिसो गुलियो परिकार।"
+      },
+      {
+        "word": "Dal bhat",
+        "hint": "A daily plate of energy",
+        "wordNe": "दालभात",
+        "hints": {
+          "easy": "Lentils",
+          "medium": "Rice",
+          "hard": "Plate"
+        },
+        "hintsNe": {
+          "easy": "गेडागुडी",
+          "medium": "चामल",
+          "hard": "थाल"
+        },
+        "hintNe": "हरेक दिन ऊर्जा दिने थाल",
+        "description": "A common Nepali meal of cooked rice and lentil soup.",
+        "descriptionNe": "पकाएको चामल र गेडागुडीको झोल भएको नेपाली खाना।"
+      },
+      {
+        "word": "Popcorn",
+        "hint": "A noisy movie companion",
+        "wordNe": "पपकर्न",
+        "hints": {
+          "easy": "Popping",
+          "medium": "Kernels",
+          "hard": "Cinema"
+        },
+        "hintsNe": {
+          "easy": "पटपट",
+          "medium": "दाना",
+          "hard": "सिनेमा"
+        },
+        "hintNe": "चलचित्र हेर्दाको पड्किने साथी",
+        "description": "Corn kernels that puff up when heated and are eaten at movies.",
+        "descriptionNe": "तताउँदा फुल्ने र चलचित्र हेर्दा खाइने मकैका दाना।"
+      },
+      {
+        "word": "Chocolate",
+        "hint": "A sweet little indulgence",
+        "wordNe": "चकलेट",
+        "hints": {
+          "easy": "Cocoa",
+          "medium": "Sweet",
+          "hard": "Wrapper"
+        },
+        "hintsNe": {
+          "easy": "कोको",
+          "medium": "गुलियो",
+          "hard": "खोल"
+        },
+        "hintNe": "सानो गुलियो आनन्द",
+        "description": "A sweet brown treat made from cocoa, often sold in bars.",
+        "descriptionNe": "कोकोबाट बनाइने प्रायः पाताको रूपमा पाइने खैरो गुलियो खानेकुरा।"
+      },
+      {
+        "word": "Pancake",
+        "hint": "Breakfast in a stack",
+        "wordNe": "प्यानकेक",
+        "hints": {
+          "easy": "Batter",
+          "medium": "Syrup",
+          "hard": "Breakfast"
+        },
+        "hintsNe": {
+          "easy": "घोल",
+          "medium": "चास्नी",
+          "hard": "बिहानी"
+        },
+        "hintNe": "खप्टाएर राखेको बिहानको खाजा",
+        "description": "A flat breakfast cake cooked in a pan and often served with syrup.",
+        "descriptionNe": "तावामा पकाइने र प्रायः चास्नीसँग खाइने चेप्टो बिहानको खाजा।"
+      },
+      {
+        "word": "Samosa",
+        "hint": "A crispy triangle",
+        "wordNe": "समोसा",
+        "hints": {
+          "easy": "Triangle",
+          "medium": "Potato",
+          "hard": "Snack"
+        },
+        "hintsNe": {
+          "easy": "त्रिकोण",
+          "medium": "आलु",
+          "hard": "खाजा"
+        },
+        "hintNe": "कुरकुरे त्रिकोण",
+        "description": "A crisp triangular pastry filled with spiced potatoes or meat.",
+        "descriptionNe": "मसलादार आलु वा मासु भरेको कुरकुरे त्रिकोणे परिकार।"
+      },
+      {
+        "word": "Noodles",
+        "hint": "A tangled meal",
+        "wordNe": "चाउचाउ",
+        "hints": {
+          "easy": "Strands",
+          "medium": "Broth",
+          "hard": "Chopsticks"
+        },
+        "hintsNe": {
+          "easy": "धागा",
+          "medium": "झोल",
+          "hard": "चपस्टिक"
+        },
+        "hintNe": "गुजुल्टिएको खाना",
+        "description": "Long thin strands of dough cooked in water or soup.",
+        "descriptionNe": "पानी वा झोलमा पकाइने पीठोका लामा मसिना धागाजस्ता टुक्रा।"
+      },
+      {
+        "word": "Doughnut",
+        "hint": "A sweet circle",
+        "wordNe": "डोनट",
+        "hints": {
+          "easy": "Ring",
+          "medium": "Glaze",
+          "hard": "Bakery"
+        },
+        "hintsNe": {
+          "easy": "घेरा",
+          "medium": "लेप",
+          "hard": "बेकरी"
+        },
+        "hintNe": "गुलियो घेरा",
+        "description": "A sweet fried ring of dough, often covered with sugar.",
+        "descriptionNe": "प्रायः चिनीको लेप लगाइएको पीठोको तारेको गुलियो घेरा।"
+      }
+    ],
+    "nameNe": "खाना"
+  },
+  {
+    "id": "objects",
+    "name": "Objects",
+    "icon": "lamp",
+    "color": "#EAE4F2",
+    "description": "Everyday things. Unusual alibis.",
+    "words": [
+      {
+        "word": "Umbrella",
+        "hint": "A portable shelter",
+        "wordNe": "छाता",
+        "hints": {
+          "easy": "Rain",
+          "medium": "Canopy",
+          "hard": "Weather"
+        },
+        "hintsNe": {
+          "easy": "वर्षा",
+          "medium": "ओत",
+          "hard": "मौसम"
+        },
+        "hintNe": "बोकेर हिँड्न मिल्ने ओत",
+        "description": "A folding canopy held over your head to keep rain away.",
+        "descriptionNe": "वर्षाबाट जोगिन टाउकोमाथि समातिने पट्याउन मिल्ने ओत।"
+      },
+      {
+        "word": "Mirror",
+        "hint": "A familiar face looks back",
+        "wordNe": "ऐना",
+        "hints": {
+          "easy": "Reflection",
+          "medium": "Glass",
+          "hard": "Vanity"
+        },
+        "hintsNe": {
+          "easy": "प्रतिबिम्ब",
+          "medium": "सिसा",
+          "hard": "शृङ्गार"
+        },
+        "hintNe": "आफ्नै अनुहार फर्केर हेर्छ",
+        "description": "A smooth glass surface that shows your reflection.",
+        "descriptionNe": "आफ्नो प्रतिबिम्ब देखाउने चिल्लो सिसाको सतह।"
+      },
+      {
+        "word": "Clock",
+        "hint": "Always going in circles",
+        "wordNe": "घडी",
+        "hints": {
+          "easy": "Hands",
+          "medium": "Ticking",
+          "hard": "Schedule"
+        },
+        "hintsNe": {
+          "easy": "सुई",
+          "medium": "टिकटिक",
+          "hard": "तालिका"
+        },
+        "hintNe": "सधैँ घुमिरहने",
+        "description": "An object with numbers and hands that shows the time.",
+        "descriptionNe": "अङ्क र सुईले समय देखाउने वस्तु।"
+      },
+      {
+        "word": "Pillow",
+        "hint": "A soft landing",
+        "wordNe": "सिरानी",
+        "hints": {
+          "easy": "Cushion",
+          "medium": "Head",
+          "hard": "Bedtime"
+        },
+        "hintsNe": {
+          "easy": "नरम",
+          "medium": "टाउको",
+          "hard": "सुताइ"
+        },
+        "hintNe": "टाउको राख्ने नरम ठाउँ",
+        "description": "A soft cushion used to rest your head in bed.",
+        "descriptionNe": "ओछ्यानमा टाउको राख्न प्रयोग हुने नरम गद्दी।"
+      },
+      {
+        "word": "Candle",
+        "hint": "A little light that shrinks",
+        "wordNe": "मैनबत्ती",
+        "hints": {
+          "easy": "Wick",
+          "medium": "Wax",
+          "hard": "Glow"
+        },
+        "hintsNe": {
+          "easy": "धागो",
+          "medium": "पग्लिने",
+          "hard": "उज्यालो"
+        },
+        "hintNe": "बल्दै जाँदा घट्ने बत्ती",
+        "description": "A stick of wax with a wick that burns to give light.",
+        "descriptionNe": "धागो बाल्दा उज्यालो दिने मैनको डन्डी।"
+      },
+      {
+        "word": "Key",
+        "hint": "A small way in",
+        "wordNe": "साँचो",
+        "hints": {
+          "easy": "Lock",
+          "medium": "Teeth",
+          "hard": "Entry"
+        },
+        "hintsNe": {
+          "easy": "ताल्चा",
+          "medium": "दाँती",
+          "hard": "प्रवेश"
+        },
+        "hintNe": "भित्र पस्ने सानो उपाय",
+        "description": "A small metal object used to open a lock.",
+        "descriptionNe": "ताल्चा खोल्न प्रयोग हुने सानो धातुको वस्तु।"
+      },
+      {
+        "word": "Backpack",
+        "hint": "A home for your essentials",
+        "wordNe": "झोला",
+        "hints": {
+          "easy": "Straps",
+          "medium": "Books",
+          "hard": "Travel"
+        },
+        "hintsNe": {
+          "easy": "फित्ता",
+          "medium": "किताब",
+          "hard": "यात्रा"
+        },
+        "hintNe": "आवश्यक सामानको घर",
+        "description": "A bag with two straps worn on your back.",
+        "descriptionNe": "दुई फित्ताले ढाडमा बोक्ने सामान राख्ने साधन।"
+      },
+      {
+        "word": "Scissors",
+        "hint": "A sharp pair",
+        "wordNe": "कैंची",
+        "hints": {
+          "easy": "Blades",
+          "medium": "Cutting",
+          "hard": "Craft"
+        },
+        "hintsNe": {
+          "easy": "धार",
+          "medium": "कटाइ",
+          "hard": "हस्तकला"
+        },
+        "hintNe": "दुई धारको जोडी",
+        "description": "A tool with two joined blades used to cut paper or cloth.",
+        "descriptionNe": "कागज वा कपडा काट्न प्रयोग हुने दुई धार जोडिएको औजार।"
+      },
+      {
+        "word": "Bottle",
+        "hint": "A drink on the go",
+        "wordNe": "बोतल",
+        "hints": {
+          "easy": "Cap",
+          "medium": "Liquid",
+          "hard": "Refill"
+        },
+        "hintsNe": {
+          "easy": "बिर्को",
+          "medium": "तरल",
+          "hard": "भराइ"
+        },
+        "hintNe": "बाटोमा पिउने साथी",
+        "description": "A narrow container with a cap used to carry drinks.",
+        "descriptionNe": "पेय बोक्न प्रयोग हुने बिर्को भएको साँघुरो भाँडो।"
+      },
+      {
+        "word": "Sunglasses",
+        "hint": "Shade for your eyes",
+        "wordNe": "घामचस्मा",
+        "hints": {
+          "easy": "Lenses",
+          "medium": "Shade",
+          "hard": "Summer"
+        },
+        "hintsNe": {
+          "easy": "लेन्स",
+          "medium": "छाया",
+          "hard": "गर्मी"
+        },
+        "hintNe": "आँखाका लागि छाया",
+        "description": "Dark lenses worn over the eyes to block bright sunlight.",
+        "descriptionNe": "चर्को घामबाट जोगिन आँखामा लगाइने गाढा लेन्स।"
+      },
+      {
+        "word": "Remote control",
+        "hint": "Power from the sofa",
+        "wordNe": "रिमोट",
+        "hints": {
+          "easy": "Buttons",
+          "medium": "Television",
+          "hard": "Sofa"
+        },
+        "hintsNe": {
+          "easy": "बटन",
+          "medium": "टेलिभिजन",
+          "hard": "सोफा"
+        },
+        "hintNe": "सोफाबाटै चलाउने शक्ति",
+        "description": "A handheld device with buttons for changing television channels.",
+        "descriptionNe": "टेलिभिजनका च्यानल बदल्न बटन थिचेर चलाइने सानो उपकरण।"
+      },
+      {
+        "word": "Wallet",
+        "hint": "A pocket-sized treasury",
+        "wordNe": "पर्स",
+        "hints": {
+          "easy": "Cash",
+          "medium": "Pocket",
+          "hard": "Shopping"
+        },
+        "hintsNe": {
+          "easy": "नगद",
+          "medium": "खल्ती",
+          "hard": "किनमेल"
+        },
+        "hintNe": "खल्तीमा अट्ने ढुकुटी",
+        "description": "A small folding case used to carry cash and cards.",
+        "descriptionNe": "नगद र कार्ड बोक्न मिल्ने सानो पट्याउने खोल।"
+      }
+    ],
+    "nameNe": "वस्तुहरू"
+  },
+  {
+    "id": "movies",
+    "name": "Movies",
+    "icon": "film",
+    "color": "#F5DEDE",
+    "description": "Big screens. Bigger bluffs.",
+    "words": [
+      {
+        "word": "Titanic",
+        "hint": "An unforgettable ocean journey",
+        "wordNe": "टाइटानिक",
+        "hints": {
+          "easy": "Iceberg",
+          "medium": "Ship",
+          "hard": "Romance"
+        },
+        "hintsNe": {
+          "easy": "हिमखण्ड",
+          "medium": "जहाज",
+          "hard": "प्रेम"
+        },
+        "hintNe": "बिर्सन नसकिने समुद्री यात्रा",
+        "description": "A romance about two passengers on a ship that hits an iceberg.",
+        "descriptionNe": "हिमखण्डमा ठोक्किने जहाजका दुई यात्रुको प्रेमकथा।"
+      },
+      {
+        "word": "Avatar",
+        "hint": "A very blue world",
+        "wordNe": "अवतार",
+        "hints": {
+          "easy": "Blue",
+          "medium": "Aliens",
+          "hard": "Forest"
+        },
+        "hintsNe": {
+          "easy": "नीलो",
+          "medium": "परग्रही",
+          "hard": "वन"
+        },
+        "hintNe": "धेरै नीलो संसार",
+        "description": "A science fiction story about blue people on the moon Pandora.",
+        "descriptionNe": "प्यान्डोरा नामको उपग्रहमा बस्ने नीला मानिसहरूको विज्ञानकथा।"
+      },
+      {
+        "word": "Inception",
+        "hint": "Layers of sleep",
+        "wordNe": "इन्सेप्सन",
+        "hints": {
+          "easy": "Dreams",
+          "medium": "Spinning",
+          "hard": "Sleep"
+        },
+        "hintsNe": {
+          "easy": "सपना",
+          "medium": "घुमाइ",
+          "hard": "निद्रा"
+        },
+        "hintNe": "निद्राभित्रका तहहरू",
+        "description": "A thriller about people entering dreams within other dreams.",
+        "descriptionNe": "एउटा सपनाभित्र अर्को सपनामा पस्ने मानिसहरूको रोमाञ्चक कथा।"
+      },
+      {
+        "word": "Frozen",
+        "hint": "A chilly family story",
+        "wordNe": "फ्रोजन",
+        "hints": {
+          "easy": "Snow",
+          "medium": "Sisters",
+          "hard": "Magic"
+        },
+        "hintsNe": {
+          "easy": "हिउँ",
+          "medium": "दिदीबहिनी",
+          "hard": "जादु"
+        },
+        "hintNe": "चिसो पारिवारिक कथा",
+        "description": "An animated story about two sisters and a queen with ice magic.",
+        "descriptionNe": "हिउँको जादु भएकी रानी र दुई दिदीबहिनीको कार्टुन कथा।"
+      },
+      {
+        "word": "Jurassic Park",
+        "hint": "Ancient creatures return",
+        "wordNe": "जुरासिक पार्क",
+        "hints": {
+          "easy": "Dinosaurs",
+          "medium": "Fossils",
+          "hard": "Island"
+        },
+        "hintsNe": {
+          "easy": "डाइनोसर",
+          "medium": "जीवाश्म",
+          "hard": "टापु"
+        },
+        "hintNe": "पुराना जीवहरू फर्किए",
+        "description": "A film where recreated dinosaurs escape inside a theme park.",
+        "descriptionNe": "फेरि बनाइएका डाइनोसरहरू मनोरञ्जन उद्यानबाट उम्किने चलचित्र।"
+      },
+      {
+        "word": "Harry Potter",
+        "hint": "A magical boarding school",
+        "wordNe": "ह्यारी पोटर",
+        "hints": {
+          "easy": "Wand",
+          "medium": "Wizard",
+          "hard": "School"
+        },
+        "hintsNe": {
+          "easy": "छडी",
+          "medium": "जादुगर",
+          "hard": "विद्यालय"
+        },
+        "hintNe": "जादु सिकाउने आवासीय विद्यालय",
+        "description": "A young wizard with a lightning scar studies at Hogwarts.",
+        "descriptionNe": "निधारमा बिजुलीजस्तो खत भएको सानो जादुगर हग्वार्ट्समा पढ्छ।"
+      },
+      {
+        "word": "The Lion King",
+        "hint": "A royal circle of life",
+        "wordNe": "द लायन किङ",
+        "hints": {
+          "easy": "Simba",
+          "medium": "Pride",
+          "hard": "Kingdom"
+        },
+        "hintsNe": {
+          "easy": "सिम्बा",
+          "medium": "बथान",
+          "hard": "राज्य"
+        },
+        "hintNe": "राजपरिवारको जीवनचक्र",
+        "description": "A young cub named Simba must reclaim his father's kingdom.",
+        "descriptionNe": "सिम्बा नामको सिंहको बच्चाले आफ्ना पिताको राज्य फिर्ता लिनुपर्छ।"
+      },
+      {
+        "word": "Spider-Man",
+        "hint": "A city-swinging hero",
+        "wordNe": "स्पाइडरम्यान",
+        "hints": {
+          "easy": "Web",
+          "medium": "Swinging",
+          "hard": "Hero"
+        },
+        "hintsNe": {
+          "easy": "जालो",
+          "medium": "झुलाइ",
+          "hard": "नायक"
+        },
+        "hintNe": "सहरमा झुल्दै हिँड्ने नायक",
+        "description": "A masked hero swings through the city using webs.",
+        "descriptionNe": "जालोको सहारामा सहरभरि झुल्ने मुखौटा लगाएको नायक।"
+      },
+      {
+        "word": "The Matrix",
+        "hint": "Reality has a glitch",
+        "wordNe": "द म्याट्रिक्स",
+        "hints": {
+          "easy": "Simulation",
+          "medium": "Pills",
+          "hard": "Reality"
+        },
+        "hintsNe": {
+          "easy": "आभासी",
+          "medium": "चक्की",
+          "hard": "यथार्थ"
+        },
+        "hintNe": "वास्तविकतामा आएको गडबडी",
+        "description": "A hacker learns that everyday life is a computer simulation.",
+        "descriptionNe": "एक ह्याकरले दैनिक जीवन कम्प्युटरले बनाएको भ्रम हो भन्ने थाहा पाउँछ।"
+      },
+      {
+        "word": "Home Alone",
+        "hint": "An unexpected house defender",
+        "wordNe": "होम अलोन",
+        "hints": {
+          "easy": "Traps",
+          "medium": "Burglars",
+          "hard": "Christmas"
+        },
+        "hintsNe": {
+          "easy": "पासो",
+          "medium": "चोर",
+          "hard": "क्रिसमस"
+        },
+        "hintNe": "घर जोगाउने अनपेक्षित रक्षक",
+        "description": "A boy left behind at Christmas protects his house with traps.",
+        "descriptionNe": "क्रिसमसमा घरमा छुटेको केटाले पासो थापेर चोरबाट घर जोगाउँछ।"
+      },
+      {
+        "word": "Finding Nemo",
+        "hint": "An underwater family search",
+        "wordNe": "फाइन्डिङ निमो",
+        "hints": {
+          "easy": "Clownfish",
+          "medium": "Reef",
+          "hard": "Family"
+        },
+        "hintsNe": {
+          "easy": "जोकरमाछा",
+          "medium": "प्रवाल",
+          "hard": "परिवार"
+        },
+        "hintNe": "पानीमुनि परिवारको खोजी",
+        "description": "A clownfish father crosses the ocean to find his missing son.",
+        "descriptionNe": "हराएको छोरा खोज्न जोकरमाछा पिता समुद्र पार गर्छ।"
+      },
+      {
+        "word": "Shrek",
+        "hint": "An unlikely swamp hero",
+        "wordNe": "श्रेक",
+        "hints": {
+          "easy": "Ogre",
+          "medium": "Swamp",
+          "hard": "Fairytale"
+        },
+        "hintsNe": {
+          "easy": "राक्षस",
+          "medium": "दलदल",
+          "hard": "परीकथा"
+        },
+        "hintNe": "दलदलको अनौठो नायक",
+        "description": "A green ogre and a talking donkey go to rescue a princess.",
+        "descriptionNe": "हरियो राक्षस र बोल्ने गधा राजकुमारी बचाउन जान्छन्।"
+      }
+    ],
+    "nameNe": "चलचित्र"
+  },
+  {
+    "id": "locations",
+    "name": "Locations",
+    "icon": "pin",
+    "color": "#E2EBE7",
+    "description": "Where is your story taking you?",
+    "words": [
+      {
+        "word": "Airport",
+        "hint": "Where journeys take off",
+        "wordNe": "विमानस्थल",
+        "hints": {
+          "easy": "Runway",
+          "medium": "Passport",
+          "hard": "Departure"
+        },
+        "hintsNe": {
+          "easy": "धावनमार्ग",
+          "medium": "राहदानी",
+          "hard": "प्रस्थान"
+        },
+        "hintNe": "यात्रा उडान भर्ने ठाउँ",
+        "description": "A place with runways where passengers board planes.",
+        "descriptionNe": "यात्रु जहाज चढ्ने र धावनमार्ग हुने ठाउँ।"
+      },
+      {
+        "word": "Library",
+        "hint": "Quiet shelves of stories",
+        "wordNe": "पुस्तकालय",
+        "hints": {
+          "easy": "Books",
+          "medium": "Shelves",
+          "hard": "Silence"
+        },
+        "hintsNe": {
+          "easy": "किताब",
+          "medium": "दराज",
+          "hard": "मौन"
+        },
+        "hintNe": "कथाहरूले भरिएका शान्त दराज",
+        "description": "A quiet place where people borrow books and read.",
+        "descriptionNe": "किताब सापटी लिने र पढ्ने शान्त ठाउँ।"
+      },
+      {
+        "word": "Hospital",
+        "hint": "A place for recovery",
+        "wordNe": "अस्पताल",
+        "hints": {
+          "easy": "Patients",
+          "medium": "Doctors",
+          "hard": "Recovery"
+        },
+        "hintsNe": {
+          "easy": "बिरामी",
+          "medium": "डाक्टर",
+          "hard": "स्वास्थ्यलाभ"
+        },
+        "hintNe": "निको हुने ठाउँ",
+        "description": "A place where sick people receive care from medical staff.",
+        "descriptionNe": "बिरामी मानिसले स्वास्थ्यकर्मीबाट उपचार पाउने ठाउँ।"
+      },
+      {
+        "word": "Beach",
+        "hint": "Where land meets waves",
+        "wordNe": "समुद्री किनार",
+        "hints": {
+          "easy": "Sand",
+          "medium": "Waves",
+          "hard": "Holiday"
+        },
+        "hintsNe": {
+          "easy": "बालुवा",
+          "medium": "छाल",
+          "hard": "बिदा"
+        },
+        "hintNe": "जमिन र छाल भेटिने ठाउँ",
+        "description": "A sandy or rocky shore beside the sea.",
+        "descriptionNe": "समुद्रछेउको बालुवा वा ढुङ्गा भएको भाग।"
+      },
+      {
+        "word": "Museum",
+        "hint": "A home for the past",
+        "wordNe": "सङ्ग्रहालय",
+        "hints": {
+          "easy": "Relics",
+          "medium": "Exhibits",
+          "hard": "History"
+        },
+        "hintsNe": {
+          "easy": "पुरावस्तु",
+          "medium": "प्रदर्शनी",
+          "hard": "इतिहास"
+        },
+        "hintNe": "विगतको घर",
+        "description": "A building that displays old objects, art, and historical treasures.",
+        "descriptionNe": "पुराना वस्तु, कला र ऐतिहासिक सम्पदा प्रदर्शन गर्ने भवन।"
+      },
+      {
+        "word": "Zoo",
+        "hint": "Wildlife behind boundaries",
+        "wordNe": "चिडियाखाना",
+        "hints": {
+          "easy": "Cages",
+          "medium": "Animals",
+          "hard": "Visitors"
+        },
+        "hintsNe": {
+          "easy": "खोर",
+          "medium": "जनावर",
+          "hard": "दर्शक"
+        },
+        "hintNe": "सीमाभित्रका वन्यजन्तु",
+        "description": "A place where visitors can see animals in enclosures.",
+        "descriptionNe": "खोरभित्र राखिएका जनावर हेर्न पाइने ठाउँ।"
+      },
+      {
+        "word": "Cinema",
+        "hint": "Stories in a dark room",
+        "wordNe": "सिनेमाघर",
+        "hints": {
+          "easy": "Screen",
+          "medium": "Popcorn",
+          "hard": "Audience"
+        },
+        "hintsNe": {
+          "easy": "पर्दा",
+          "medium": "पपकर्न",
+          "hard": "दर्शक"
+        },
+        "hintNe": "अँध्यारो कोठाभित्र कथा",
+        "description": "A dark hall where an audience watches films on a large screen.",
+        "descriptionNe": "ठूलो पर्दामा दर्शकले चलचित्र हेर्ने अँध्यारो हल।"
+      },
+      {
+        "word": "Stadium",
+        "hint": "A crowd with one goal",
+        "wordNe": "रङ्गशाला",
+        "hints": {
+          "easy": "Stands",
+          "medium": "Cheers",
+          "hard": "Match"
+        },
+        "hintsNe": {
+          "easy": "दीर्घा",
+          "medium": "हुटिङ",
+          "hard": "खेल"
+        },
+        "hintNe": "एउटै लक्ष्यमा रमाएको भीड",
+        "description": "A large sports ground surrounded by seats for spectators.",
+        "descriptionNe": "दर्शक बस्ने ठाउँले घेरिएको ठूलो खेलमैदान।"
+      },
+      {
+        "word": "Bakery",
+        "hint": "The smell of fresh dough",
+        "wordNe": "बेकरी",
+        "hints": {
+          "easy": "Bread",
+          "medium": "Dough",
+          "hard": "Aroma"
+        },
+        "hintsNe": {
+          "easy": "पाउरोटी",
+          "medium": "पीठो",
+          "hard": "सुगन्ध"
+        },
+        "hintNe": "ताजा मुछेको पीठोको बास्ना",
+        "description": "A shop that makes and sells fresh bread, cakes, and pastries.",
+        "descriptionNe": "ताजा पाउरोटी, केक र मिठा परिकार बनाएर बेच्ने पसल।"
+      },
+      {
+        "word": "Farm",
+        "hint": "Where the harvest begins",
+        "wordNe": "खेत",
+        "hints": {
+          "easy": "Crops",
+          "medium": "Harvest",
+          "hard": "Soil"
+        },
+        "hintsNe": {
+          "easy": "बाली",
+          "medium": "फसल",
+          "hard": "माटो"
+        },
+        "hintNe": "बालीको सुरुवात हुने ठाउँ",
+        "description": "Land where people grow crops or raise animals.",
+        "descriptionNe": "मानिसले बाली उमार्ने वा पशुपालन गर्ने जमिन।"
+      },
+      {
+        "word": "Temple",
+        "hint": "A sacred place of devotion",
+        "wordNe": "मन्दिर",
+        "hints": {
+          "easy": "Prayer",
+          "medium": "Bells",
+          "hard": "Devotion"
+        },
+        "hintsNe": {
+          "easy": "पूजा",
+          "medium": "घण्टी",
+          "hard": "भक्ति"
+        },
+        "hintNe": "भक्तिको पवित्र ठाउँ",
+        "description": "A sacred building where people pray and make offerings.",
+        "descriptionNe": "मानिसले पूजा र भेटी चढाउने पवित्र भवन।"
+      },
+      {
+        "word": "Playground",
+        "hint": "A place for little adventures",
+        "wordNe": "खेलमैदान",
+        "hints": {
+          "easy": "Swings",
+          "medium": "Children",
+          "hard": "Recess"
+        },
+        "hintsNe": {
+          "easy": "पिङ",
+          "medium": "बालबालिका",
+          "hard": "छुट्टी"
+        },
+        "hintNe": "सानासाना साहसिक खेलको ठाउँ",
+        "description": "An outdoor area with swings and slides for children.",
+        "descriptionNe": "बालबालिकाका लागि पिङ र चिप्लेटी भएको खुला ठाउँ।"
+      }
+    ],
+    "nameNe": "ठाउँहरू"
+  },
+  {
+    "id": "sports",
+    "name": "Sports",
+    "icon": "ball",
+    "color": "#E2E9F5",
+    "description": "Let the mind games begin.",
+    "words": [
+      {
+        "word": "Football",
+        "hint": "A goal at either end",
+        "wordNe": "फुटबल",
+        "hints": {
+          "easy": "Goal",
+          "medium": "Kick",
+          "hard": "Pitch"
+        },
+        "hintsNe": {
+          "easy": "गोल",
+          "medium": "किक",
+          "hard": "मैदान"
+        },
+        "hintNe": "दुवै छेउमा गोलपोस्ट",
+        "description": "Two teams kick a round ball toward goals at opposite ends.",
+        "descriptionNe": "दुई टोलीले गोलो बललाई विपरीत छेउका गोलपोस्टतिर हान्छन्।"
+      },
+      {
+        "word": "Cricket",
+        "hint": "A bat, a pitch, and patience",
+        "wordNe": "क्रिकेट",
+        "hints": {
+          "easy": "Wicket",
+          "medium": "Bat",
+          "hard": "Innings"
+        },
+        "hintsNe": {
+          "easy": "विकेट",
+          "medium": "ब्याट",
+          "hard": "इनिङ"
+        },
+        "hintNe": "ब्याट, पिच र धैर्य",
+        "description": "Players use a bat to score runs while defending three stumps.",
+        "descriptionNe": "तीन डन्डी जोगाउँदै ब्याटले बल हानेर रन बनाउने खेल।"
+      },
+      {
+        "word": "Basketball",
+        "hint": "Aim for the hoop",
+        "wordNe": "बास्केटबल",
+        "hints": {
+          "easy": "Hoop",
+          "medium": "Dribble",
+          "hard": "Court"
+        },
+        "hintsNe": {
+          "easy": "घेरा",
+          "medium": "उछाल",
+          "hard": "कोर्ट"
+        },
+        "hintNe": "घेराभित्र निशाना लगाऊ",
+        "description": "Players bounce a ball and throw it through a raised hoop.",
+        "descriptionNe": "बल उछाल्दै अग्लो घेराभित्र छिराउने खेल।"
+      },
+      {
+        "word": "Tennis",
+        "hint": "A rally across a net",
+        "wordNe": "टेनिस",
+        "hints": {
+          "easy": "Racket",
+          "medium": "Serve",
+          "hard": "Court"
+        },
+        "hintsNe": {
+          "easy": "र्‍याकेट",
+          "medium": "सर्भ",
+          "hard": "कोर्ट"
+        },
+        "hintNe": "जालीवारिपारि प्रहार",
+        "description": "Players use rackets to hit a ball across a net on a court.",
+        "descriptionNe": "कोर्टको जालीवारिपारि र्‍याकेटले बल हान्ने खेल।"
+      },
+      {
+        "word": "Swimming",
+        "hint": "A race through water",
+        "wordNe": "पौडी",
+        "hints": {
+          "easy": "Strokes",
+          "medium": "Goggles",
+          "hard": "Pool"
+        },
+        "hintsNe": {
+          "easy": "चाल",
+          "medium": "चस्मा",
+          "hard": "पोखरी"
+        },
+        "hintNe": "पानीभित्रको दौड",
+        "description": "A sport where people move through water using their arms and legs.",
+        "descriptionNe": "हातखुट्टा चलाएर पानीभित्र अघि बढ्ने खेल।"
+      },
+      {
+        "word": "Boxing",
+        "hint": "A contest inside ropes",
+        "wordNe": "बक्सिङ",
+        "hints": {
+          "easy": "Gloves",
+          "medium": "Punch",
+          "hard": "Ring"
+        },
+        "hintsNe": {
+          "easy": "पन्जा",
+          "medium": "मुक्का",
+          "hard": "घेरा"
+        },
+        "hintNe": "डोरीभित्रको प्रतिस्पर्धा",
+        "description": "Two fighters wear gloves and throw punches inside a ring.",
+        "descriptionNe": "दुई प्रतिस्पर्धीले पन्जा लगाएर घेराभित्र मुक्का हान्छन्।"
+      },
+      {
+        "word": "Volleyball",
+        "hint": "Keep it off the ground",
+        "wordNe": "भलिबल",
+        "hints": {
+          "easy": "Spike",
+          "medium": "Net",
+          "hard": "Team"
+        },
+        "hintsNe": {
+          "easy": "स्म्यास",
+          "medium": "जाली",
+          "hard": "टोली"
+        },
+        "hintNe": "भुइँमा खस्न नदेऊ",
+        "description": "Two teams hit a ball over a high net without letting it touch the ground.",
+        "descriptionNe": "बल भुइँमा खस्न नदिई अग्लो जालीपारि हान्ने दुई टोलीको खेल।"
+      },
+      {
+        "word": "Badminton",
+        "hint": "A feathered flying target",
+        "wordNe": "ब्याडमिन्टन",
+        "hints": {
+          "easy": "Shuttle",
+          "medium": "Racket",
+          "hard": "Net"
+        },
+        "hintsNe": {
+          "easy": "कक",
+          "medium": "र्‍याकेट",
+          "hard": "जाली"
+        },
+        "hintNe": "प्वाँख भएको उड्ने लक्ष्य",
+        "description": "Players hit a feathered shuttle across a net with rackets.",
+        "descriptionNe": "र्‍याकेटले प्वाँख भएको कक जालीपारि हान्ने खेल।"
+      },
+      {
+        "word": "Golf",
+        "hint": "A very small distant hole",
+        "wordNe": "गल्फ",
+        "hints": {
+          "easy": "Club",
+          "medium": "Putting",
+          "hard": "Green"
+        },
+        "hintsNe": {
+          "easy": "लौरो",
+          "medium": "प्रहार",
+          "hard": "चौर"
+        },
+        "hintNe": "टाढाको सानो प्वाल",
+        "description": "Players use clubs to hit a small ball into holes on a course.",
+        "descriptionNe": "लौरोले सानो बल हानेर मैदानका प्वालमा छिराउने खेल।"
+      },
+      {
+        "word": "Cycling",
+        "hint": "Two wheels and endurance",
+        "wordNe": "साइक्लिङ",
+        "hints": {
+          "easy": "Pedals",
+          "medium": "Helmet",
+          "hard": "Road"
+        },
+        "hintsNe": {
+          "easy": "पेडल",
+          "medium": "हेलमेट",
+          "hard": "सडक"
+        },
+        "hintNe": "दुई पाङ्ग्रा र सहनशक्ति",
+        "description": "A sport where riders pedal on two wheels along roads or tracks.",
+        "descriptionNe": "दुई पाङ्ग्रे साधनमा पेडल मार्दै सडक वा ट्र्याकमा गुड्ने खेल।"
+      },
+      {
+        "word": "Archery",
+        "hint": "A steady hand and a target",
+        "wordNe": "धनुर्विद्या",
+        "hints": {
+          "easy": "Arrow",
+          "medium": "Bow",
+          "hard": "Target"
+        },
+        "hintsNe": {
+          "easy": "वाण",
+          "medium": "धनुष",
+          "hard": "निशाना"
+        },
+        "hintNe": "स्थिर हात र लक्ष्य",
+        "description": "A sport where a bow sends arrows toward a target.",
+        "descriptionNe": "धनुषबाट वाण चलाएर निशाना लगाउने खेल।"
+      },
+      {
+        "word": "Table tennis",
+        "hint": "A miniature fast rally",
+        "wordNe": "टेबल टेनिस",
+        "hints": {
+          "easy": "Paddle",
+          "medium": "Spin",
+          "hard": "Indoor"
+        },
+        "hintsNe": {
+          "easy": "ब्याट",
+          "medium": "घुमाइ",
+          "hard": "भित्री"
+        },
+        "hintNe": "सानो ठाउँमा छिटो प्रहार",
+        "description": "Players use small paddles to hit a light ball over a low net on a raised surface.",
+        "descriptionNe": "सानो ब्याटले हलुका बललाई होचो जालीवारिपारि हान्ने खेल।"
+      }
+    ],
+    "nameNe": "खेलकुद"
+  },
+  {
+    "id": "playtime",
+    "name": "Playtime",
+    "icon": "kite",
+    "color": "#F6EBCB",
+    "description": "Bring out your inner child.",
+    "words": [
+      {
+        "word": "Hide and seek",
+        "hint": "Disappear until you are found",
+        "wordNe": "लुकामारी",
+        "hints": {
+          "easy": "Hiding",
+          "medium": "Counting",
+          "hard": "Search"
+        },
+        "hintsNe": {
+          "easy": "लुकाइ",
+          "medium": "गन्ती",
+          "hard": "खोजी"
+        },
+        "hintNe": "नभेटुन्जेल लुकिरहनु",
+        "description": "One player counts while the others disappear into hiding places.",
+        "descriptionNe": "एक जनाले गन्दा अरू लुक्छन् र पछि खोजिन्छन्।"
+      },
+      {
+        "word": "Hopscotch",
+        "hint": "Jump through numbered squares",
+        "wordNe": "एकखुट्टे खेल",
+        "hints": {
+          "easy": "Hopping",
+          "medium": "Chalk",
+          "hard": "Squares"
+        },
+        "hintsNe": {
+          "easy": "उफ्राइ",
+          "medium": "चक",
+          "hard": "कोठा"
+        },
+        "hintNe": "अङ्क लेखिएका कोठामा उफ्रनु",
+        "description": "Players hop on one foot through numbered squares drawn on the ground.",
+        "descriptionNe": "भुइँमा अङ्क लेखिएका कोठामा एक खुट्टाले उफ्रने खेल।"
+      },
+      {
+        "word": "Tag",
+        "hint": "One touch changes everything",
+        "wordNe": "लखेटालखेट",
+        "hints": {
+          "easy": "Chase",
+          "medium": "Touch",
+          "hard": "Running"
+        },
+        "hintsNe": {
+          "easy": "खेदाइ",
+          "medium": "छुवाइ",
+          "hard": "दौड"
+        },
+        "hintNe": "एउटा छुवाइले सबै बदलिन्छ",
+        "description": "One player chases the others and tries to touch them.",
+        "descriptionNe": "एक खेलाडीले अरूलाई खेदेर छुन खोज्छ।"
+      },
+      {
+        "word": "Swing",
+        "hint": "Back and forth in the air",
+        "wordNe": "पिङ",
+        "hints": {
+          "easy": "Seat",
+          "medium": "Ropes",
+          "hard": "Motion"
+        },
+        "hintsNe": {
+          "easy": "सिट",
+          "medium": "डोरी",
+          "hard": "गति"
+        },
+        "hintNe": "हावामा अगाडिपछाडि",
+        "description": "A seat hangs from ropes and moves back and forth in the air.",
+        "descriptionNe": "डोरीमा झुन्डिएको सिटमा बसेर अगाडिपछाडि झुलिन्छ।"
+      },
+      {
+        "word": "Slide",
+        "hint": "A quick downhill ride",
+        "wordNe": "चिप्लेटी",
+        "hints": {
+          "easy": "Slope",
+          "medium": "Ladder",
+          "hard": "Playground"
+        },
+        "hintsNe": {
+          "easy": "ओरालो",
+          "medium": "भर्‍याङ",
+          "hard": "मैदान"
+        },
+        "hintNe": "छिटो ओरालो यात्रा",
+        "description": "Children climb up steps and glide down a smooth slope.",
+        "descriptionNe": "बालबालिका खुड्किला चढेर चिल्लो ओरालोमा तल झर्छन्।"
+      },
+      {
+        "word": "Marbles",
+        "hint": "Little glass treasures",
+        "wordNe": "गुच्चा",
+        "hints": {
+          "easy": "Glass",
+          "medium": "Spheres",
+          "hard": "Flick"
+        },
+        "hintsNe": {
+          "easy": "सिसा",
+          "medium": "गोली",
+          "hard": "छिर्काइ"
+        },
+        "hintNe": "सिसाका साना खजाना",
+        "description": "Small glass balls that children flick toward each other.",
+        "descriptionNe": "बालबालिकाले औँलाले हानेर खेल्ने सिसाका साना गोली।"
+      },
+      {
+        "word": "Kite",
+        "hint": "A string to the sky",
+        "wordNe": "चङ्गा",
+        "hints": {
+          "easy": "String",
+          "medium": "Wind",
+          "hard": "Roof"
+        },
+        "hintsNe": {
+          "easy": "धागो",
+          "medium": "हावा",
+          "hard": "छत"
+        },
+        "hintNe": "आकाशसम्म पुगेको धागो",
+        "description": "A light paper frame flies in the wind while held by a string.",
+        "descriptionNe": "धागोले समातिएको हलुका कागजको ढाँचा हावामा उड्छ।"
+      },
+      {
+        "word": "Sandcastle",
+        "hint": "A kingdom by the sea",
+        "wordNe": "बालुवाको महल",
+        "hints": {
+          "easy": "Bucket",
+          "medium": "Turrets",
+          "hard": "Seaside"
+        },
+        "hintsNe": {
+          "easy": "बाल्टी",
+          "medium": "बुर्जा",
+          "hard": "किनार"
+        },
+        "hintNe": "समुद्रछेउको राज्य",
+        "description": "A small pretend fortress made with wet sand at the seaside.",
+        "descriptionNe": "समुद्रछेउमा भिजेको बालुवाले बनाइने सानो किल्ला।"
+      },
+      {
+        "word": "Seesaw",
+        "hint": "A friendship in balance",
+        "wordNe": "ढिकीच्याउँ",
+        "hints": {
+          "easy": "Plank",
+          "medium": "Balance",
+          "hard": "Partners"
+        },
+        "hintsNe": {
+          "easy": "फल्याक",
+          "medium": "सन्तुलन",
+          "hard": "साथी"
+        },
+        "hintNe": "सन्तुलनमा अडिएको मित्रता",
+        "description": "A long plank balanced in the middle lets two children move up and down.",
+        "descriptionNe": "बीचमा अडिएको लामो फल्याकमा दुई बच्चा तलमाथि हुन्छन्।"
+      },
+      {
+        "word": "Bubble blowing",
+        "hint": "Floating circles that vanish",
+        "wordNe": "फोका उडाउने",
+        "hints": {
+          "easy": "Soap",
+          "medium": "Float",
+          "hard": "Pop"
+        },
+        "hintsNe": {
+          "easy": "साबुन",
+          "medium": "तैराइ",
+          "hard": "फुटाइ"
+        },
+        "hintNe": "उड्दै हराउने घेराहरू",
+        "description": "People breathe through a soapy loop to make floating spheres.",
+        "descriptionNe": "साबुनको घेरामा फुकेर हावामा उड्ने गोलाहरू बनाइन्छन्।"
+      },
+      {
+        "word": "Jump rope",
+        "hint": "Rhythm under your feet",
+        "wordNe": "डोरी नाघ्ने",
+        "hints": {
+          "easy": "Skipping",
+          "medium": "Timing",
+          "hard": "Exercise"
+        },
+        "hintsNe": {
+          "easy": "उफ्राइ",
+          "medium": "ताल",
+          "hard": "व्यायाम"
+        },
+        "hintNe": "खुट्टामुनिको लय",
+        "description": "Players repeatedly leap over a cord as it turns beneath their feet.",
+        "descriptionNe": "खुट्टामुनि घुमिरहेको डोरीमाथि बारम्बार उफ्रने खेल।"
+      },
+      {
+        "word": "Water fight",
+        "hint": "A splashing battle",
+        "wordNe": "पानी छ्यापाछ्याप",
+        "hints": {
+          "easy": "Splash",
+          "medium": "Soak",
+          "hard": "Summer"
+        },
+        "hintsNe": {
+          "easy": "छपाक",
+          "medium": "भिजाइ",
+          "hard": "गर्मी"
+        },
+        "hintNe": "छ्यापाछ्यापको लडाइँ",
+        "description": "Players splash or spray each other until everyone gets wet.",
+        "descriptionNe": "एकअर्कालाई छ्यापेर वा छर्केर सबै भिज्ने खेल।"
+      }
+    ],
+    "nameNe": "बालखेल"
+  },
+  {
+    "id": "world",
+    "name": "World",
+    "icon": "globe",
+    "color": "#DEEBE8",
+    "description": "A whole planet of possibilities.",
+    "words": [
+      {
+        "word": "Equator",
+        "hint": "A belt around our planet",
+        "wordNe": "भूमध्यरेखा",
+        "hints": {
+          "easy": "Middle",
+          "medium": "Tropics",
+          "hard": "Globe"
+        },
+        "hintsNe": {
+          "easy": "अक्षांश",
+          "medium": "बीच",
+          "hard": "उष्ण"
+        },
+        "hintNe": "पृथ्वीलाई घेर्ने पेटी",
+        "description": "An imaginary line circles the middle of Earth at zero latitude.",
+        "descriptionNe": "शून्य अक्षांशमा पृथ्वीको बीचलाई घेर्ने काल्पनिक रेखा।"
+      },
+      {
+        "word": "Volcano",
+        "hint": "A mountain with a temper",
+        "wordNe": "ज्वालामुखी",
+        "hints": {
+          "easy": "Lava",
+          "medium": "Crater",
+          "hard": "Mountain"
+        },
+        "hintsNe": {
+          "easy": "लाभा",
+          "medium": "खरानी",
+          "hard": "पहाड"
+        },
+        "hintNe": "रिसाउने पहाड",
+        "description": "A mountain opening that can release lava, ash, and hot gas.",
+        "descriptionNe": "लाभा, खरानी र तातो ग्यास निस्कन सक्ने पहाडको मुख।"
+      },
+      {
+        "word": "Desert",
+        "hint": "A very thirsty landscape",
+        "wordNe": "मरुभूमि",
+        "hints": {
+          "easy": "Sand",
+          "medium": "Dunes",
+          "hard": "Drought"
+        },
+        "hintsNe": {
+          "easy": "बालुवा",
+          "medium": "ढिस्को",
+          "hard": "खडेरी"
+        },
+        "hintNe": "धेरै तिर्खाएको भूभाग",
+        "description": "A very dry region with little rain and often large sand dunes.",
+        "descriptionNe": "अति कम वर्षा हुने र प्रायः बालुवाका ढिस्का भएको सुक्खा क्षेत्र।"
+      },
+      {
+        "word": "Rainforest",
+        "hint": "A green and rainy world",
+        "wordNe": "वर्षावन",
+        "hints": {
+          "easy": "Trees",
+          "medium": "Vines",
+          "hard": "Humid"
+        },
+        "hintsNe": {
+          "easy": "छत्र",
+          "medium": "लहरा",
+          "hard": "ओसिलो"
+        },
+        "hintNe": "हरियो र वर्षालु संसार",
+        "description": "A dense forest with heavy rainfall and many kinds of plants and animals.",
+        "descriptionNe": "धेरै पानी पर्ने र अनेक बिरुवा तथा जनावर भएको घना वन।"
+      },
+      {
+        "word": "Ocean",
+        "hint": "The biggest blue space",
+        "wordNe": "महासागर",
+        "hints": {
+          "easy": "Salt",
+          "medium": "Waves",
+          "hard": "Depth"
+        },
+        "hintsNe": {
+          "easy": "नुन",
+          "medium": "छाल",
+          "hard": "गहिराइ"
+        },
+        "hintNe": "सबैभन्दा ठूलो नीलो ठाउँ",
+        "description": "A huge body of salty water covering much of Earth.",
+        "descriptionNe": "पृथ्वीको धेरै भाग ढाकेको नुनिलो पानीको विशाल क्षेत्र।"
+      },
+      {
+        "word": "Glacier",
+        "hint": "A slow frozen river",
+        "wordNe": "हिमनदी",
+        "hints": {
+          "easy": "Ice",
+          "medium": "Valley",
+          "hard": "Movement"
+        },
+        "hintsNe": {
+          "easy": "हिउँ",
+          "medium": "उपत्यका",
+          "hard": "गति"
+        },
+        "hintNe": "बिस्तारै बग्ने बरफको नदी",
+        "description": "A huge mass of ice that slowly moves through a valley.",
+        "descriptionNe": "उपत्यकाबाट बिस्तारै सर्ने हिउँको विशाल थुप्रो।"
+      },
+      {
+        "word": "Island",
+        "hint": "Land surrounded by water",
+        "wordNe": "टापु",
+        "hints": {
+          "easy": "Surrounded",
+          "medium": "Coast",
+          "hard": "Boat"
+        },
+        "hintsNe": {
+          "easy": "घेरिएको",
+          "medium": "तट",
+          "hard": "डुङ्गा"
+        },
+        "hintNe": "पानीले घेरिएको जमिन",
+        "description": "A piece of land completely surrounded by water.",
+        "descriptionNe": "चारैतिर पानीले घेरिएको जमिनको भाग।"
+      },
+      {
+        "word": "Aurora",
+        "hint": "Dancing lights in the sky",
+        "wordNe": "ध्रुवीय ज्योति",
+        "hints": {
+          "easy": "Lights",
+          "medium": "Polar",
+          "hard": "Sky"
+        },
+        "hintsNe": {
+          "easy": "झिलिमिली",
+          "medium": "उत्तरी",
+          "hard": "आकाश"
+        },
+        "hintNe": "आकाशमा नाच्ने उज्यालो",
+        "description": "Colorful lights appear to dance in the sky near the poles.",
+        "descriptionNe": "ध्रुवनजिक आकाशमा नाचेजस्तो देखिने रङ्गीन उज्यालो।"
+      },
+      {
+        "word": "Earthquake",
+        "hint": "The ground gets restless",
+        "wordNe": "भूकम्प",
+        "hints": {
+          "easy": "Shaking",
+          "medium": "Fault",
+          "hard": "Tremor"
+        },
+        "hintsNe": {
+          "easy": "कम्पन",
+          "medium": "दरार",
+          "hard": "धक्का"
+        },
+        "hintNe": "जमिन बेचैन हुन्छ",
+        "description": "A sudden shaking of the ground caused by movement beneath it.",
+        "descriptionNe": "जमिनमुनिको हलचलले एक्कासि हुने कम्पन।"
+      },
+      {
+        "word": "Waterfall",
+        "hint": "A river takes a leap",
+        "wordNe": "झरना",
+        "hints": {
+          "easy": "Cascade",
+          "medium": "Cliff",
+          "hard": "Spray"
+        },
+        "hintsNe": {
+          "easy": "धारा",
+          "medium": "भीर",
+          "hard": "छिटा"
+        },
+        "hintNe": "नदीले हाम फाल्ने ठाउँ",
+        "description": "A stream drops over a cliff and sends spray into the air.",
+        "descriptionNe": "भीरबाट खस्ने पानीले हावामा मसिना छिटा उडाउँछ।"
+      },
+      {
+        "word": "Coral reef",
+        "hint": "A colorful underwater neighborhood",
+        "wordNe": "प्रवाल भित्तो",
+        "hints": {
+          "easy": "Colorful",
+          "medium": "Fish",
+          "hard": "Habitat"
+        },
+        "hintsNe": {
+          "easy": "रङ्गीन",
+          "medium": "माछा",
+          "hard": "वासस्थान"
+        },
+        "hintNe": "पानीमुनिको रङ्गीन बस्ती",
+        "description": "An underwater structure made by tiny animals where colorful fish live.",
+        "descriptionNe": "साना जीवले बनाएको र रङ्गीन माछा बस्ने पानीमुनिको संरचना।"
+      },
+      {
+        "word": "Continent",
+        "hint": "A giant landmass",
+        "wordNe": "महादेश",
+        "hints": {
+          "easy": "Landmass",
+          "medium": "Plates",
+          "hard": "Atlas"
+        },
+        "hintsNe": {
+          "easy": "भूखण्ड",
+          "medium": "प्लेट",
+          "hard": "नक्सा"
+        },
+        "hintNe": "विशाल भूभाग",
+        "description": "One of Earth's enormous land areas, such as Asia or Africa.",
+        "descriptionNe": "एसिया वा अफ्रिकाजस्तै पृथ्वीका विशाल स्थलभागमध्ये एउटा।"
+      }
+    ],
+    "nameNe": "संसार"
+  },
+  {
+    "id": "professionals",
+    "name": "Professions",
+    "icon": "briefcase",
+    "color": "#EEE5D7",
+    "description": "Everyone has a day job.",
+    "words": [
+      {
+        "word": "Doctor",
+        "hint": "Helping people feel better",
+        "wordNe": "डाक्टर",
+        "hints": {
+          "easy": "Stethoscope",
+          "medium": "Patients",
+          "hard": "Clinic"
+        },
+        "hintsNe": {
+          "easy": "स्टेथोस्कोप",
+          "medium": "बिरामी",
+          "hard": "क्लिनिक"
+        },
+        "hintNe": "मानिसलाई निको पार्ने",
+        "description": "A medical professional who examines patients and treats illnesses.",
+        "descriptionNe": "बिरामी जाँचेर रोगको उपचार गर्ने स्वास्थ्यकर्मी।"
+      },
+      {
+        "word": "Teacher",
+        "hint": "Guiding the next generation",
+        "wordNe": "शिक्षक",
+        "hints": {
+          "easy": "Lessons",
+          "medium": "Classroom",
+          "hard": "Learning"
+        },
+        "hintsNe": {
+          "easy": "पाठ",
+          "medium": "कक्षाकोठा",
+          "hard": "सिकाइ"
+        },
+        "hintNe": "अर्को पुस्तालाई बाटो देखाउने",
+        "description": "A person who explains lessons and helps students learn.",
+        "descriptionNe": "पाठ बुझाएर विद्यार्थीलाई सिक्न मद्दत गर्ने व्यक्ति।"
+      },
+      {
+        "word": "Pilot",
+        "hint": "An office above the clouds",
+        "wordNe": "विमानचालक",
+        "hints": {
+          "easy": "Cockpit",
+          "medium": "Runway",
+          "hard": "Clouds"
+        },
+        "hintsNe": {
+          "easy": "ककपिट",
+          "medium": "धावनमार्ग",
+          "hard": "बादल"
+        },
+        "hintNe": "बादलमाथिको कार्यालय",
+        "description": "A person who controls an aircraft from the cockpit.",
+        "descriptionNe": "ककपिटबाट हवाईजहाज चलाउने व्यक्ति।"
+      },
+      {
+        "word": "Chef",
+        "hint": "An artist in the kitchen",
+        "wordNe": "भान्से",
+        "hints": {
+          "easy": "Recipes",
+          "medium": "Kitchen",
+          "hard": "Flavors"
+        },
+        "hintsNe": {
+          "easy": "विधि",
+          "medium": "भान्सा",
+          "hard": "स्वाद"
+        },
+        "hintNe": "भान्साको कलाकार",
+        "description": "A professional who prepares meals and plans dishes in a kitchen.",
+        "descriptionNe": "भान्सामा खाना बनाउने र परिकारको योजना गर्ने व्यक्ति।"
+      },
+      {
+        "word": "Firefighter",
+        "hint": "Running toward the heat",
+        "wordNe": "अग्निनियन्त्रक",
+        "hints": {
+          "easy": "Hose",
+          "medium": "Rescue",
+          "hard": "Emergency"
+        },
+        "hintsNe": {
+          "easy": "पाइप",
+          "medium": "उद्धार",
+          "hard": "आपत्काल"
+        },
+        "hintNe": "तातोतिर दौडिने",
+        "description": "A rescue worker who uses hoses and equipment to put out fires.",
+        "descriptionNe": "पाइप र उपकरण प्रयोग गरी आगो निभाउने उद्धारकर्मी।"
+      },
+      {
+        "word": "Farmer",
+        "hint": "Working with the seasons",
+        "wordNe": "किसान",
+        "hints": {
+          "easy": "Crops",
+          "medium": "Plough",
+          "hard": "Seasons"
+        },
+        "hintsNe": {
+          "easy": "बाली",
+          "medium": "हलो",
+          "hard": "ऋतु"
+        },
+        "hintNe": "मौसमसँगै काम गर्ने",
+        "description": "A person who grows crops or raises animals for food.",
+        "descriptionNe": "खानाका लागि बाली उमार्ने वा पशुपालन गर्ने व्यक्ति।"
+      },
+      {
+        "word": "Lawyer",
+        "hint": "Making a case",
+        "wordNe": "वकिल",
+        "hints": {
+          "easy": "Court",
+          "medium": "Case",
+          "hard": "Justice"
+        },
+        "hintsNe": {
+          "easy": "अदालत",
+          "medium": "मुद्दा",
+          "hard": "न्याय"
+        },
+        "hintNe": "मुद्दाको पक्ष राख्ने",
+        "description": "A person who advises on laws and argues cases in court.",
+        "descriptionNe": "कानुनी सल्लाह दिने र अदालतमा मुद्दाको पक्ष राख्ने व्यक्ति।"
+      },
+      {
+        "word": "Architect",
+        "hint": "Imagining tomorrow’s buildings",
+        "wordNe": "वास्तुकार",
+        "hints": {
+          "easy": "Blueprint",
+          "medium": "Design",
+          "hard": "Buildings"
+        },
+        "hintsNe": {
+          "easy": "खाका",
+          "medium": "ढाँचा",
+          "hard": "भवन"
+        },
+        "hintNe": "भोलिका भवन कल्पना गर्ने",
+        "description": "A person who draws plans for buildings before they are built.",
+        "descriptionNe": "भवन बनाउनुअघि त्यसको नक्सा कोर्ने व्यक्ति।"
+      },
+      {
+        "word": "Journalist",
+        "hint": "Following the story",
+        "wordNe": "पत्रकार",
+        "hints": {
+          "easy": "News",
+          "medium": "Interview",
+          "hard": "Deadline"
+        },
+        "hintsNe": {
+          "easy": "समाचार",
+          "medium": "अन्तर्वार्ता",
+          "hard": "म्याद"
+        },
+        "hintNe": "कथाको पछाडि लाग्ने",
+        "description": "A person who gathers facts and reports news to the public.",
+        "descriptionNe": "तथ्य सङ्कलन गरेर जनतालाई समाचार सुनाउने व्यक्ति।"
+      },
+      {
+        "word": "Dentist",
+        "hint": "Looking after your smile",
+        "wordNe": "दन्तचिकित्सक",
+        "hints": {
+          "easy": "Teeth",
+          "medium": "Fillings",
+          "hard": "Smile"
+        },
+        "hintsNe": {
+          "easy": "दाँत",
+          "medium": "भराइ",
+          "hard": "मुस्कान"
+        },
+        "hintNe": "तपाईंको मुस्कानको हेरचाह",
+        "description": "A medical professional who checks teeth and repairs cavities.",
+        "descriptionNe": "दाँत जाँच्ने र किरा लागेको भाग मर्मत गर्ने स्वास्थ्यकर्मी।"
+      },
+      {
+        "word": "Astronaut",
+        "hint": "A job beyond the atmosphere",
+        "wordNe": "अन्तरिक्षयात्री",
+        "hints": {
+          "easy": "Spacesuit",
+          "medium": "Orbit",
+          "hard": "Mission"
+        },
+        "hintsNe": {
+          "easy": "अन्तरिक्षपोशाक",
+          "medium": "कक्षा",
+          "hard": "अभियान"
+        },
+        "hintNe": "वायुमण्डलपारिको काम",
+        "description": "A person who wears a special suit and travels into space.",
+        "descriptionNe": "विशेष पोशाक लगाएर अन्तरिक्षमा यात्रा गर्ने व्यक्ति।"
+      },
+      {
+        "word": "Electrician",
+        "hint": "Keeping the current flowing",
+        "wordNe": "बिजुलीमिस्त्री",
+        "hints": {
+          "easy": "Wiring",
+          "medium": "Voltage",
+          "hard": "Repair"
+        },
+        "hintsNe": {
+          "easy": "तार",
+          "medium": "भोल्टेज",
+          "hard": "मर्मत"
+        },
+        "hintNe": "विद्युत् प्रवाह कायम राख्ने",
+        "description": "A worker who installs and repairs wires, sockets, and circuits.",
+        "descriptionNe": "तार, सकेट र सर्किट जडान तथा मर्मत गर्ने कामदार।"
+      }
+    ],
+    "nameNe": "पेसाहरू"
+  },
+  {
+    "id": "brands",
+    "name": "Brands",
+    "icon": "tag",
+    "color": "#F4E0D6",
+    "description": "You know the name. Or do you?",
+    "words": [
+      {
+        "word": "Nike",
+        "hint": "A famous swoosh",
+        "wordNe": "नाइकी",
+        "hints": {
+          "easy": "Swoosh",
+          "medium": "Shoes",
+          "hard": "Athletics"
+        },
+        "hintsNe": {
+          "easy": "चिह्न",
+          "medium": "जुत्ता",
+          "hard": "खेलकुद"
+        },
+        "hintNe": "चर्चित घुमाउरो चिह्न",
+        "description": "A sportswear brand known for its swoosh logo and running shoes.",
+        "descriptionNe": "घुमाउरो चिह्न र दौडिने जुत्ताका लागि परिचित खेलपोशाक ब्रान्ड।"
+      },
+      {
+        "word": "Apple",
+        "hint": "Devices with a fruity logo",
+        "wordNe": "एप्पल",
+        "hints": {
+          "easy": "iPhone",
+          "medium": "Devices",
+          "hard": "Technology"
+        },
+        "hintsNe": {
+          "easy": "आइफोन",
+          "medium": "उपकरण",
+          "hard": "प्रविधि"
+        },
+        "hintNe": "फलको चिह्न भएका उपकरण",
+        "description": "A technology company known for the iPhone and a bitten fruit logo.",
+        "descriptionNe": "आइफोन र टोकेको फलको चिह्नका लागि परिचित प्रविधि कम्पनी।"
+      },
+      {
+        "word": "Coca-Cola",
+        "hint": "A red-labeled fizzy classic",
+        "wordNe": "कोकाकोला",
+        "hints": {
+          "easy": "Fizz",
+          "medium": "Red",
+          "hard": "Refreshment"
+        },
+        "hintsNe": {
+          "easy": "फिँज",
+          "medium": "रातो",
+          "hard": "ताजगी"
+        },
+        "hintNe": "रातो लेबलको पुरानो फिँजयुक्त पेय",
+        "description": "A famous fizzy brown drink usually sold with a red label.",
+        "descriptionNe": "प्रायः रातो लेबलमा बेचिने चर्चित खैरो फिँजयुक्त पेय।"
+      },
+      {
+        "word": "Adidas",
+        "hint": "Three familiar stripes",
+        "wordNe": "एडिडास",
+        "hints": {
+          "easy": "Stripes",
+          "medium": "Sportswear",
+          "hard": "Training"
+        },
+        "hintsNe": {
+          "easy": "धर्का",
+          "medium": "खेलपोशाक",
+          "hard": "अभ्यास"
+        },
+        "hintNe": "तीन परिचित धर्का",
+        "description": "A sportswear brand recognized by three stripes on its shoes and clothing.",
+        "descriptionNe": "जुत्ता र लुगामा तीन धर्काले चिनिने खेलपोशाक ब्रान्ड।"
+      },
+      {
+        "word": "Samsung",
+        "hint": "A galaxy in your pocket",
+        "wordNe": "सामसङ",
+        "hints": {
+          "easy": "Galaxy",
+          "medium": "Screen",
+          "hard": "Electronics"
+        },
+        "hintsNe": {
+          "easy": "ग्यालेक्सी",
+          "medium": "पर्दा",
+          "hard": "इलेक्ट्रोनिक्स"
+        },
+        "hintNe": "खल्तीभित्रको आकाशगङ्गा",
+        "description": "An electronics brand known for Galaxy phones and televisions.",
+        "descriptionNe": "ग्यालेक्सी फोन र टेलिभिजनका लागि परिचित इलेक्ट्रोनिक्स ब्रान्ड।"
+      },
+      {
+        "word": "Toyota",
+        "hint": "A reliable road companion",
+        "wordNe": "टोयोटा",
+        "hints": {
+          "easy": "Cars",
+          "medium": "Hybrid",
+          "hard": "Reliability"
+        },
+        "hintsNe": {
+          "easy": "गाडी",
+          "medium": "हाइब्रिड",
+          "hard": "भरपर्दो"
+        },
+        "hintNe": "सडकको भरपर्दो साथी",
+        "description": "A Japanese car maker known for models such as Corolla and Prius.",
+        "descriptionNe": "कोरोला र प्रियसजस्ता मोडेल बनाउने जापानी गाडी कम्पनी।"
+      },
+      {
+        "word": "Google",
+        "hint": "Where many questions begin",
+        "wordNe": "गुगल",
+        "hints": {
+          "easy": "Search",
+          "medium": "Maps",
+          "hard": "Questions"
+        },
+        "hintsNe": {
+          "easy": "खोजी",
+          "medium": "नक्सा",
+          "hard": "प्रश्न"
+        },
+        "hintNe": "धेरै प्रश्नको सुरुवात",
+        "description": "A company whose search engine helps people find information online.",
+        "descriptionNe": "अनलाइन जानकारी खोज्न मद्दत गर्ने सर्च इन्जिन भएको कम्पनी।"
+      },
+      {
+        "word": "Netflix",
+        "hint": "One more episode",
+        "wordNe": "नेटफ्लिक्स",
+        "hints": {
+          "easy": "Streaming",
+          "medium": "Episodes",
+          "hard": "Sofa"
+        },
+        "hintsNe": {
+          "easy": "प्रसारण",
+          "medium": "शृङ्खला",
+          "hard": "सोफा"
+        },
+        "hintNe": "अझै एउटा भाग",
+        "description": "A streaming service with a red N logo for films and series.",
+        "descriptionNe": "चलचित्र र शृङ्खला देखाउने रातो एन चिह्न भएको सेवा।"
+      },
+      {
+        "word": "Lego",
+        "hint": "Build it brick by brick",
+        "wordNe": "लेगो",
+        "hints": {
+          "easy": "Bricks",
+          "medium": "Building",
+          "hard": "Toys"
+        },
+        "hintsNe": {
+          "easy": "इँटा",
+          "medium": "निर्माण",
+          "hard": "खेलौना"
+        },
+        "hintNe": "इँटामाथि इँटा राखेर बनाऊ",
+        "description": "A toy brand known for small colorful bricks that snap together.",
+        "descriptionNe": "आपसमा जोडिने साना रङ्गीन इँटाका लागि परिचित खेलौना ब्रान्ड।"
+      },
+      {
+        "word": "Pepsi",
+        "hint": "A blue-labeled fizzy rival",
+        "wordNe": "पेप्सी",
+        "hints": {
+          "easy": "Cola",
+          "medium": "Blue",
+          "hard": "Refreshment"
+        },
+        "hintsNe": {
+          "easy": "पेय",
+          "medium": "नीलो",
+          "hard": "ताजगी"
+        },
+        "hintNe": "नीलो लेबलको फिँजयुक्त प्रतिस्पर्धी",
+        "description": "A fizzy cola drink associated with a red, white, and blue circle logo.",
+        "descriptionNe": "रातो, सेतो र नीलो गोलो चिह्न भएको फिँजयुक्त पेय।"
+      },
+      {
+        "word": "Spotify",
+        "hint": "A soundtrack for your day",
+        "wordNe": "स्पोटिफाइ",
+        "hints": {
+          "easy": "Playlists",
+          "medium": "Music",
+          "hard": "Headphones"
+        },
+        "hintsNe": {
+          "easy": "गीतसूची",
+          "medium": "सङ्गीत",
+          "hard": "हेडफोन"
+        },
+        "hintNe": "तपाईंको दिनभरिका गीत",
+        "description": "A music streaming service with a green circle logo and playlists.",
+        "descriptionNe": "हरियो गोलो चिह्न भएको गीत सुन्न र गीतसूची बनाउन मिल्ने सेवा।"
+      },
+      {
+        "word": "Rolex",
+        "hint": "Time with a luxury price",
+        "wordNe": "रोलेक्स",
+        "hints": {
+          "easy": "Watches",
+          "medium": "Luxury",
+          "hard": "Precision"
+        },
+        "hintsNe": {
+          "easy": "घडी",
+          "medium": "विलासिता",
+          "hard": "शुद्धता"
+        },
+        "hintNe": "महँगो मूल्यको समय",
+        "description": "A luxury watch brand with a crown logo.",
+        "descriptionNe": "मुकुटको चिह्न भएको महँगो घडीको ब्रान्ड।"
+      }
+    ],
+    "nameNe": "ब्रान्डहरू"
+  },
+  {
+    "id": "tools",
+    "name": "Tools",
+    "icon": "tool",
+    "color": "#E5E7E0",
+    "description": "The right tool for a good bluff.",
+    "words": [
+      {
+        "word": "Hammer",
+        "hint": "A nail’s worst enemy",
+        "wordNe": "हथौडा",
+        "hints": {
+          "easy": "Nails",
+          "medium": "Striking",
+          "hard": "Carpentry"
+        },
+        "hintsNe": {
+          "easy": "किला",
+          "medium": "प्रहार",
+          "hard": "सिकर्मी"
+        },
+        "hintNe": "किलाको सबैभन्दा ठूलो शत्रु",
+        "description": "A tool with a heavy head used to drive nails into wood.",
+        "descriptionNe": "काठमा किला ठोक्न प्रयोग हुने भारी टाउको भएको औजार।"
+      },
+      {
+        "word": "Screwdriver",
+        "hint": "A little twist fixes things",
+        "wordNe": "पेचकस",
+        "hints": {
+          "easy": "Screws",
+          "medium": "Twist",
+          "hard": "Repair"
+        },
+        "hintsNe": {
+          "easy": "घुमाइ",
+          "medium": "टुप्पो",
+          "hard": "मर्मत"
+        },
+        "hintNe": "सानो घुमाइले कुरा मिल्छ",
+        "description": "A tool with a narrow tip used to turn screws.",
+        "descriptionNe": "पेच घुमाउन प्रयोग हुने साँघुरो टुप्पो भएको औजार।"
+      },
+      {
+        "word": "Wrench",
+        "hint": "A grip on a stubborn bolt",
+        "wordNe": "पाना",
+        "hints": {
+          "easy": "Bolts",
+          "medium": "Grip",
+          "hard": "Mechanic"
+        },
+        "hintsNe": {
+          "easy": "बोल्ट",
+          "medium": "पकड",
+          "hard": "मिस्त्री"
+        },
+        "hintNe": "अट्किएको बोल्ट समात्ने",
+        "description": "A metal tool with jaws used to tighten or loosen nuts and bolts.",
+        "descriptionNe": "नट र बोल्ट कस्न वा खोल्न प्रयोग हुने मुख भएको धातुको औजार।"
+      },
+      {
+        "word": "Saw",
+        "hint": "Teeth that work on wood",
+        "wordNe": "आरा",
+        "hints": {
+          "easy": "Teeth",
+          "medium": "Timber",
+          "hard": "Workshop"
+        },
+        "hintsNe": {
+          "easy": "दाँती",
+          "medium": "काठ",
+          "hard": "कार्यशाला"
+        },
+        "hintNe": "काठमा काम गर्ने दाँत",
+        "description": "A blade with sharp teeth used to cut wood.",
+        "descriptionNe": "काठ काट्न प्रयोग हुने धारिला दाँती भएको पाता।"
+      },
+      {
+        "word": "Drill",
+        "hint": "Making a hole with a spin",
+        "wordNe": "ड्रिल",
+        "hints": {
+          "easy": "Holes",
+          "medium": "Spinning",
+          "hard": "Construction"
+        },
+        "hintsNe": {
+          "easy": "प्वाल",
+          "medium": "घुमाइ",
+          "hard": "निर्माण"
+        },
+        "hintNe": "घुमाएर प्वाल बनाउने",
+        "description": "A powered tool that spins a bit to make holes.",
+        "descriptionNe": "घुम्ने टुप्पोले प्वाल बनाउने बिजुलीबाट चल्ने औजार।"
+      },
+      {
+        "word": "Pliers",
+        "hint": "A pinching metal grip",
+        "wordNe": "प्लास",
+        "hints": {
+          "easy": "Jaws",
+          "medium": "Pinch",
+          "hard": "Wire"
+        },
+        "hintsNe": {
+          "easy": "बङ्गारा",
+          "medium": "चिमोटाइ",
+          "hard": "तार"
+        },
+        "hintNe": "धातुको च्याप्ने पकड",
+        "description": "A hand tool with two jaws used to grip, bend, or cut wire.",
+        "descriptionNe": "तार समात्न, बङ्ग्याउन वा काट्न प्रयोग हुने दुई मुख भएको औजार।"
+      },
+      {
+        "word": "Tape measure",
+        "hint": "Finding the exact length",
+        "wordNe": "नाप्ने फित्ता",
+        "hints": {
+          "easy": "Length",
+          "medium": "Numbers",
+          "hard": "Tailor"
+        },
+        "hintsNe": {
+          "easy": "लम्बाइ",
+          "medium": "अङ्क",
+          "hard": "दर्जी"
+        },
+        "hintNe": "ठ्याक्कै लम्बाइ पत्ता लगाउने",
+        "description": "A flexible strip marked with numbers for checking length.",
+        "descriptionNe": "लम्बाइ जाँच्न अङ्क लेखिएको लचिलो पट्टी।"
+      },
+      {
+        "word": "Ladder",
+        "hint": "A few steps higher",
+        "wordNe": "भर्‍याङ",
+        "hints": {
+          "easy": "Rungs",
+          "medium": "Climb",
+          "hard": "Height"
+        },
+        "hintsNe": {
+          "easy": "खुड्किला",
+          "medium": "चढाइ",
+          "hard": "उचाइ"
+        },
+        "hintNe": "केही खुड्किला माथि",
+        "description": "A portable frame with steps used to reach high places.",
+        "descriptionNe": "अग्लो ठाउँमा पुग्न प्रयोग हुने सार्न मिल्ने खुड्किलासहितको ढाँचा।"
+      },
+      {
+        "word": "Shovel",
+        "hint": "Moving the earth by hand",
+        "wordNe": "बेल्चा",
+        "hints": {
+          "easy": "Digging",
+          "medium": "Soil",
+          "hard": "Garden"
+        },
+        "hintsNe": {
+          "easy": "खनाइ",
+          "medium": "माटो",
+          "hard": "बगैँचा"
+        },
+        "hintNe": "हातले माटो सार्ने",
+        "description": "A tool with a broad blade used to dig and move soil.",
+        "descriptionNe": "माटो खन्न र सार्न प्रयोग हुने फराकिलो पाता भएको औजार।"
+      },
+      {
+        "word": "Axe",
+        "hint": "A sharp way to split wood",
+        "wordNe": "बन्चरो",
+        "hints": {
+          "easy": "Chopping",
+          "medium": "Timber",
+          "hard": "Handle"
+        },
+        "hintsNe": {
+          "easy": "चिराइ",
+          "medium": "काठ",
+          "hard": "बिँड"
+        },
+        "hintNe": "काठ चिर्ने धारिलो उपाय",
+        "description": "A tool with a heavy sharp head used to split logs.",
+        "descriptionNe": "मुढा चिर्न प्रयोग हुने भारी धारिलो टाउको भएको औजार।"
+      },
+      {
+        "word": "Paintbrush",
+        "hint": "Color at your fingertips",
+        "wordNe": "रङ लगाउने ब्रस",
+        "hints": {
+          "easy": "Bristles",
+          "medium": "Color",
+          "hard": "Canvas"
+        },
+        "hintsNe": {
+          "easy": "रेसा",
+          "medium": "क्यानभास",
+          "hard": "कला"
+        },
+        "hintNe": "औँलाको छेउमा रङ",
+        "description": "A handle with bristles used to spread color on a surface.",
+        "descriptionNe": "सतहमा रङ फैलाउन प्रयोग हुने रेसा जडिएको बिँड।"
+      },
+      {
+        "word": "Spirit level",
+        "hint": "Keeping things perfectly straight",
+        "wordNe": "सतह नाप्ने लेभल",
+        "hints": {
+          "easy": "Bubble",
+          "medium": "Horizontal",
+          "hard": "Builder"
+        },
+        "hintsNe": {
+          "easy": "फोका",
+          "medium": "तेर्सो",
+          "hard": "निर्माता"
+        },
+        "hintNe": "चीजलाई ठ्याक्कै सीधा राख्ने",
+        "description": "A tool with a bubble in liquid that shows whether a surface is flat.",
+        "descriptionNe": "तरलभित्रको फोकाले सतह तेर्सो छ कि छैन देखाउने औजार।"
+      }
+    ],
+    "nameNe": "औजारहरू"
+  },
+  {
+    "id": "vehicles",
+    "name": "Vehicles",
+    "icon": "car",
+    "color": "#E1E8F0",
+    "description": "Take your lies for a spin.",
+    "words": [
+      {
+        "word": "Bicycle",
+        "hint": "Powered by your legs",
+        "wordNe": "साइकल",
+        "hints": {
+          "easy": "Pedals",
+          "medium": "Chain",
+          "hard": "Exercise"
+        },
+        "hintsNe": {
+          "easy": "पेडल",
+          "medium": "चेन",
+          "hard": "व्यायाम"
+        },
+        "hintNe": "आफ्नै खुट्टाले चल्ने",
+        "description": "A two-wheeled vehicle moved by pushing pedals with your feet.",
+        "descriptionNe": "खुट्टाले पेडल थिचेर चलाइने दुई पाङ्ग्रे सवारी।"
+      },
+      {
+        "word": "Motorcycle",
+        "hint": "An engine on two wheels",
+        "wordNe": "मोटरसाइकल",
+        "hints": {
+          "easy": "Engine",
+          "medium": "Helmet",
+          "hard": "Throttle"
+        },
+        "hintsNe": {
+          "easy": "इन्जिन",
+          "medium": "हेलमेट",
+          "hard": "एक्सिलेटर"
+        },
+        "hintNe": "दुई पाङ्ग्रामा इन्जिन",
+        "description": "A two-wheeled vehicle with an engine and handlebars.",
+        "descriptionNe": "इन्जिन र ह्यान्डल भएको दुई पाङ्ग्रे सवारी।"
+      },
+      {
+        "word": "Helicopter",
+        "hint": "A spinning rooftop in the sky",
+        "wordNe": "हेलिकप्टर",
+        "hints": {
+          "easy": "Rotor",
+          "medium": "Hover",
+          "hard": "Rescue"
+        },
+        "hintsNe": {
+          "easy": "पङ्खा",
+          "medium": "मडाराइ",
+          "hard": "उद्धार"
+        },
+        "hintNe": "आकाशमा घुम्ने छानो",
+        "description": "An aircraft with spinning blades above it that can hover in one place.",
+        "descriptionNe": "माथि पङ्खा घुम्ने र एकै ठाउँमा अडिन सक्ने हवाईसाधन।"
+      },
+      {
+        "word": "Train",
+        "hint": "A long journey on rails",
+        "wordNe": "रेल",
+        "hints": {
+          "easy": "Tracks",
+          "medium": "Carriages",
+          "hard": "Station"
+        },
+        "hintsNe": {
+          "easy": "लिक",
+          "medium": "डब्बा",
+          "hard": "स्टेसन"
+        },
+        "hintNe": "लिकमा लामो यात्रा",
+        "description": "A long line of carriages pulled along railway tracks.",
+        "descriptionNe": "फलामे लिकमा तानिँदै जाने डब्बाहरूको लामो लहर।"
+      },
+      {
+        "word": "Submarine",
+        "hint": "A voyage below the surface",
+        "wordNe": "पनडुब्बी",
+        "hints": {
+          "easy": "Diving",
+          "medium": "Periscope",
+          "hard": "Depth"
+        },
+        "hintsNe": {
+          "easy": "पेरिस्कोप",
+          "medium": "डुबुल्की",
+          "hard": "गहिराइ"
+        },
+        "hintNe": "सतहमुनिको यात्रा",
+        "description": "A vessel that travels below the surface of the sea.",
+        "descriptionNe": "समुद्रको सतहमुनि यात्रा गर्ने जलसाधन।"
+      },
+      {
+        "word": "Tractor",
+        "hint": "An engine for the fields",
+        "wordNe": "ट्र्याक्टर",
+        "hints": {
+          "easy": "Plough",
+          "medium": "Fields",
+          "hard": "Harvest"
+        },
+        "hintsNe": {
+          "easy": "हलो",
+          "medium": "खेत",
+          "hard": "फसल"
+        },
+        "hintNe": "खेतका लागि इन्जिन",
+        "description": "A strong farm vehicle used to pull ploughs and other equipment.",
+        "descriptionNe": "हलो र अरू उपकरण तान्न प्रयोग हुने बलियो कृषि सवारी।"
+      },
+      {
+        "word": "Ambulance",
+        "hint": "An urgent ride to help",
+        "wordNe": "एम्बुलेन्स",
+        "hints": {
+          "easy": "Siren",
+          "medium": "Stretcher",
+          "hard": "Urgency"
+        },
+        "hintsNe": {
+          "easy": "साइरन",
+          "medium": "स्ट्रेचर",
+          "hard": "हतार"
+        },
+        "hintNe": "सहायताका लागि हतारको यात्रा",
+        "description": "An emergency vehicle with a siren that carries sick or injured people.",
+        "descriptionNe": "बिरामी वा घाइते बोक्ने साइरन भएको आपत्कालीन सवारी।"
+      },
+      {
+        "word": "Rocket",
+        "hint": "A one-way push to the stars",
+        "wordNe": "रकेट",
+        "hints": {
+          "easy": "Launch",
+          "medium": "Fuel",
+          "hard": "Space"
+        },
+        "hintsNe": {
+          "easy": "प्रक्षेपण",
+          "medium": "इन्धन",
+          "hard": "अन्तरिक्ष"
+        },
+        "hintNe": "तारातिरको धक्का",
+        "description": "A vehicle that blasts upward using powerful engines to reach space.",
+        "descriptionNe": "बलियो इन्जिनको धक्काले माथि उडेर अन्तरिक्ष पुग्ने साधन।"
+      },
+      {
+        "word": "Sailboat",
+        "hint": "A journey powered by wind",
+        "wordNe": "पालडुङ्गा",
+        "hints": {
+          "easy": "Canvas",
+          "medium": "Mast",
+          "hard": "Wind"
+        },
+        "hintsNe": {
+          "easy": "कपडा",
+          "medium": "मस्तुल",
+          "hard": "हावा"
+        },
+        "hintNe": "हावाले चल्ने यात्रा",
+        "description": "A small vessel moved across water by wind pushing a large cloth.",
+        "descriptionNe": "ठूलो कपडामा हावा ठोक्किएर पानीमा चल्ने सानो साधन।"
+      },
+      {
+        "word": "Rickshaw",
+        "hint": "A small local passenger ride",
+        "wordNe": "रिक्सा",
+        "hints": {
+          "easy": "Pedals",
+          "medium": "Passengers",
+          "hard": "Street"
+        },
+        "hintsNe": {
+          "easy": "पेडल",
+          "medium": "यात्री",
+          "hard": "गल्ली"
+        },
+        "hintNe": "सानो स्थानीय यात्रुवाहक",
+        "description": "A small three-wheeled passenger vehicle often powered by pedaling.",
+        "descriptionNe": "प्रायः पेडलले चलाइने सानो तीन पाङ्ग्रे यात्रुवाहक सवारी।"
+      },
+      {
+        "word": "Bus",
+        "hint": "Many passengers, one route",
+        "wordNe": "बस",
+        "hints": {
+          "easy": "Passengers",
+          "medium": "Stops",
+          "hard": "Route"
+        },
+        "hintsNe": {
+          "easy": "यात्री",
+          "medium": "बिसौनी",
+          "hard": "मार्ग"
+        },
+        "hintNe": "धेरै यात्रु, एउटै बाटो",
+        "description": "A large road vehicle that carries many passengers along a route.",
+        "descriptionNe": "एउटै मार्गमा धेरै यात्रु बोक्ने ठूलो सडक सवारी।"
+      },
+      {
+        "word": "Skateboard",
+        "hint": "Four little wheels under a plank",
+        "wordNe": "स्केटबोर्ड",
+        "hints": {
+          "easy": "Deck",
+          "medium": "Tricks",
+          "hard": "Wheels"
+        },
+        "hintsNe": {
+          "easy": "फल्याक",
+          "medium": "करतब",
+          "hard": "पाङ्ग्रा"
+        },
+        "hintNe": "फल्याकमुनि चार साना पाङ्ग्रा",
+        "description": "A short board with four little wheels used for riding and tricks.",
+        "descriptionNe": "गुड्न र करतब गर्न प्रयोग हुने चार साना पाङ्ग्रासहितको फल्याक।"
+      }
+    ],
+    "nameNe": "सवारीसाधन"
+  },
+  {
+    "id": "superpowers",
+    "name": "Superpowers",
+    "icon": "bolt",
+    "color": "#EEE2F5",
+    "description": "Extraordinary abilities. Ordinary liars.",
+    "words": [
+      {
+        "word": "Invisibility",
+        "hint": "Being there without being seen",
+        "wordNe": "अदृश्यता",
+        "hints": {
+          "easy": "Unseen",
+          "medium": "Hide",
+          "hard": "Stealth"
+        },
+        "hintsNe": {
+          "easy": "नदेखिने",
+          "medium": "लुकाइ",
+          "hard": "गोपनीयता"
+        },
+        "hintNe": "त्यहीँ भएर पनि नदेखिने",
+        "description": "The power to remain present while nobody can see you.",
+        "descriptionNe": "आफू त्यहीँ हुँदा पनि अरूले देख्न नसक्ने शक्ति।"
+      },
+      {
+        "word": "Teleportation",
+        "hint": "Here one second, there the next",
+        "wordNe": "तत्काल स्थानान्तरण",
+        "hints": {
+          "easy": "Instant",
+          "medium": "Distance",
+          "hard": "Arrival"
+        },
+        "hintsNe": {
+          "easy": "तुरुन्त",
+          "medium": "दूरी",
+          "hard": "आगमन"
+        },
+        "hintNe": "एकैछिनमा यहाँबाट त्यहाँ",
+        "description": "The power to disappear from one place and arrive elsewhere instantly.",
+        "descriptionNe": "एक ठाउँबाट हराएर तुरुन्तै अर्को ठाउँमा पुग्ने शक्ति।"
+      },
+      {
+        "word": "Mind reading",
+        "hint": "Hearing unspoken thoughts",
+        "wordNe": "मन पढ्ने",
+        "hints": {
+          "easy": "Thoughts",
+          "medium": "Secrets",
+          "hard": "Silence"
+        },
+        "hintsNe": {
+          "easy": "विचार",
+          "medium": "रहस्य",
+          "hard": "मौन"
+        },
+        "hintNe": "नबोलेका विचार सुन्ने",
+        "description": "The power to know what another person is thinking without them speaking.",
+        "descriptionNe": "अर्को व्यक्तिले नबोली उसले सोचेको कुरा थाहा पाउने शक्ति।"
+      },
+      {
+        "word": "Super strength",
+        "hint": "Lifting the impossible",
+        "wordNe": "अतिबल",
+        "hints": {
+          "easy": "Lifting",
+          "medium": "Muscles",
+          "hard": "Power"
+        },
+        "hintsNe": {
+          "easy": "उचाल्ने",
+          "medium": "मांसपेशी",
+          "hard": "तागत"
+        },
+        "hintNe": "असम्भव भारी उचाल्ने",
+        "description": "The power to lift huge weights that ordinary people cannot move.",
+        "descriptionNe": "साधारण मानिसले चलाउन नसक्ने भारी वस्तु उचाल्ने शक्ति।"
+      },
+      {
+        "word": "Time travel",
+        "hint": "Visiting another era",
+        "wordNe": "समय यात्रा",
+        "hints": {
+          "easy": "Past",
+          "medium": "Future",
+          "hard": "History"
+        },
+        "hintsNe": {
+          "easy": "विगत",
+          "medium": "भविष्य",
+          "hard": "इतिहास"
+        },
+        "hintNe": "अर्को युगमा पुग्ने",
+        "description": "The ability to visit the past or the future.",
+        "descriptionNe": "विगत वा भविष्यमा पुग्न सक्ने क्षमता।"
+      },
+      {
+        "word": "Flying",
+        "hint": "Leaving the ground behind",
+        "wordNe": "उड्ने शक्ति",
+        "hints": {
+          "easy": "Wings",
+          "medium": "Sky",
+          "hard": "Freedom"
+        },
+        "hintsNe": {
+          "easy": "पखेटा",
+          "medium": "आकाश",
+          "hard": "स्वतन्त्रता"
+        },
+        "hintNe": "जमिन पछाडि छोड्ने",
+        "description": "The power to move through the air without an aircraft.",
+        "descriptionNe": "हवाईजहाजबिना हावामा यात्रा गर्न सक्ने शक्ति।"
+      },
+      {
+        "word": "Shapeshifting",
+        "hint": "A different face every day",
+        "wordNe": "रूप बदल्ने",
+        "hints": {
+          "easy": "Transform",
+          "medium": "Disguise",
+          "hard": "Identity"
+        },
+        "hintsNe": {
+          "easy": "परिवर्तन",
+          "medium": "भेष",
+          "hard": "पहिचान"
+        },
+        "hintNe": "हरेक दिन फरक अनुहार",
+        "description": "The ability to change your body to look like another person or animal.",
+        "descriptionNe": "आफ्नो शरीर अर्को व्यक्ति वा जनावरजस्तो बनाउन सक्ने क्षमता।"
+      },
+      {
+        "word": "Healing",
+        "hint": "Making injuries disappear",
+        "wordNe": "निको पार्ने",
+        "hints": {
+          "easy": "Wounds",
+          "medium": "Recovery",
+          "hard": "Health"
+        },
+        "hintsNe": {
+          "easy": "घाउ",
+          "medium": "सुधार",
+          "hard": "स्वास्थ्य"
+        },
+        "hintNe": "चोट हराउने बनाउने",
+        "description": "The power to make wounds close and injuries disappear quickly.",
+        "descriptionNe": "घाउ चाँडै पुरेर चोट हराउन सक्ने शक्ति।"
+      },
+      {
+        "word": "Telekinesis",
+        "hint": "Moving things without a touch",
+        "wordNe": "मनले वस्तु चलाउने",
+        "hints": {
+          "easy": "Levitate",
+          "medium": "Objects",
+          "hard": "Focus"
+        },
+        "hintsNe": {
+          "easy": "तैराउने",
+          "medium": "सामान",
+          "hard": "एकाग्रता"
+        },
+        "hintNe": "नछोई चीज चलाउने",
+        "description": "The ability to move objects using thoughts without touching them.",
+        "descriptionNe": "नछोई विचारको भरमा सामान सार्न सक्ने क्षमता।"
+      },
+      {
+        "word": "Super speed",
+        "hint": "A blur on the horizon",
+        "wordNe": "अतिवेग",
+        "hints": {
+          "easy": "Blur",
+          "medium": "Racing",
+          "hard": "Motion"
+        },
+        "hintsNe": {
+          "easy": "धमिलो",
+          "medium": "दौड",
+          "hard": "गति"
+        },
+        "hintNe": "क्षितिजमा धमिलो आकृति",
+        "description": "The power to run so fast that others only see a blur.",
+        "descriptionNe": "अरूले धमिलो आकृति मात्र देख्ने गरी छिटो दौडिने शक्ति।"
+      },
+      {
+        "word": "Breathing underwater",
+        "hint": "No need to surface",
+        "wordNe": "पानीमुनि सास फेर्ने",
+        "hints": {
+          "easy": "Gills",
+          "medium": "Diving",
+          "hard": "Ocean"
+        },
+        "hintsNe": {
+          "easy": "गिल्स",
+          "medium": "डुबुल्की",
+          "hard": "समुद्र"
+        },
+        "hintNe": "सतहमा आउनु नपर्ने",
+        "description": "The ability to stay below the surface without needing to come up for air.",
+        "descriptionNe": "हावा लिन माथि नआई जलको सतहमुनि बस्न सक्ने क्षमता।"
+      },
+      {
+        "word": "X-ray vision",
+        "hint": "Seeing beyond the surface",
+        "wordNe": "एक्सरे दृष्टि",
+        "hints": {
+          "easy": "Bones",
+          "medium": "Transparency",
+          "hard": "Hidden"
+        },
+        "hintsNe": {
+          "easy": "हड्डी",
+          "medium": "पारदर्शिता",
+          "hard": "लुकेको"
+        },
+        "hintNe": "सतहपारि देख्ने",
+        "description": "The power to see hidden objects through walls and other surfaces.",
+        "descriptionNe": "पर्खाल र अरू सतहपारि लुकेका वस्तु देख्न सक्ने शक्ति।"
+      }
+    ],
+    "nameNe": "अलौकिक शक्ति"
+  },
+  {
+    "id": "fears",
+    "name": "Fears",
+    "icon": "ghost",
+    "color": "#E6E1EB",
+    "description": "A little spooky. A lot suspicious.",
+    "words": [
+      {
+        "word": "Heights",
+        "hint": "A long way down",
+        "wordNe": "उचाइ",
+        "hints": {
+          "easy": "Falling",
+          "medium": "Cliff",
+          "hard": "Dizziness"
+        },
+        "hintsNe": {
+          "easy": "खसाइ",
+          "medium": "भीर",
+          "hard": "रिँगटा"
+        },
+        "hintNe": "धेरै तलसम्मको दूरी",
+        "description": "The fear of looking down from a tall building or steep cliff.",
+        "descriptionNe": "अग्लो भवन वा ठाडो भीरबाट तल हेर्दा लाग्ने डर।"
+      },
+      {
+        "word": "Spiders",
+        "hint": "Eight legs are too many",
+        "wordNe": "माकुरा",
+        "hints": {
+          "easy": "Web",
+          "medium": "Eight",
+          "hard": "Crawling"
+        },
+        "hintsNe": {
+          "easy": "जालो",
+          "medium": "आठ",
+          "hard": "घस्राइ"
+        },
+        "hintNe": "आठवटा खुट्टा पनि धेरै",
+        "description": "Small creatures with eight legs that often make webs.",
+        "descriptionNe": "प्रायः जालो बनाउने आठ खुट्टा भएका साना जीव।"
+      },
+      {
+        "word": "Darkness",
+        "hint": "When the lights go out",
+        "wordNe": "अँध्यारो",
+        "hints": {
+          "easy": "Unlit",
+          "medium": "Shadows",
+          "hard": "Night"
+        },
+        "hintsNe": {
+          "easy": "उज्यालोहीन",
+          "medium": "छाया",
+          "hard": "रात"
+        },
+        "hintNe": "बत्ती निभेपछि",
+        "description": "The absence of light that makes it hard to see what is around you.",
+        "descriptionNe": "वरिपरि के छ देख्न गाह्रो हुने उज्यालोको अभाव।"
+      },
+      {
+        "word": "Public speaking",
+        "hint": "All eyes on you",
+        "wordNe": "सार्वजनिक भाषण",
+        "hints": {
+          "easy": "Audience",
+          "medium": "Microphone",
+          "hard": "Nerves"
+        },
+        "hintsNe": {
+          "easy": "श्रोता",
+          "medium": "माइक",
+          "hard": "घबराहट"
+        },
+        "hintNe": "सबैका आँखा तपाईंमा",
+        "description": "Standing in front of an audience to give a speech can feel frightening.",
+        "descriptionNe": "श्रोताका अगाडि उभिएर भाषण गर्दा डर लाग्न सक्छ।"
+      },
+      {
+        "word": "Snakes",
+        "hint": "A slithering surprise",
+        "wordNe": "सर्प",
+        "hints": {
+          "easy": "Slither",
+          "medium": "Fangs",
+          "hard": "Venom"
+        },
+        "hintsNe": {
+          "easy": "घस्राइ",
+          "medium": "दाह्रा",
+          "hard": "विष"
+        },
+        "hintNe": "घस्रिँदै आएको अचम्म",
+        "description": "Long legless reptiles that slither and sometimes have venomous fangs.",
+        "descriptionNe": "खुट्टा नभएका घस्रने लामा जीव जसका दाह्रामा कहिलेकाहीँ विष हुन्छ।"
+      },
+      {
+        "word": "Clowns",
+        "hint": "A painted smile feels wrong",
+        "wordNe": "जोकर",
+        "hints": {
+          "easy": "Makeup",
+          "medium": "Circus",
+          "hard": "Costume"
+        },
+        "hintsNe": {
+          "easy": "शृङ्गार",
+          "medium": "सर्कस",
+          "hard": "पोशाक"
+        },
+        "hintNe": "रङ्गिएको मुस्कान अनौठो लाग्छ",
+        "description": "Performers with painted faces, bright costumes, and exaggerated smiles.",
+        "descriptionNe": "रङ्गिएको अनुहार, चम्किलो लुगा र ठूला मुस्कान भएका कलाकार।"
+      },
+      {
+        "word": "Deep water",
+        "hint": "The bottom is out of sight",
+        "wordNe": "गहिरो पानी",
+        "hints": {
+          "easy": "Drowning",
+          "medium": "Depth",
+          "hard": "Ocean"
+        },
+        "hintsNe": {
+          "easy": "डुबाइ",
+          "medium": "गहिराइ",
+          "hard": "समुद्र"
+        },
+        "hintNe": "पिँध नै नदेखिने",
+        "description": "A place to swim where the bottom is far below and cannot be seen.",
+        "descriptionNe": "पिँध निकै तल भएको र नदेखिने पौडिने ठाउँ।"
+      },
+      {
+        "word": "Thunder",
+        "hint": "The sky makes a loud complaint",
+        "wordNe": "गर्जन",
+        "hints": {
+          "easy": "Boom",
+          "medium": "Storm",
+          "hard": "Clouds"
+        },
+        "hintsNe": {
+          "easy": "गड्याङ",
+          "medium": "आँधी",
+          "hard": "बादल"
+        },
+        "hintNe": "आकाशको चर्को गुनासो",
+        "description": "A loud rumbling sound from the sky during a storm.",
+        "descriptionNe": "आँधीबेहरीमा आकाशबाट आउने ठूलो गडगडाहट।"
+      },
+      {
+        "word": "Needles",
+        "hint": "A tiny sharp appointment",
+        "wordNe": "सुई",
+        "hints": {
+          "easy": "Injection",
+          "medium": "Sharp",
+          "hard": "Clinic"
+        },
+        "hintsNe": {
+          "easy": "इन्जेक्सन",
+          "medium": "तिखो",
+          "hard": "क्लिनिक"
+        },
+        "hintNe": "सानो धारिलो भेट",
+        "description": "Thin sharp metal points used for injections or sewing.",
+        "descriptionNe": "इन्जेक्सन दिन वा सिलाउन प्रयोग हुने मसिना तिखा धातुका टुप्पा।"
+      },
+      {
+        "word": "Small spaces",
+        "hint": "Not enough room to breathe",
+        "wordNe": "साँघुरो ठाउँ",
+        "hints": {
+          "easy": "Cramped",
+          "medium": "Trapped",
+          "hard": "Confinement"
+        },
+        "hintsNe": {
+          "easy": "कोचिएको",
+          "medium": "थुनिएको",
+          "hard": "बन्देज"
+        },
+        "hintNe": "सास फेर्न पनि ठाउँ नपुग्ने",
+        "description": "Tight enclosed areas where it feels difficult to move or escape.",
+        "descriptionNe": "चल्न वा बाहिर निस्कन गाह्रो लाग्ने कसिलो बन्द क्षेत्र।"
+      },
+      {
+        "word": "Ghosts",
+        "hint": "An unwelcome invisible guest",
+        "wordNe": "भूत",
+        "hints": {
+          "easy": "Haunting",
+          "medium": "Spirits",
+          "hard": "Midnight"
+        },
+        "hintsNe": {
+          "easy": "तर्साइ",
+          "medium": "आत्मा",
+          "hard": "मध्यरात"
+        },
+        "hintNe": "नबोलाएको अदृश्य पाहुना",
+        "description": "Spirits said to haunt houses and frighten people at night.",
+        "descriptionNe": "घरमा बास बसेर राति मानिसलाई तर्साउने भनिने आत्माहरू।"
+      },
+      {
+        "word": "Being alone",
+        "hint": "No one else is around",
+        "wordNe": "एक्लोपन",
+        "hints": {
+          "easy": "Solitude",
+          "medium": "Silence",
+          "hard": "Isolation"
+        },
+        "hintsNe": {
+          "easy": "सुनसान",
+          "medium": "मौन",
+          "hard": "अलगाव"
+        },
+        "hintNe": "वरिपरि अरू कोही छैन",
+        "description": "The unsettling feeling of having nobody nearby for company or help.",
+        "descriptionNe": "साथ दिन वा मद्दत गर्न वरिपरि कोही नहुँदाको असहज अनुभूति।"
+      }
+    ],
+    "nameNe": "डरहरू"
+  },
+  {
+    "id": "inventions",
+    "name": "Inventions",
+    "icon": "bulb",
+    "color": "#F4EDCE",
+    "description": "Bright ideas and brilliant bluffs.",
+    "words": [
+      {
+        "word": "Telephone",
+        "hint": "A voice across the distance",
+        "wordNe": "टेलिफोन",
+        "hints": {
+          "easy": "Calls",
+          "medium": "Receiver",
+          "hard": "Distance"
+        },
+        "hintsNe": {
+          "easy": "कल",
+          "medium": "रिसिभर",
+          "hard": "दूरी"
+        },
+        "hintNe": "टाढासम्म पुगेको आवाज",
+        "description": "A device that lets people speak to each other across long distances.",
+        "descriptionNe": "टाढा रहेका मानिसलाई एकअर्कासँग बोल्न मिल्ने उपकरण।"
+      },
+      {
+        "word": "Wheel",
+        "hint": "The original rolling idea",
+        "wordNe": "पाङ्ग्रा",
+        "hints": {
+          "easy": "Round",
+          "medium": "Axle",
+          "hard": "Transport"
+        },
+        "hintsNe": {
+          "easy": "गोलो",
+          "medium": "धुरा",
+          "hard": "यातायात"
+        },
+        "hintNe": "गुड्ने पहिलो सोच",
+        "description": "A round part that turns around an axle to help vehicles move.",
+        "descriptionNe": "सवारी गुडाउन धुरामा घुम्ने गोलो भाग।"
+      },
+      {
+        "word": "Light bulb",
+        "hint": "A bright replacement for a flame",
+        "wordNe": "बिजुली बत्ती",
+        "hints": {
+          "easy": "Glow",
+          "medium": "Socket",
+          "hard": "Electricity"
+        },
+        "hintsNe": {
+          "easy": "तन्तु",
+          "medium": "सकेट",
+          "hard": "ऊर्जा"
+        },
+        "hintNe": "ज्वालाको उज्यालो विकल्प",
+        "description": "A glass object that produces light when connected to electricity.",
+        "descriptionNe": "विद्युत् जोड्दा उज्यालो दिने सिसाको वस्तु।"
+      },
+      {
+        "word": "Printing press",
+        "hint": "Making words for the masses",
+        "wordNe": "छापाखाना",
+        "hints": {
+          "easy": "Ink",
+          "medium": "Copies",
+          "hard": "Books"
+        },
+        "hintsNe": {
+          "easy": "मसी",
+          "medium": "प्रति",
+          "hard": "किताब"
+        },
+        "hintNe": "धेरैका लागि शब्द छाप्ने",
+        "description": "A machine that puts inked text onto many sheets of paper.",
+        "descriptionNe": "धेरै कागजमा मसीले अक्षर छाप्ने यन्त्र।"
+      },
+      {
+        "word": "Internet",
+        "hint": "A world connected",
+        "wordNe": "इन्टरनेट",
+        "hints": {
+          "easy": "Network",
+          "medium": "Web",
+          "hard": "Connection"
+        },
+        "hintsNe": {
+          "easy": "सञ्जाल",
+          "medium": "वेब",
+          "hard": "सम्पर्क"
+        },
+        "hintNe": "जोडिएको संसार",
+        "description": "A worldwide network that connects computers and lets people share information.",
+        "descriptionNe": "कम्प्युटर जोडेर जानकारी आदानप्रदान गराउने विश्वव्यापी सञ्जाल।"
+      },
+      {
+        "word": "Airplane",
+        "hint": "A machine that conquered the sky",
+        "wordNe": "हवाईजहाज",
+        "hints": {
+          "easy": "Wings",
+          "medium": "Runway",
+          "hard": "Travel"
+        },
+        "hintsNe": {
+          "easy": "पखेटा",
+          "medium": "धावनमार्ग",
+          "hard": "यात्रा"
+        },
+        "hintNe": "आकाश जितेको यन्त्र",
+        "description": "A winged machine that carries passengers through the sky.",
+        "descriptionNe": "पखेटाको सहाराले आकाशमा यात्रु बोक्ने यन्त्र।"
+      },
+      {
+        "word": "Camera",
+        "hint": "A moment captured",
+        "wordNe": "क्यामेरा",
+        "hints": {
+          "easy": "Lens",
+          "medium": "Shutter",
+          "hard": "Memories"
+        },
+        "hintsNe": {
+          "easy": "लेन्स",
+          "medium": "सटर",
+          "hard": "सम्झना"
+        },
+        "hintNe": "कैद गरिएको क्षण",
+        "description": "A device with a lens that captures photographs or videos.",
+        "descriptionNe": "लेन्सको सहायताले तस्बिर वा भिडियो खिच्ने उपकरण।"
+      },
+      {
+        "word": "Refrigerator",
+        "hint": "Keeping yesterday’s meal fresh",
+        "wordNe": "फ्रिज",
+        "hints": {
+          "easy": "Cooling",
+          "medium": "Freshness",
+          "hard": "Kitchen"
+        },
+        "hintsNe": {
+          "easy": "शीतलता",
+          "medium": "ताजापन",
+          "hard": "भान्सा"
+        },
+        "hintNe": "हिजोको खाना ताजा राख्ने",
+        "description": "An appliance that keeps food and drinks cold and fresh.",
+        "descriptionNe": "खाना र पेय चिसो तथा ताजा राख्ने उपकरण।"
+      },
+      {
+        "word": "Compass",
+        "hint": "Finding your direction",
+        "wordNe": "कम्पास",
+        "hints": {
+          "easy": "North",
+          "medium": "Needle",
+          "hard": "Navigation"
+        },
+        "hintsNe": {
+          "easy": "उत्तर",
+          "medium": "सुई",
+          "hard": "दिशा"
+        },
+        "hintNe": "आफ्नो दिशा पत्ता लगाउने",
+        "description": "A small device with a magnetic needle that points north.",
+        "descriptionNe": "चुम्बकीय सुईले उत्तर देखाउने सानो उपकरण।"
+      },
+      {
+        "word": "Microscope",
+        "hint": "Discovering the very tiny",
+        "wordNe": "सूक्ष्मदर्शक",
+        "hints": {
+          "easy": "Magnify",
+          "medium": "Cells",
+          "hard": "Discovery"
+        },
+        "hintsNe": {
+          "easy": "ठुल्याइ",
+          "medium": "कोष",
+          "hard": "खोज"
+        },
+        "hintNe": "अति सानो कुरा पत्ता लगाउने",
+        "description": "An instrument that makes tiny things such as cells look much larger.",
+        "descriptionNe": "कोषजस्ता अति साना वस्तु धेरै ठूला देखाउने उपकरण।"
+      },
+      {
+        "word": "Steam engine",
+        "hint": "Hot water put to work",
+        "wordNe": "बाफ इन्जिन",
+        "hints": {
+          "easy": "Boiler",
+          "medium": "Piston",
+          "hard": "Industry"
+        },
+        "hintsNe": {
+          "easy": "बोइलर",
+          "medium": "पिस्टन",
+          "hard": "उद्योग"
+        },
+        "hintNe": "तातो पानीलाई काम लगाउने",
+        "description": "A machine that uses heated water vapor to move pistons.",
+        "descriptionNe": "तातो जलवाष्पले पिस्टन चलाउने यन्त्र।"
+      },
+      {
+        "word": "Battery",
+        "hint": "Energy saved for later",
+        "wordNe": "ब्याट्री",
+        "hints": {
+          "easy": "Charge",
+          "medium": "Cells",
+          "hard": "Storage"
+        },
+        "hintsNe": {
+          "easy": "चार्ज",
+          "medium": "सेल",
+          "hard": "भण्डारण"
+        },
+        "hintNe": "पछिका लागि जोगाएको ऊर्जा",
+        "description": "A small container that stores energy to power electrical devices.",
+        "descriptionNe": "विद्युतीय उपकरण चलाउन ऊर्जा सञ्चय गर्ने सानो वस्तु।"
+      }
+    ],
+    "nameNe": "आविष्कार"
+  },
+  {
+    "id": "celebrities",
+    "name": "Celebrities",
+    "icon": "star",
+    "color": "#F4E2DC",
+    "description": "Famous faces. Poker faces.",
+    "words": [
+      {
+        "word": "Taylor Swift",
+        "hint": "An era of catchy songs",
+        "wordNe": "टेलर स्विफ्ट",
+        "hints": {
+          "easy": "Eras",
+          "medium": "Songwriting",
+          "hard": "Stage"
+        },
+        "hintsNe": {
+          "easy": "एराज",
+          "medium": "गीतरचना",
+          "hard": "मञ्च"
+        },
+        "hintNe": "मनमा बस्ने गीतहरूको युग",
+        "description": "An American singer known for the Eras Tour and songs about relationships.",
+        "descriptionNe": "एराज टुर र सम्बन्धबारेका गीतका लागि चर्चित अमेरिकी गायिका।"
+      },
+      {
+        "word": "Lionel Messi",
+        "hint": "An Argentine football magician",
+        "wordNe": "लियोनेल मेस्सी",
+        "hints": {
+          "easy": "Argentina",
+          "medium": "Dribbling",
+          "hard": "Trophy"
+        },
+        "hintsNe": {
+          "easy": "अर्जेन्टिना",
+          "medium": "छक्याइ",
+          "hard": "उपाधि"
+        },
+        "hintNe": "अर्जेन्टिनाका फुटबल जादुगर",
+        "description": "An Argentine football star known for his dribbling and World Cup victory.",
+        "descriptionNe": "बल छक्याउने कला र विश्वकप जितका लागि चर्चित अर्जेन्टिनी फुटबल खेलाडी।"
+      },
+      {
+        "word": "Cristiano Ronaldo",
+        "hint": "A Portuguese goal machine",
+        "wordNe": "क्रिस्टियानो रोनाल्डो",
+        "hints": {
+          "easy": "Portugal",
+          "medium": "Goals",
+          "hard": "Fitness"
+        },
+        "hintsNe": {
+          "easy": "पोर्चुगल",
+          "medium": "गोल",
+          "hard": "तन्दुरुस्ती"
+        },
+        "hintNe": "पोर्चुगलका गोल मेसिन",
+        "description": "A Portuguese football star known for scoring goals and his Siu celebration.",
+        "descriptionNe": "धेरै गोल र सिउ उत्सवका लागि चर्चित पोर्चुगाली फुटबल खेलाडी।"
+      },
+      {
+        "word": "Shah Rukh Khan",
+        "hint": "Bollywood’s king of romance",
+        "wordNe": "शाहरुख खान",
+        "hints": {
+          "easy": "Bollywood",
+          "medium": "Romance",
+          "hard": "Cinema"
+        },
+        "hintsNe": {
+          "easy": "बलिउड",
+          "medium": "प्रेम",
+          "hard": "सिनेमा"
+        },
+        "hintNe": "बलिउडका रोमान्सका राजा",
+        "description": "A Bollywood actor often called the king of romance.",
+        "descriptionNe": "प्रेमकथाका राजा भनेर चिनिने बलिउड अभिनेता।"
+      },
+      {
+        "word": "Beyoncé",
+        "hint": "The queen of the hive",
+        "wordNe": "बियोन्से",
+        "hints": {
+          "easy": "Vocals",
+          "medium": "Dance",
+          "hard": "Concert"
+        },
+        "hintsNe": {
+          "easy": "स्वर",
+          "medium": "नृत्य",
+          "hard": "कन्सर्ट"
+        },
+        "hintNe": "चाहनेहरूको रानी",
+        "description": "An American singer known for powerful vocals and the song Single Ladies.",
+        "descriptionNe": "दमदार स्वर र सिङ्गल लेडिज गीतका लागि चर्चित अमेरिकी गायिका।"
+      },
+      {
+        "word": "Jackie Chan",
+        "hint": "Stunts with a smile",
+        "wordNe": "ज्याकी च्यान",
+        "hints": {
+          "easy": "Stunts",
+          "medium": "Comedy",
+          "hard": "Action"
+        },
+        "hintsNe": {
+          "easy": "करतब",
+          "medium": "हास्य",
+          "hard": "एक्सन"
+        },
+        "hintNe": "मुस्कानसहितका साहसिक करतब",
+        "description": "A Hong Kong action star famous for comic fights and daring stunts.",
+        "descriptionNe": "हास्यपूर्ण लडाइँ र साहसिक करतबका लागि चर्चित हङकङका अभिनेता।"
+      },
+      {
+        "word": "Adele",
+        "hint": "A powerful voice from London",
+        "wordNe": "अडेल",
+        "hints": {
+          "easy": "Ballads",
+          "medium": "Voice",
+          "hard": "London"
+        },
+        "hintsNe": {
+          "easy": "भावगीत",
+          "medium": "स्वर",
+          "hard": "लन्डन"
+        },
+        "hintNe": "लन्डनबाट आएको दमदार स्वर",
+        "description": "A British singer known for a powerful voice and the song Hello.",
+        "descriptionNe": "दमदार स्वर र हेलो गीतका लागि चर्चित बेलायती गायिका।"
+      },
+      {
+        "word": "Dwayne Johnson",
+        "hint": "A wrestler turned action star",
+        "wordNe": "ड्वेन जोन्सन",
+        "hints": {
+          "easy": "Wrestling",
+          "medium": "Muscles",
+          "hard": "Hollywood"
+        },
+        "hintsNe": {
+          "easy": "कुस्ती",
+          "medium": "मांसपेशी",
+          "hard": "हलिउड"
+        },
+        "hintNe": "पहलमानबाट एक्सन नायक",
+        "description": "A muscular wrestler turned film star known as The Rock.",
+        "descriptionNe": "द रक नामले चिनिने बलिया पहलमानबाट बनेका चलचित्र अभिनेता।"
+      },
+      {
+        "word": "Priyanka Chopra",
+        "hint": "From Bollywood to Hollywood",
+        "wordNe": "प्रियङ्का चोपडा",
+        "hints": {
+          "easy": "Bollywood",
+          "medium": "Actress",
+          "hard": "Hollywood"
+        },
+        "hintsNe": {
+          "easy": "बलिउड",
+          "medium": "अभिनेत्री",
+          "hard": "हलिउड"
+        },
+        "hintNe": "बलिउडबाट हलिउडसम्म",
+        "description": "An Indian actress and former Miss World who also works in Hollywood.",
+        "descriptionNe": "हलिउडमा पनि काम गर्ने भारतीय अभिनेत्री तथा पूर्व मिस वर्ल्ड।"
+      },
+      {
+        "word": "Snoop Dogg",
+        "hint": "A laid-back rap legend",
+        "wordNe": "स्नुप डग",
+        "hints": {
+          "easy": "Rap",
+          "medium": "Beats",
+          "hard": "California"
+        },
+        "hintsNe": {
+          "easy": "र्‍याप",
+          "medium": "ताल",
+          "hard": "क्यालिफोर्निया"
+        },
+        "hintNe": "शान्त शैलीका चर्चित र्‍यापर",
+        "description": "An American rapper known for his relaxed voice and West Coast style.",
+        "descriptionNe": "शान्त स्वर र वेस्ट कोस्ट शैलीका लागि चर्चित अमेरिकी र्‍यापर।"
+      },
+      {
+        "word": "Rajesh Hamal",
+        "hint": "Nepal’s towering movie icon",
+        "wordNe": "राजेश हमाल",
+        "hints": {
+          "easy": "Mahanayak",
+          "medium": "Acting",
+          "hard": "Nepal"
+        },
+        "hintsNe": {
+          "easy": "महानायक",
+          "medium": "अभिनय",
+          "hard": "नेपाल"
+        },
+        "hintNe": "नेपाली चलचित्रका अग्ला प्रतीक",
+        "description": "A tall Nepali film star widely called Mahanayak.",
+        "descriptionNe": "महानायक भनेर चिनिने अग्ला नेपाली चलचित्र अभिनेता।"
+      },
+      {
+        "word": "Michael Jackson",
+        "hint": "A legendary moonwalk",
+        "wordNe": "माइकल ज्याक्सन",
+        "hints": {
+          "easy": "Moonwalk",
+          "medium": "Glove",
+          "hard": "Pop"
+        },
+        "hintsNe": {
+          "easy": "मुनवाक",
+          "medium": "पन्जा",
+          "hard": "पप"
+        },
+        "hintNe": "चर्चित मुनवाक नाच",
+        "description": "A pop star famous for the moonwalk, a single glove, and Thriller.",
+        "descriptionNe": "मुनवाक, एउटा पन्जा र थ्रिलरका लागि चर्चित पप गायक।"
+      }
+    ],
+    "nameNe": "चर्चित व्यक्ति"
+  },
+  {
+    "id": "games",
+    "name": "Games",
+    "icon": "controller",
+    "color": "#E4E6F2",
+    "description": "A game within the game.",
+    "words": [
+      {
+        "word": "Minecraft",
+        "hint": "A world made of blocks",
+        "wordNe": "माइनक्राफ्ट",
+        "hints": {
+          "easy": "Blocks",
+          "medium": "Pickaxe",
+          "hard": "Building"
+        },
+        "hintsNe": {
+          "easy": "ब्लक",
+          "medium": "गल",
+          "hard": "निर्माण"
+        },
+        "hintNe": "ब्लकले बनेको संसार",
+        "description": "A game where players build and explore a world made of blocks.",
+        "descriptionNe": "ब्लकले बनेको संसारमा निर्माण र खोजी गर्ने गेम।"
+      },
+      {
+        "word": "Chess",
+        "hint": "A kingdom on a checkered board",
+        "wordNe": "चेस",
+        "hints": {
+          "easy": "Checkmate",
+          "medium": "Knights",
+          "hard": "Strategy"
+        },
+        "hintsNe": {
+          "easy": "चेकमेट",
+          "medium": "घोडा",
+          "hard": "रणनीति"
+        },
+        "hintNe": "कोठे पाटीको राज्य",
+        "description": "A board game where kings, queens, and knights battle toward checkmate.",
+        "descriptionNe": "राजा, रानी र घोडा चलाएर मात दिने बोर्ड खेल।"
+      },
+      {
+        "word": "Ludo",
+        "hint": "Four colors race home",
+        "wordNe": "लुडो",
+        "hints": {
+          "easy": "Dice",
+          "medium": "Tokens",
+          "hard": "Home"
+        },
+        "hintsNe": {
+          "easy": "पासा",
+          "medium": "गोटी",
+          "hard": "घर"
+        },
+        "hintNe": "चार रङ घरतिर दौडिन्छन्",
+        "description": "A board game where four colors of tokens race home using dice.",
+        "descriptionNe": "पासा फालेर चार रङका गोटी घर पुर्‍याउने बोर्ड खेल।"
+      },
+      {
+        "word": "PUBG",
+        "hint": "The last survivor wins",
+        "wordNe": "पब्जी",
+        "hints": {
+          "easy": "Survival",
+          "medium": "Parachute",
+          "hard": "Squad"
+        },
+        "hintsNe": {
+          "easy": "बचाइ",
+          "medium": "प्यारासुट",
+          "hard": "टोली"
+        },
+        "hintNe": "अन्तिमसम्म बाँच्नेको जित",
+        "description": "A battle game where players parachute onto a map and try to be the last alive.",
+        "descriptionNe": "प्यारासुटबाट झरेर अन्तिमसम्म बाँच्न खोज्ने लडाइँको गेम।"
+      },
+      {
+        "word": "Mario Kart",
+        "hint": "A very chaotic race",
+        "wordNe": "मारियो कार्ट",
+        "hints": {
+          "easy": "Shells",
+          "medium": "Racing",
+          "hard": "Tracks"
+        },
+        "hintsNe": {
+          "easy": "खबटा",
+          "medium": "दौड",
+          "hard": "ट्र्याक"
+        },
+        "hintNe": "धेरै अस्तव्यस्त दौड",
+        "description": "A colorful racing game where drivers throw shells and slip on bananas.",
+        "descriptionNe": "चालकले खबटा फाल्ने र केराको बोक्रामा चिप्लिने रङ्गीन दौडको गेम।"
+      },
+      {
+        "word": "Monopoly",
+        "hint": "Buy the whole neighborhood",
+        "wordNe": "मोनोपोली",
+        "hints": {
+          "easy": "Property",
+          "medium": "Rent",
+          "hard": "Money"
+        },
+        "hintsNe": {
+          "easy": "सम्पत्ति",
+          "medium": "भाडा",
+          "hard": "पैसा"
+        },
+        "hintNe": "पूरै छिमेक किन्नु",
+        "description": "A board game about buying properties, charging rent, and collecting money.",
+        "descriptionNe": "जग्गा किन्ने, भाडा लिने र पैसा जम्मा गर्ने बोर्ड खेल।"
+      },
+      {
+        "word": "Candy Crush",
+        "hint": "A sweet matching puzzle",
+        "wordNe": "क्यान्डी क्रस",
+        "hints": {
+          "easy": "Sweets",
+          "medium": "Matching",
+          "hard": "Puzzle"
+        },
+        "hintsNe": {
+          "easy": "मिठाई",
+          "medium": "मिलान",
+          "hard": "पहेली"
+        },
+        "hintNe": "गुलियो मिलाउने पहेली",
+        "description": "A puzzle game where players line up matching colorful sweets.",
+        "descriptionNe": "मिल्ने रङ्गीन मिठाईलाई लहरमा राख्ने पहेली गेम।"
+      },
+      {
+        "word": "Among Us",
+        "hint": "Someone aboard is pretending",
+        "wordNe": "अमङ अस",
+        "hints": {
+          "easy": "Impostor",
+          "medium": "Tasks",
+          "hard": "Spaceship"
+        },
+        "hintsNe": {
+          "easy": "छद्मभेषी",
+          "medium": "काम",
+          "hard": "अन्तरिक्षयान"
+        },
+        "hintNe": "जहाजभित्र कोही नक्कल गर्दैछ",
+        "description": "A spaceship game where crewmates complete tasks while a hidden impostor sabotages them.",
+        "descriptionNe": "जहाजमा काम गरिरहेका साथीलाई लुकेको छद्मभेषीले बाधा दिने गेम।"
+      },
+      {
+        "word": "Tetris",
+        "hint": "Falling shapes find their place",
+        "wordNe": "टेट्रिस",
+        "hints": {
+          "easy": "Shapes",
+          "medium": "Rows",
+          "hard": "Stacking"
+        },
+        "hintsNe": {
+          "easy": "आकार",
+          "medium": "पङ्क्ति",
+          "hard": "चाङ"
+        },
+        "hintNe": "खस्दै गरेका आकारले ठाउँ पाउँछन्",
+        "description": "A puzzle game where falling blocks are rotated to form complete rows.",
+        "descriptionNe": "खसिरहेका ब्लक घुमाएर पूरा पङ्क्ति बनाउने पहेली गेम।"
+      },
+      {
+        "word": "Clash of Clans",
+        "hint": "Build a village, defend it",
+        "wordNe": "क्ल्यास अफ क्ल्यान्स",
+        "hints": {
+          "easy": "Village",
+          "medium": "Raids",
+          "hard": "Defense"
+        },
+        "hintsNe": {
+          "easy": "गाउँ",
+          "medium": "आक्रमण",
+          "hard": "रक्षा"
+        },
+        "hintNe": "गाउँ बनाऊ र जोगाऊ",
+        "description": "A strategy game about building a village and raiding other players.",
+        "descriptionNe": "गाउँ बनाउने र अरू खेलाडीमाथि आक्रमण गर्ने रणनीतिक गेम।"
+      },
+      {
+        "word": "Pokémon Go",
+        "hint": "Catch creatures on your walk",
+        "wordNe": "पोकेमोन गो",
+        "hints": {
+          "easy": "Catching",
+          "medium": "Walking",
+          "hard": "Map"
+        },
+        "hintsNe": {
+          "easy": "समात्ने",
+          "medium": "हिँडाइ",
+          "hard": "नक्सा"
+        },
+        "hintNe": "हिँड्दाहिँड्दै जीव समात्ने",
+        "description": "A mobile game where players walk outdoors to catch virtual creatures.",
+        "descriptionNe": "बाहिर हिँड्दै काल्पनिक जीव समात्ने मोबाइल गेम।"
+      },
+      {
+        "word": "Grand Theft Auto",
+        "hint": "An open city of trouble",
+        "wordNe": "ग्रान्ड थेफ्ट अटो",
+        "hints": {
+          "easy": "Crime",
+          "medium": "Driving",
+          "hard": "City"
+        },
+        "hintsNe": {
+          "easy": "अपराध",
+          "medium": "चालक",
+          "hard": "सहर"
+        },
+        "hintNe": "खुला सहरमा झमेला",
+        "description": "An open world crime game with car chases and city missions.",
+        "descriptionNe": "गाडीको लखेटाइ र सहरका अभियान भएको खुला संसारको अपराध गेम।"
+      }
+    ],
+    "nameNe": "गेमहरू"
+  },
+  {
+    "id": "anime",
+    "name": "Anime",
+    "icon": "sparkles",
+    "color": "#F2DFE9",
+    "description": "For the main characters.",
+    "words": [
+      {
+        "word": "Naruto",
+        "hint": "A ninja with a big dream",
+        "wordNe": "नारुतो",
+        "hints": {
+          "easy": "Ninja",
+          "medium": "Ramen",
+          "hard": "Friendship"
+        },
+        "hintsNe": {
+          "easy": "निन्जा",
+          "medium": "रामेन",
+          "hard": "मित्रता"
+        },
+        "hintNe": "ठूलो सपना बोकेको निन्जा",
+        "description": "An anime about an orange-clad ninja who dreams of leading his village.",
+        "descriptionNe": "आफ्नो गाउँको नेता बन्ने सपना देख्ने सुन्तला लुगा लगाएको निन्जाको कथा।"
+      },
+      {
+        "word": "One Piece",
+        "hint": "A pirate’s very long adventure",
+        "wordNe": "वन पिस",
+        "hints": {
+          "easy": "Pirates",
+          "medium": "Treasure",
+          "hard": "Adventure"
+        },
+        "hintsNe": {
+          "easy": "समुद्रीडकैत",
+          "medium": "खजाना",
+          "hard": "साहस"
+        },
+        "hintNe": "समुद्री डाकुको धेरै लामो यात्रा",
+        "description": "An anime about a rubber-bodied pirate searching for a legendary treasure.",
+        "descriptionNe": "पौराणिक खजाना खोज्ने रबरजस्तो शरीर भएको समुद्री डाकुको कथा।"
+      },
+      {
+        "word": "Dragon Ball",
+        "hint": "A wish-granting collection",
+        "wordNe": "ड्रागन बल",
+        "hints": {
+          "easy": "Wishes",
+          "medium": "Fighting",
+          "hard": "Training"
+        },
+        "hintsNe": {
+          "easy": "इच्छा",
+          "medium": "लडाइँ",
+          "hard": "अभ्यास"
+        },
+        "hintNe": "इच्छा पूरा गर्ने सङ्ग्रह",
+        "description": "An anime where Goku fights powerful enemies and magical orbs grant wishes.",
+        "descriptionNe": "गोकुले बलिया शत्रुसँग लड्ने र जादुका गोलाले इच्छा पूरा गर्ने कथा।"
+      },
+      {
+        "word": "Death Note",
+        "hint": "A dangerous notebook",
+        "wordNe": "डेथ नोट",
+        "hints": {
+          "easy": "Notebook",
+          "medium": "Names",
+          "hard": "Justice"
+        },
+        "hintsNe": {
+          "easy": "कापी",
+          "medium": "नाम",
+          "hard": "न्याय"
+        },
+        "hintNe": "खतरनाक कापी",
+        "description": "An anime about a notebook that kills anyone whose name is written in it.",
+        "descriptionNe": "नाम लेखेको मानिस मर्ने जादुयी कापीको कथा।"
+      },
+      {
+        "word": "Attack on Titan",
+        "hint": "Giants beyond the walls",
+        "wordNe": "अट्याक अन टाइटन",
+        "hints": {
+          "easy": "Giants",
+          "medium": "Walls",
+          "hard": "Survival"
+        },
+        "hintsNe": {
+          "easy": "दैत्य",
+          "medium": "पर्खाल",
+          "hard": "बचाइ"
+        },
+        "hintNe": "पर्खालपारिका दैत्य",
+        "description": "An anime about soldiers defending walled cities from enormous humanlike creatures.",
+        "descriptionNe": "विशाल मान्छेजस्ता जीवबाट पर्खालले घेरिएका सहर बचाउने सैनिकहरूको कथा।"
+      },
+      {
+        "word": "Demon Slayer",
+        "hint": "A sword against the darkness",
+        "wordNe": "डेमन स्लेयर",
+        "hints": {
+          "easy": "Sword",
+          "medium": "Breathing",
+          "hard": "Siblings"
+        },
+        "hintsNe": {
+          "easy": "तरबार",
+          "medium": "श्वास",
+          "hard": "दाजुबहिनी"
+        },
+        "hintNe": "अन्धकारविरुद्धको तरबार",
+        "description": "An anime about a boy with a sword who fights monsters to help his sister.",
+        "descriptionNe": "आफ्नी बहिनीका लागि तरबारले राक्षससँग लड्ने केटाको कथा।"
+      },
+      {
+        "word": "Spirited Away",
+        "hint": "A mysterious bathhouse journey",
+        "wordNe": "स्पिरिटेड अवे",
+        "hints": {
+          "easy": "Bathhouse",
+          "medium": "Spirits",
+          "hard": "Journey"
+        },
+        "hintsNe": {
+          "easy": "स्नानघर",
+          "medium": "आत्मा",
+          "hard": "यात्रा"
+        },
+        "hintNe": "रहस्यमय स्नानघरको यात्रा",
+        "description": "An animated film about a girl working in a magical bathhouse to save her parents.",
+        "descriptionNe": "आमाबुबा बचाउन जादुयी स्नानघरमा काम गर्ने केटीको चलचित्र।"
+      },
+      {
+        "word": "Your Name",
+        "hint": "Two lives mysteriously exchanged",
+        "wordNe": "योर नेम",
+        "hints": {
+          "easy": "Swapping",
+          "medium": "Comet",
+          "hard": "Connection"
+        },
+        "hintsNe": {
+          "easy": "साटफेर",
+          "medium": "पुच्छ्रेतारा",
+          "hard": "सम्बन्ध"
+        },
+        "hintNe": "रहस्यमय ढङ्गले साटिएका दुई जीवन",
+        "description": "An animated film about two teenagers who mysteriously swap bodies.",
+        "descriptionNe": "रहस्यमय रूपमा शरीर साटिने दुई किशोरकिशोरीको चलचित्र।"
+      },
+      {
+        "word": "Jujutsu Kaisen",
+        "hint": "Students facing powerful curses",
+        "wordNe": "जुजुत्सु काइसेन",
+        "hints": {
+          "easy": "Curses",
+          "medium": "Sorcery",
+          "hard": "Students"
+        },
+        "hintsNe": {
+          "easy": "श्राप",
+          "medium": "तन्त्र",
+          "hard": "विद्यार्थी"
+        },
+        "hintNe": "बलिया श्रापसँग लड्ने विद्यार्थी",
+        "description": "An anime about students who learn to fight dangerous curses.",
+        "descriptionNe": "खतरनाक श्रापसँग लड्न सिक्ने विद्यार्थीहरूको कथा।"
+      },
+      {
+        "word": "My Hero Academia",
+        "hint": "A school for tomorrow’s heroes",
+        "wordNe": "माइ हिरो एकेडेमिया",
+        "hints": {
+          "easy": "Quirks",
+          "medium": "Training",
+          "hard": "School"
+        },
+        "hintsNe": {
+          "easy": "विशेषता",
+          "medium": "प्रशिक्षण",
+          "hard": "विद्यालय"
+        },
+        "hintNe": "भोलिका नायकहरूको विद्यालय",
+        "description": "An anime about a boy without powers who joins a school for superheroes.",
+        "descriptionNe": "शक्ति नभएको केटा अलौकिक नायकहरूको विद्यालयमा भर्ना हुने कथा।"
+      },
+      {
+        "word": "Doraemon",
+        "hint": "A robotic friend from the future",
+        "wordNe": "डोरेमोन",
+        "hints": {
+          "easy": "Gadgets",
+          "medium": "Robot",
+          "hard": "Future"
+        },
+        "hintsNe": {
+          "easy": "उपकरण",
+          "medium": "रोबोट",
+          "hard": "भविष्य"
+        },
+        "hintNe": "भविष्यबाट आएको यान्त्रिक साथी",
+        "description": "A blue robot cat from the future helps a boy using gadgets from his pocket.",
+        "descriptionNe": "भविष्यबाट आएको नीलो यान्त्रिक बिरालोले खल्तीका उपकरणले केटालाई मद्दत गर्छ।"
+      },
+      {
+        "word": "Haikyuu",
+        "hint": "A small player with a high jump",
+        "wordNe": "हाइक्यु",
+        "hints": {
+          "easy": "Volleyball",
+          "medium": "Jump",
+          "hard": "Teamwork"
+        },
+        "hintsNe": {
+          "easy": "भलिबल",
+          "medium": "उफ्राइ",
+          "hard": "सहकार्य"
+        },
+        "hintNe": "अग्लो उफ्राइ भएको होचो खेलाडी",
+        "description": "An anime about a short volleyball player who dreams of jumping higher.",
+        "descriptionNe": "अझ अग्लो उफ्रने सपना देख्ने होचो भलिबल खेलाडीको कथा।"
+      }
+    ],
+    "nameNe": "एनिमे"
+  },
+  {
+    "id": "body-health",
+    "name": "Body & health",
+    "icon": "heart",
+    "color": "#F2E2DC",
+    "description": "A healthy dose of suspicion.",
+    "words": [
+      {
+        "word": "Heart",
+        "hint": "Your body’s steady drummer",
+        "wordNe": "मुटु",
+        "hints": {
+          "easy": "Pulse",
+          "medium": "Pump",
+          "hard": "Chest"
+        },
+        "hintsNe": {
+          "easy": "धड्कन",
+          "medium": "पम्प",
+          "hard": "छाती"
+        },
+        "hintNe": "शरीरको नियमित ढोलक",
+        "description": "A muscular organ in your chest that pumps blood around the body.",
+        "descriptionNe": "शरीरभरि रगत पठाउने छातीभित्रको मांसल अङ्ग।"
+      },
+      {
+        "word": "Brain",
+        "hint": "The control center upstairs",
+        "wordNe": "मस्तिष्क",
+        "hints": {
+          "easy": "Neurons",
+          "medium": "Thoughts",
+          "hard": "Control"
+        },
+        "hintsNe": {
+          "easy": "स्नायु",
+          "medium": "विचार",
+          "hard": "नियन्त्रण"
+        },
+        "hintNe": "माथिल्लो नियन्त्रण केन्द्र",
+        "description": "The organ inside your skull that controls thoughts, memory, and movement.",
+        "descriptionNe": "विचार, सम्झना र चाल नियन्त्रण गर्ने खप्परभित्रको अङ्ग।"
+      },
+      {
+        "word": "Lungs",
+        "hint": "A pair working with every breath",
+        "wordNe": "फोक्सो",
+        "hints": {
+          "easy": "Breath",
+          "medium": "Oxygen",
+          "hard": "Chest"
+        },
+        "hintsNe": {
+          "easy": "सास",
+          "medium": "अक्सिजन",
+          "hard": "छाती"
+        },
+        "hintNe": "हरेक साससँग काम गर्ने जोडी",
+        "description": "Two organs in the chest that take in oxygen with each breath.",
+        "descriptionNe": "हरेक साससँग अक्सिजन लिने छातीभित्रका दुई अङ्ग।"
+      },
+      {
+        "word": "Skeleton",
+        "hint": "The framework inside",
+        "wordNe": "अस्थिपञ्जर",
+        "hints": {
+          "easy": "Bones",
+          "medium": "Frame",
+          "hard": "Support"
+        },
+        "hintsNe": {
+          "easy": "हड्डी",
+          "medium": "ढाँचा",
+          "hard": "आधार"
+        },
+        "hintNe": "भित्रको संरचना",
+        "description": "The connected bones that support the body and protect organs.",
+        "descriptionNe": "शरीरलाई आधार दिने र अङ्ग जोगाउने जोडिएका हड्डीहरूको ढाँचा।"
+      },
+      {
+        "word": "Muscle",
+        "hint": "The force behind movement",
+        "wordNe": "मांसपेशी",
+        "hints": {
+          "easy": "Flex",
+          "medium": "Strength",
+          "hard": "Movement"
+        },
+        "hintsNe": {
+          "easy": "खुम्चाइ",
+          "medium": "बल",
+          "hard": "चाल"
+        },
+        "hintNe": "चालपछाडिको तागत",
+        "description": "Body tissue that tightens and relaxes to create movement.",
+        "descriptionNe": "खुम्चिने र फुक्ने गरेर शरीर चलाउने तन्तु।"
+      },
+      {
+        "word": "Vitamin",
+        "hint": "A little nutrient with a big job",
+        "wordNe": "भिटामिन",
+        "hints": {
+          "easy": "Nutrient",
+          "medium": "Fruit",
+          "hard": "Wellness"
+        },
+        "hintsNe": {
+          "easy": "पोषकतत्त्व",
+          "medium": "फल",
+          "hard": "स्वस्थता"
+        },
+        "hintNe": "ठूलो काम गर्ने सानो पोषकतत्त्व",
+        "description": "A nutrient needed in small amounts to keep the body healthy.",
+        "descriptionNe": "शरीर स्वस्थ राख्न थोरै मात्रामा चाहिने पोषकतत्त्व।"
+      },
+      {
+        "word": "Yoga",
+        "hint": "A balance of breath and movement",
+        "wordNe": "योग",
+        "hints": {
+          "easy": "Poses",
+          "medium": "Balance",
+          "hard": "Calm"
+        },
+        "hintsNe": {
+          "easy": "आसन",
+          "medium": "सन्तुलन",
+          "hard": "शान्ति"
+        },
+        "hintNe": "सास र चालको सन्तुलन",
+        "description": "A practice that combines body poses, breathing, and calm focus.",
+        "descriptionNe": "आसन, श्वास र शान्त एकाग्रता मिलाएर गरिने अभ्यास।"
+      },
+      {
+        "word": "Fever",
+        "hint": "Running a little too hot",
+        "wordNe": "ज्वरो",
+        "hints": {
+          "easy": "Temperature",
+          "medium": "Hot",
+          "hard": "Illness"
+        },
+        "hintsNe": {
+          "easy": "तापक्रम",
+          "medium": "तातो",
+          "hard": "बिरामी"
+        },
+        "hintNe": "अलि बढी तातिएको",
+        "description": "A body temperature that rises above normal, often during illness.",
+        "descriptionNe": "प्रायः बिरामी हुँदा सामान्यभन्दा बढ्ने शरीरको तापक्रम।"
+      },
+      {
+        "word": "Sleep",
+        "hint": "Your nightly recharge",
+        "wordNe": "निद्रा",
+        "hints": {
+          "easy": "Dreams",
+          "medium": "Rest",
+          "hard": "Night"
+        },
+        "hintsNe": {
+          "easy": "सपना",
+          "medium": "आराम",
+          "hard": "रात"
+        },
+        "hintNe": "रातको ऊर्जा भराइ",
+        "description": "A natural resting state when your eyes close and you may dream.",
+        "descriptionNe": "आँखा बन्द हुने र सपना देख्न सकिने प्राकृतिक आरामको अवस्था।"
+      },
+      {
+        "word": "Blood",
+        "hint": "The body’s delivery service",
+        "wordNe": "रगत",
+        "hints": {
+          "easy": "Red",
+          "medium": "Veins",
+          "hard": "Oxygen"
+        },
+        "hintsNe": {
+          "easy": "रातो",
+          "medium": "नसा",
+          "hard": "अक्सिजन"
+        },
+        "hintNe": "शरीरको सामान पुर्‍याउने सेवा",
+        "description": "A red liquid that carries oxygen and nutrients through the body.",
+        "descriptionNe": "शरीरभरि अक्सिजन र पोषण पुर्‍याउने रातो तरल।"
+      },
+      {
+        "word": "Tooth",
+        "hint": "A tiny part of your smile",
+        "wordNe": "दाँत",
+        "hints": {
+          "easy": "Enamel",
+          "medium": "Chewing",
+          "hard": "Smile"
+        },
+        "hintsNe": {
+          "easy": "इनामेल",
+          "medium": "चपाइ",
+          "hard": "मुस्कान"
+        },
+        "hintNe": "मुस्कानको सानो भाग",
+        "description": "A hard white part in the mouth used for biting and chewing.",
+        "descriptionNe": "टोक्न र चपाउन प्रयोग हुने मुखभित्रको सेतो कडा भाग।"
+      },
+      {
+        "word": "Stomach",
+        "hint": "Where lunch goes next",
+        "wordNe": "पेट",
+        "hints": {
+          "easy": "Digestion",
+          "medium": "Acid",
+          "hard": "Meal"
+        },
+        "hintsNe": {
+          "easy": "पाचन",
+          "medium": "अम्ल",
+          "hard": "खाना"
+        },
+        "hintNe": "खाना पुग्ने अर्को ठाउँ",
+        "description": "An organ that mixes swallowed food with acid to help digest it.",
+        "descriptionNe": "निलेको खाना अम्लसँग मिसाएर पचाउन मद्दत गर्ने अङ्ग।"
+      }
+    ],
+    "nameNe": "शरीर र स्वास्थ्य"
+  },
+  {
+    "id": "school",
+    "name": "School & education",
+    "icon": "book",
+    "color": "#E8E9D8",
+    "description": "Class is in session.",
+    "words": [
+      {
+        "word": "Homework",
+        "hint": "Classwork follows you home",
+        "wordNe": "गृहकार्य",
+        "hints": {
+          "easy": "Assignment",
+          "medium": "Practice",
+          "hard": "Deadline"
+        },
+        "hintsNe": {
+          "easy": "अभ्यास",
+          "medium": "तयारी",
+          "hard": "म्याद"
+        },
+        "hintNe": "कक्षाको काम घरसम्म आउँछ",
+        "description": "School assignments that students must finish after going home.",
+        "descriptionNe": "विद्यार्थीले घर गएपछि पूरा गर्नुपर्ने विद्यालयको काम।"
+      },
+      {
+        "word": "Blackboard",
+        "hint": "Lessons written in chalk",
+        "wordNe": "कालोपाटी",
+        "hints": {
+          "easy": "Chalk",
+          "medium": "Eraser",
+          "hard": "Lesson"
+        },
+        "hintsNe": {
+          "easy": "चक",
+          "medium": "डस्टर",
+          "hard": "पाठ"
+        },
+        "hintNe": "चकले लेखिएका पाठ",
+        "description": "A dark surface at the front of a classroom for writing with chalk.",
+        "descriptionNe": "कक्षाको अगाडि चकले लेख्न राखिएको कालो सतह।"
+      },
+      {
+        "word": "Exam",
+        "hint": "A quiet room full of pressure",
+        "wordNe": "परीक्षा",
+        "hints": {
+          "easy": "Questions",
+          "medium": "Marks",
+          "hard": "Pressure"
+        },
+        "hintsNe": {
+          "easy": "प्रश्न",
+          "medium": "अङ्क",
+          "hard": "तनाव"
+        },
+        "hintNe": "दबाबले भरिएको शान्त कोठा",
+        "description": "A timed test with questions used to check what students have learned.",
+        "descriptionNe": "विद्यार्थीले सिकेको कुरा जाँच्न समय तोकेर दिइने प्रश्नहरूको जाँच।"
+      },
+      {
+        "word": "Recess",
+        "hint": "The best break of the day",
+        "wordNe": "खाजा छुट्टी",
+        "hints": {
+          "easy": "Break",
+          "medium": "Play",
+          "hard": "Snack"
+        },
+        "hintsNe": {
+          "easy": "विराम",
+          "medium": "खेल",
+          "hard": "साथी"
+        },
+        "hintNe": "दिनको सबैभन्दा राम्रो विश्राम",
+        "description": "A short break when students leave lessons to play or eat.",
+        "descriptionNe": "पाठ रोकेर विद्यार्थी खेल्न वा खान जाने छोटो समय।"
+      },
+      {
+        "word": "Graduation",
+        "hint": "A cap in the air",
+        "wordNe": "दीक्षान्त समारोह",
+        "hints": {
+          "easy": "Diploma",
+          "medium": "Cap",
+          "hard": "Milestone"
+        },
+        "hintsNe": {
+          "easy": "प्रमाणपत्र",
+          "medium": "टोपी",
+          "hard": "उपलब्धि"
+        },
+        "hintNe": "हावामा उडेको टोपी",
+        "description": "A ceremony where students receive diplomas after finishing their studies.",
+        "descriptionNe": "पढाइ पूरा गरेपछि विद्यार्थीले प्रमाणपत्र पाउने समारोह।"
+      },
+      {
+        "word": "Mathematics",
+        "hint": "A world of numbers",
+        "wordNe": "गणित",
+        "hints": {
+          "easy": "Numbers",
+          "medium": "Equations",
+          "hard": "Logic"
+        },
+        "hintsNe": {
+          "easy": "अङ्क",
+          "medium": "समीकरण",
+          "hard": "तर्क"
+        },
+        "hintNe": "अङ्कहरूको संसार",
+        "description": "A subject about numbers, shapes, calculations, and equations.",
+        "descriptionNe": "अङ्क, आकार, हिसाब र समीकरणबारे पढ्ने विषय।"
+      },
+      {
+        "word": "Geography",
+        "hint": "Learning where everything is",
+        "wordNe": "भूगोल",
+        "hints": {
+          "easy": "Maps",
+          "medium": "Land",
+          "hard": "World"
+        },
+        "hintsNe": {
+          "easy": "नक्सा",
+          "medium": "जमिन",
+          "hard": "संसार"
+        },
+        "hintNe": "सबै कुरा कहाँ छ भनेर सिक्ने",
+        "description": "A subject about maps, countries, landscapes, and places on Earth.",
+        "descriptionNe": "नक्सा, देश, भूभाग र पृथ्वीका ठाउँबारे पढ्ने विषय।"
+      },
+      {
+        "word": "Science lab",
+        "hint": "A room for experiments",
+        "wordNe": "विज्ञान प्रयोगशाला",
+        "hints": {
+          "easy": "Experiments",
+          "medium": "Beakers",
+          "hard": "Discovery"
+        },
+        "hintsNe": {
+          "easy": "रसायन",
+          "medium": "बिकर",
+          "hard": "खोज"
+        },
+        "hintNe": "प्रयोग गर्ने कोठा",
+        "description": "A school room with beakers and equipment for doing experiments.",
+        "descriptionNe": "बिकर र प्रयोगका उपकरण भएको विद्यालयको कोठा।"
+      },
+      {
+        "word": "Uniform",
+        "hint": "Everyone dressed alike",
+        "wordNe": "पोशाक",
+        "hints": {
+          "easy": "Matching",
+          "medium": "Clothes",
+          "hard": "Discipline"
+        },
+        "hintsNe": {
+          "easy": "एकरूप",
+          "medium": "लुगा",
+          "hard": "अनुशासन"
+        },
+        "hintNe": "सबैको उस्तै लुगा",
+        "description": "Matching clothes that all students at a school are expected to wear.",
+        "descriptionNe": "विद्यालयका सबै विद्यार्थीले लगाउनुपर्ने एकैखालको लुगा।"
+      },
+      {
+        "word": "Report card",
+        "hint": "A term told in grades",
+        "wordNe": "लब्धाङ्कपत्र",
+        "hints": {
+          "easy": "Grades",
+          "medium": "Progress",
+          "hard": "Term"
+        },
+        "hintsNe": {
+          "easy": "अङ्क",
+          "medium": "प्रगति",
+          "hard": "सत्र"
+        },
+        "hintNe": "अङ्कमा सुनाइएको सत्र",
+        "description": "A document that lists a student's grades and progress for a term.",
+        "descriptionNe": "सत्रभरिका विद्यार्थीका अङ्क र प्रगति लेखिएको कागज।"
+      },
+      {
+        "word": "Principal",
+        "hint": "The head of the school",
+        "wordNe": "प्रधानाध्यापक",
+        "hints": {
+          "easy": "Head",
+          "medium": "Office",
+          "hard": "Leadership"
+        },
+        "hintsNe": {
+          "easy": "प्रमुख",
+          "medium": "कार्यालय",
+          "hard": "नेतृत्व"
+        },
+        "hintNe": "विद्यालयका प्रमुख",
+        "description": "The person in charge of running a school.",
+        "descriptionNe": "विद्यालय चलाउने जिम्मा लिएको प्रमुख व्यक्ति।"
+      },
+      {
+        "word": "School bell",
+        "hint": "The sound that changes the lesson",
+        "wordNe": "विद्यालयको घण्टी",
+        "hints": {
+          "easy": "Ringing",
+          "medium": "Periods",
+          "hard": "Schedule"
+        },
+        "hintsNe": {
+          "easy": "टिङटिङ",
+          "medium": "पिरियड",
+          "hard": "तालिका"
+        },
+        "hintNe": "पाठ बदल्ने आवाज",
+        "description": "A ringing sound tells students when lessons start or finish.",
+        "descriptionNe": "पाठ सुरु वा सकिएको जनाउने टिङटिङ आवाज।"
+      }
+    ],
+    "nameNe": "विद्यालय र शिक्षा"
+  },
+  {
+    "id": "hobbies",
+    "name": "Hobbies & activities",
+    "icon": "palette",
+    "color": "#E7E1F0",
+    "description": "What do you do for fun?",
+    "words": [
+      {
+        "word": "Gardening",
+        "hint": "Helping green things grow",
+        "wordNe": "बगैँचाको काम",
+        "hints": {
+          "easy": "Plants",
+          "medium": "Soil",
+          "hard": "Patience"
+        },
+        "hintsNe": {
+          "easy": "बिरुवा",
+          "medium": "माटो",
+          "hard": "धैर्य"
+        },
+        "hintNe": "हरिया चीज बढ्न सघाउने",
+        "description": "Growing flowers, vegetables, or other plants by tending soil and watering.",
+        "descriptionNe": "माटो स्याहारेर र पानी हालेर फूल, तरकारी वा अरू बिरुवा उमार्ने काम।"
+      },
+      {
+        "word": "Photography",
+        "hint": "Chasing the perfect frame",
+        "wordNe": "फोटोग्राफी",
+        "hints": {
+          "easy": "Camera",
+          "medium": "Frame",
+          "hard": "Light"
+        },
+        "hintsNe": {
+          "easy": "क्यामेरा",
+          "medium": "फ्रेम",
+          "hard": "उज्यालो"
+        },
+        "hintNe": "उत्कृष्ट दृश्यको खोजी",
+        "description": "Using a camera to capture interesting scenes, people, or moments.",
+        "descriptionNe": "क्यामेराले रोचक दृश्य, मान्छे वा क्षण खिच्ने काम।"
+      },
+      {
+        "word": "Knitting",
+        "hint": "Turning yarn into warmth",
+        "wordNe": "बुनाइ",
+        "hints": {
+          "easy": "Yarn",
+          "medium": "Needles",
+          "hard": "Warmth"
+        },
+        "hintsNe": {
+          "easy": "ऊन",
+          "medium": "सुई",
+          "hard": "न्यानोपन"
+        },
+        "hintNe": "धागोलाई न्यानोमा बदल्ने",
+        "description": "Using two needles to turn yarn into scarves, sweaters, or other clothing.",
+        "descriptionNe": "दुई सुईले ऊनबाट मफलर, स्वेटर वा अरू लुगा बनाउने काम।"
+      },
+      {
+        "word": "Hiking",
+        "hint": "A long walk with a view",
+        "wordNe": "पदयात्रा",
+        "hints": {
+          "easy": "Trail",
+          "medium": "Boots",
+          "hard": "Scenery"
+        },
+        "hintsNe": {
+          "easy": "गोरेटो",
+          "medium": "जुत्ता",
+          "hard": "दृश्य"
+        },
+        "hintNe": "राम्रो दृश्यसहितको लामो हिँडाइ",
+        "description": "Walking along outdoor trails, often through hills and forests.",
+        "descriptionNe": "प्रायः पहाड र वनका खुला गोरेटोमा लामो हिँडाइ।"
+      },
+      {
+        "word": "Painting",
+        "hint": "A story told in color",
+        "wordNe": "चित्रकला",
+        "hints": {
+          "easy": "Brush",
+          "medium": "Canvas",
+          "hard": "Color"
+        },
+        "hintsNe": {
+          "easy": "ब्रस",
+          "medium": "क्यानभास",
+          "hard": "रङ"
+        },
+        "hintNe": "रङमा सुनाइएको कथा",
+        "description": "Using brushes and colors to create pictures on paper or canvas.",
+        "descriptionNe": "ब्रस र रङले कागज वा क्यानभासमा चित्र बनाउने काम।"
+      },
+      {
+        "word": "Dancing",
+        "hint": "Letting the music move you",
+        "wordNe": "नृत्य",
+        "hints": {
+          "easy": "Steps",
+          "medium": "Rhythm",
+          "hard": "Music"
+        },
+        "hintsNe": {
+          "easy": "चाल",
+          "medium": "लय",
+          "hard": "सङ्गीत"
+        },
+        "hintNe": "सङ्गीतसँगै शरीर चलाउने",
+        "description": "Moving your body and feet in rhythm with music.",
+        "descriptionNe": "सङ्गीतको लयमा शरीर र खुट्टा चलाउने काम।"
+      },
+      {
+        "word": "Fishing",
+        "hint": "Waiting for a bite",
+        "wordNe": "माछा मार्ने",
+        "hints": {
+          "easy": "Hook",
+          "medium": "Bait",
+          "hard": "Patience"
+        },
+        "hintsNe": {
+          "easy": "बल्छी",
+          "medium": "चारा",
+          "hard": "धैर्य"
+        },
+        "hintNe": "टोकाइको पर्खाइ",
+        "description": "Using a hook, bait, and a line to catch creatures in rivers or lakes.",
+        "descriptionNe": "नदी वा तालमा बल्छी, चारा र धागोले जलचर समात्ने काम।"
+      },
+      {
+        "word": "Camping",
+        "hint": "A night under the stars",
+        "wordNe": "क्याम्पिङ",
+        "hints": {
+          "easy": "Tent",
+          "medium": "Campfire",
+          "hard": "Outdoors"
+        },
+        "hintsNe": {
+          "easy": "पाल",
+          "medium": "आगो",
+          "hard": "बाहिर"
+        },
+        "hintNe": "तारामुनिको रात",
+        "description": "Staying outdoors overnight in a tent, often near a small fire.",
+        "descriptionNe": "प्रायः सानो आगोनजिक पालमा बाहिर रात बिताउने काम।"
+      },
+      {
+        "word": "Reading",
+        "hint": "An adventure on the page",
+        "wordNe": "पढाइ",
+        "hints": {
+          "easy": "Books",
+          "medium": "Pages",
+          "hard": "Imagination"
+        },
+        "hintsNe": {
+          "easy": "किताब",
+          "medium": "पाना",
+          "hard": "कल्पना"
+        },
+        "hintNe": "पानाभित्रको साहसिक यात्रा",
+        "description": "Looking at written words to follow a story or learn something.",
+        "descriptionNe": "कथा बुझ्न वा केही सिक्न लेखिएका शब्द हेर्ने काम।"
+      },
+      {
+        "word": "Cooking",
+        "hint": "Making something delicious",
+        "wordNe": "खाना पकाउने",
+        "hints": {
+          "easy": "Recipes",
+          "medium": "Heat",
+          "hard": "Flavors"
+        },
+        "hintsNe": {
+          "easy": "विधि",
+          "medium": "ताप",
+          "hard": "स्वाद"
+        },
+        "hintNe": "मिठो कुरा बनाउने",
+        "description": "Preparing ingredients and heating them to make a meal.",
+        "descriptionNe": "सामग्री तयार गरेर र तताएर भोजन बनाउने काम।"
+      },
+      {
+        "word": "Singing",
+        "hint": "Making music with your voice",
+        "wordNe": "गायन",
+        "hints": {
+          "easy": "Melody",
+          "medium": "Voice",
+          "hard": "Breath"
+        },
+        "hintsNe": {
+          "easy": "भाका",
+          "medium": "स्वर",
+          "hard": "सास"
+        },
+        "hintNe": "आफ्नो स्वरले सङ्गीत बनाउने",
+        "description": "Using your voice to produce melodies and songs.",
+        "descriptionNe": "आफ्नो स्वरबाट भाका र गीत निकाल्ने काम।"
+      },
+      {
+        "word": "Birdwatching",
+        "hint": "A quiet search with binoculars",
+        "wordNe": "चरा अवलोकन",
+        "hints": {
+          "easy": "Binoculars",
+          "medium": "Feathers",
+          "hard": "Habitat"
+        },
+        "hintsNe": {
+          "easy": "दूरबिन",
+          "medium": "प्वाँख",
+          "hard": "वासस्थान"
+        },
+        "hintNe": "दूरबिनसँग शान्त खोजी",
+        "description": "Quietly using binoculars to spot and observe feathered animals outdoors.",
+        "descriptionNe": "दूरबिनले बाहिर प्वाँख भएका जीव खोजेर शान्तसँग हेर्ने काम।"
+      }
+    ],
+    "nameNe": "रुचि र क्रियाकलाप"
+  },
+  {
+    "id": "love",
+    "name": "Love & romance",
+    "icon": "heart",
+    "color": "#F6DFE1",
+    "description": "Catch feelings. Catch impostors.",
+    "words": [
+      {
+        "word": "First date",
+        "hint": "An exciting introduction for two",
+        "wordNe": "पहिलो भेट",
+        "hints": {
+          "easy": "Introductions",
+          "medium": "Nerves",
+          "hard": "Cafe"
+        },
+        "hintsNe": {
+          "easy": "परिचय",
+          "medium": "घबराहट",
+          "hard": "क्याफे"
+        },
+        "hintNe": "दुई जनाको रोमाञ्चक परिचय",
+        "description": "An initial romantic meeting where two people get to know each other.",
+        "descriptionNe": "दुई जनाले एकअर्कालाई चिन्न सुरु गर्ने रोमान्टिक भेट।"
+      },
+      {
+        "word": "Love letter",
+        "hint": "Feelings put on paper",
+        "wordNe": "प्रेमपत्र",
+        "hints": {
+          "easy": "Ink",
+          "medium": "Feelings",
+          "hard": "Envelope"
+        },
+        "hintsNe": {
+          "easy": "मसी",
+          "medium": "भावना",
+          "hard": "खाम"
+        },
+        "hintNe": "कागजमा पोखिएका भावना",
+        "description": "A handwritten message that shares romantic feelings with someone special.",
+        "descriptionNe": "विशेष व्यक्तिप्रतिको मायाको भावना लेखिएको हस्तलिखित सन्देश।"
+      },
+      {
+        "word": "Wedding",
+        "hint": "A celebration of a shared future",
+        "wordNe": "विवाह",
+        "hints": {
+          "easy": "Vows",
+          "medium": "Rings",
+          "hard": "Celebration"
+        },
+        "hintsNe": {
+          "easy": "वाचा",
+          "medium": "औँठी",
+          "hard": "उत्सव"
+        },
+        "hintNe": "साझा भविष्यको उत्सव",
+        "description": "A ceremony where two people promise to share their lives as a couple.",
+        "descriptionNe": "दुई जनाले जोडी बनेर जीवन बिताउने वाचा गर्ने समारोह।"
+      },
+      {
+        "word": "Proposal",
+        "hint": "A question that changes everything",
+        "wordNe": "विवाह प्रस्ताव",
+        "hints": {
+          "easy": "Kneeling",
+          "medium": "Ring",
+          "hard": "Commitment"
+        },
+        "hintsNe": {
+          "easy": "घुँडा",
+          "medium": "औँठी",
+          "hard": "प्रतिबद्धता"
+        },
+        "hintNe": "सबै कुरा बदल्ने प्रश्न",
+        "description": "Asking someone to marry you, often while offering a ring.",
+        "descriptionNe": "प्रायः औँठी दिँदै कसैलाई बिहे गर्न अनुरोध गर्ने क्षण।"
+      },
+      {
+        "word": "Crush",
+        "hint": "A secret flutter of feelings",
+        "wordNe": "मन परेको मान्छे",
+        "hints": {
+          "easy": "Attraction",
+          "medium": "Blushing",
+          "hard": "Secret"
+        },
+        "hintsNe": {
+          "easy": "आकर्षण",
+          "medium": "लाज",
+          "hard": "रहस्य"
+        },
+        "hintNe": "गोप्य भावनाको फर्फराहट",
+        "description": "A secret feeling of attraction that makes you shy around someone.",
+        "descriptionNe": "कसैको अगाडि लजाउन लगाउने गोप्य आकर्षणको भावना।"
+      },
+      {
+        "word": "Anniversary",
+        "hint": "A day to remember together",
+        "wordNe": "वार्षिकोत्सव",
+        "hints": {
+          "easy": "Year",
+          "medium": "Memories",
+          "hard": "Milestone"
+        },
+        "hintsNe": {
+          "easy": "वर्ष",
+          "medium": "सम्झना",
+          "hard": "उपलब्धि"
+        },
+        "hintNe": "सँगै सम्झने दिन",
+        "description": "A yearly celebration of a special day shared by a couple.",
+        "descriptionNe": "जोडीले साझा गरेको विशेष दिनको हरेक वर्ष मनाइने उत्सव।"
+      },
+      {
+        "word": "Honeymoon",
+        "hint": "A holiday after the celebration",
+        "wordNe": "मधुमास",
+        "hints": {
+          "easy": "Newlyweds",
+          "medium": "Trip",
+          "hard": "Relaxation"
+        },
+        "hintsNe": {
+          "easy": "नवविवाहित",
+          "medium": "यात्रा",
+          "hard": "आराम"
+        },
+        "hintNe": "उत्सवपछिको बिदा",
+        "description": "A romantic trip taken by a couple soon after getting married.",
+        "descriptionNe": "बिहेलगत्तै जोडीले गर्ने रोमान्टिक यात्रा।"
+      },
+      {
+        "word": "Holding hands",
+        "hint": "A small shared connection",
+        "wordNe": "हात समाउने",
+        "hints": {
+          "easy": "Fingers",
+          "medium": "Touch",
+          "hard": "Closeness"
+        },
+        "hintsNe": {
+          "easy": "औँला",
+          "medium": "स्पर्श",
+          "hard": "निकटता"
+        },
+        "hintNe": "सानो साझा सम्बन्ध",
+        "description": "Two people link their fingers or palms to show closeness.",
+        "descriptionNe": "निकटता देखाउन दुई जनाले औँला वा हत्केला जोड्छन्।"
+      },
+      {
+        "word": "Red roses",
+        "hint": "A classic romantic bouquet",
+        "wordNe": "राता गुलाब",
+        "hints": {
+          "easy": "Petals",
+          "medium": "Bouquet",
+          "hard": "Affection"
+        },
+        "hintsNe": {
+          "easy": "पत्रदल",
+          "medium": "गुच्छा",
+          "hard": "माया"
+        },
+        "hintNe": "प्रेमको परम्परागत फूलगुच्छा",
+        "description": "A bouquet of crimson flowers often given as a romantic gift.",
+        "descriptionNe": "प्रेमको उपहारका रूपमा दिइने गाढा रातो फूलहरूको गुच्छा।"
+      },
+      {
+        "word": "Candlelit dinner",
+        "hint": "A meal with a warm little glow",
+        "wordNe": "मैनबत्तीमा रात्रिभोज",
+        "hints": {
+          "easy": "Glow",
+          "medium": "Table",
+          "hard": "Closeness"
+        },
+        "hintsNe": {
+          "easy": "आभा",
+          "medium": "टेबल",
+          "hard": "आत्मीयता"
+        },
+        "hintNe": "सानो न्यानो उज्यालोमा खाना",
+        "description": "A romantic evening meal lit by small flickering flames.",
+        "descriptionNe": "साना झिलमिल ज्वालाको उज्यालोमा खाइने रोमान्टिक साँझको खाना।"
+      },
+      {
+        "word": "Soulmate",
+        "hint": "Someone who feels like home",
+        "wordNe": "जीवनसाथी",
+        "hints": {
+          "easy": "Connection",
+          "medium": "Harmony",
+          "hard": "Companion"
+        },
+        "hintsNe": {
+          "easy": "सम्बन्ध",
+          "medium": "मेल",
+          "hard": "भरोसा"
+        },
+        "hintNe": "घरजस्तै लाग्ने मान्छे",
+        "description": "A person with whom you feel a deep and lasting connection.",
+        "descriptionNe": "गहिरो र लामो समय टिक्ने सम्बन्ध महसुस हुने व्यक्ति।"
+      },
+      {
+        "word": "Valentine",
+        "hint": "A special someone in February",
+        "wordNe": "भ्यालेन्टाइन",
+        "hints": {
+          "easy": "February",
+          "medium": "Cards",
+          "hard": "Affection"
+        },
+        "hintsNe": {
+          "easy": "फेब्रुअरी",
+          "medium": "कार्ड",
+          "hard": "माया"
+        },
+        "hintNe": "फेब्रुअरीको विशेष मान्छे",
+        "description": "Someone you celebrate love with on February fourteenth.",
+        "descriptionNe": "फेब्रुअरी चौधमा सँगै मायाको उत्सव मनाइने विशेष व्यक्ति।"
+      }
+    ],
+    "nameNe": "प्रेम र रोमान्स"
+  },
+  {
+    "id": "countries",
+    "name": "Countries",
+    "icon": "flag",
+    "color": "#E3EADD",
+    "description": "No passport needed.",
+    "words": [
+      {
+        "word": "Nepal",
+        "hint": "Home of the highest peak",
+        "wordNe": "नेपाल",
+        "hints": {
+          "easy": "Everest",
+          "medium": "Himalayas",
+          "hard": "Mountains"
+        },
+        "hintsNe": {
+          "easy": "सगरमाथा",
+          "medium": "हिमालय",
+          "hard": "पहाड"
+        },
+        "hintNe": "सबैभन्दा अग्लो शिखरको घर",
+        "description": "A Himalayan country known for Everest, temples, and a two-triangle flag.",
+        "descriptionNe": "सगरमाथा, मन्दिर र दुई त्रिकोणको झन्डाका लागि परिचित हिमाली देश।"
+      },
+      {
+        "word": "Japan",
+        "hint": "The land of the rising sun",
+        "wordNe": "जापान",
+        "hints": {
+          "easy": "Sushi",
+          "medium": "Cherry",
+          "hard": "Islands"
+        },
+        "hintsNe": {
+          "easy": "सुसी",
+          "medium": "साकुरा",
+          "hard": "टापु"
+        },
+        "hintNe": "उदाउँदो सूर्यको देश",
+        "description": "An island country known for sushi, cherry blossoms, and bullet trains.",
+        "descriptionNe": "सुसी, साकुराका फूल र तीव्र रेलका लागि परिचित टापुहरूको देश।"
+      },
+      {
+        "word": "Brazil",
+        "hint": "A carnival in South America",
+        "wordNe": "ब्राजिल",
+        "hints": {
+          "easy": "Carnival",
+          "medium": "Samba",
+          "hard": "Amazon"
+        },
+        "hintsNe": {
+          "easy": "कार्निभल",
+          "medium": "साम्बा",
+          "hard": "अमेजन"
+        },
+        "hintNe": "दक्षिण अमेरिकाको कार्निभल",
+        "description": "A South American country known for carnival, samba, and the Amazon.",
+        "descriptionNe": "कार्निभल, साम्बा र अमेजनका लागि परिचित दक्षिण अमेरिकी देश।"
+      },
+      {
+        "word": "Egypt",
+        "hint": "Ancient pyramids beside a river",
+        "wordNe": "इजिप्ट",
+        "hints": {
+          "easy": "Pyramids",
+          "medium": "Nile",
+          "hard": "Ancient"
+        },
+        "hintsNe": {
+          "easy": "पिरामिड",
+          "medium": "नाइल",
+          "hard": "प्राचीन"
+        },
+        "hintNe": "नदीछेउका प्राचीन पिरामिड",
+        "description": "A North African country known for ancient pyramids and the Nile.",
+        "descriptionNe": "प्राचीन पिरामिड र नाइलका लागि परिचित उत्तर अफ्रिकी देश।"
+      },
+      {
+        "word": "Australia",
+        "hint": "A continent-sized nation",
+        "wordNe": "अस्ट्रेलिया",
+        "hints": {
+          "easy": "Kangaroo",
+          "medium": "Outback",
+          "hard": "Coral"
+        },
+        "hintsNe": {
+          "easy": "कङ्गारु",
+          "medium": "सुक्खाभूभाग",
+          "hard": "प्रवाल"
+        },
+        "hintNe": "महादेशजत्रै देश",
+        "description": "A large island continent known for kangaroos and the Great Barrier Reef.",
+        "descriptionNe": "कङ्गारु र ग्रेट ब्यारियर रिफका लागि परिचित ठूलो टापु महादेश।"
+      },
+      {
+        "word": "Canada",
+        "hint": "A maple leaf on the flag",
+        "wordNe": "क्यानडा",
+        "hints": {
+          "easy": "Maple",
+          "medium": "Hockey",
+          "hard": "Winter"
+        },
+        "hintsNe": {
+          "easy": "मेपल",
+          "medium": "हकी",
+          "hard": "जाडो"
+        },
+        "hintNe": "झन्डामा मेपलको पात",
+        "description": "A northern country with a maple leaf flag and a love of ice hockey.",
+        "descriptionNe": "मेपलको पात भएको झन्डा र आइस हकीको रुचि भएको उत्तरी देश।"
+      },
+      {
+        "word": "Italy",
+        "hint": "A boot-shaped home of pasta",
+        "wordNe": "इटाली",
+        "hints": {
+          "easy": "Pasta",
+          "medium": "Boot",
+          "hard": "Mediterranean"
+        },
+        "hintsNe": {
+          "easy": "पास्ता",
+          "medium": "जुत्ता",
+          "hard": "भूमध्यसागर"
+        },
+        "hintNe": "जुत्ताको आकार भएको पास्ताको घर",
+        "description": "A boot-shaped European country known for pasta, pizza, and Roman ruins.",
+        "descriptionNe": "पास्ता, पिज्जा र रोमन भग्नावशेषका लागि परिचित जुत्ताको आकारको युरोपेली देश।"
+      },
+      {
+        "word": "France",
+        "hint": "A famous tower in the capital",
+        "wordNe": "फ्रान्स",
+        "hints": {
+          "easy": "Eiffel",
+          "medium": "Cheese",
+          "hard": "Fashion"
+        },
+        "hintsNe": {
+          "easy": "आइफल",
+          "medium": "चिज",
+          "hard": "फेसन"
+        },
+        "hintNe": "राजधानीको चर्चित टावर",
+        "description": "A European country whose capital has the Eiffel Tower.",
+        "descriptionNe": "राजधानीमा आइफल टावर भएको युरोपेली देश।"
+      },
+      {
+        "word": "India",
+        "hint": "A colorful South Asian giant",
+        "wordNe": "भारत",
+        "hints": {
+          "easy": "Taj",
+          "medium": "Spices",
+          "hard": "Cricket"
+        },
+        "hintsNe": {
+          "easy": "ताज",
+          "medium": "मसला",
+          "hard": "क्रिकेट"
+        },
+        "hintNe": "दक्षिण एसियाको रङ्गीन विशाल देश",
+        "description": "A large South Asian country known for the Taj Mahal and Bollywood.",
+        "descriptionNe": "ताजमहल र बलिउडका लागि परिचित ठूलो दक्षिण एसियाली देश।"
+      },
+      {
+        "word": "Switzerland",
+        "hint": "Alpine peaks and precision watches",
+        "wordNe": "स्विट्जरल्यान्ड",
+        "hints": {
+          "easy": "Alps",
+          "medium": "Watches",
+          "hard": "Chocolate"
+        },
+        "hintsNe": {
+          "easy": "आल्प्स",
+          "medium": "घडी",
+          "hard": "चकलेट"
+        },
+        "hintNe": "आल्प्सका शिखर र सटीक घडी",
+        "description": "A mountainous European country known for the Alps, watches, and chocolate.",
+        "descriptionNe": "आल्प्स, घडी र चकलेटका लागि परिचित पहाडी युरोपेली देश।"
+      },
+      {
+        "word": "Thailand",
+        "hint": "A Southeast Asian land of temples",
+        "wordNe": "थाइल्यान्ड",
+        "hints": {
+          "easy": "Bangkok",
+          "medium": "Temples",
+          "hard": "Tropical"
+        },
+        "hintsNe": {
+          "easy": "बैङ्कक",
+          "medium": "मन्दिर",
+          "hard": "उष्ण"
+        },
+        "hintNe": "दक्षिणपूर्वी एसियाको मन्दिरहरूको देश",
+        "description": "A Southeast Asian country known for Bangkok, golden shrines, and tropical beaches.",
+        "descriptionNe": "बैङ्कक, सुनौला मन्दिर र समुद्री किनारका लागि परिचित दक्षिणपूर्वी एसियाली देश।"
+      },
+      {
+        "word": "Kenya",
+        "hint": "East African wildlife and runners",
+        "wordNe": "केन्या",
+        "hints": {
+          "easy": "Safari",
+          "medium": "Runners",
+          "hard": "Savanna"
+        },
+        "hintsNe": {
+          "easy": "सफारी",
+          "medium": "धावक",
+          "hard": "घाँसेमैदान"
+        },
+        "hintNe": "पूर्वी अफ्रिकाका वन्यजन्तु र धावक",
+        "description": "An East African country known for wildlife safaris and long-distance runners.",
+        "descriptionNe": "वन्यजन्तु सफारी र लामो दूरीका धावकका लागि परिचित पूर्वी अफ्रिकी देश।"
+      }
+    ],
+    "nameNe": "देशहरू"
+  },
+  {
+    "id": "cities",
+    "name": "Cities",
+    "icon": "city",
+    "color": "#E0E7EB",
+    "description": "Big city, little white lies.",
+    "words": [
+      {
+        "word": "Paris",
+        "hint": "A capital famous for romance",
+        "wordNe": "पेरिस",
+        "hints": {
+          "easy": "Eiffel",
+          "medium": "Seine",
+          "hard": "Fashion"
+        },
+        "hintsNe": {
+          "easy": "आइफल",
+          "medium": "सेन",
+          "hard": "फेसन"
+        },
+        "hintNe": "प्रेमका लागि चर्चित राजधानी",
+        "description": "The French capital with the Eiffel Tower and the River Seine.",
+        "descriptionNe": "आइफल टावर र सेन नदी भएको फ्रान्सको राजधानी।"
+      },
+      {
+        "word": "Tokyo",
+        "hint": "A vast Japanese metropolis",
+        "wordNe": "टोकियो",
+        "hints": {
+          "easy": "Shibuya",
+          "medium": "Neon",
+          "hard": "Japan"
+        },
+        "hintsNe": {
+          "easy": "सिबुया",
+          "medium": "नियोन",
+          "hard": "जापान"
+        },
+        "hintNe": "जापानको विशाल महानगर",
+        "description": "The Japanese capital known for Shibuya Crossing and bright neon streets.",
+        "descriptionNe": "सिबुया चोक र झिलिमिली सडकका लागि परिचित जापानको राजधानी।"
+      },
+      {
+        "word": "New York",
+        "hint": "A city with a famous green lady",
+        "wordNe": "न्युयोर्क",
+        "hints": {
+          "easy": "Liberty",
+          "medium": "Subway",
+          "hard": "Skyline"
+        },
+        "hintsNe": {
+          "easy": "स्वतन्त्रता",
+          "medium": "भूमिगतरेल",
+          "hard": "गगनरेखा"
+        },
+        "hintNe": "हरियो मूर्तिका लागि चर्चित सहर",
+        "description": "An American city with the Statue of Liberty and Times Square.",
+        "descriptionNe": "स्वतन्त्रताको मूर्ति र टाइम्स स्क्वायर भएको अमेरिकी सहर।"
+      },
+      {
+        "word": "London",
+        "hint": "A big clock beside a river",
+        "wordNe": "लन्डन",
+        "hints": {
+          "easy": "Thames",
+          "medium": "Buses",
+          "hard": "Royalty"
+        },
+        "hintsNe": {
+          "easy": "टेम्स",
+          "medium": "बस",
+          "hard": "राजपरिवार"
+        },
+        "hintNe": "नदीछेउको ठूलो घडी",
+        "description": "The British capital with Big Ben, red buses, and the River Thames.",
+        "descriptionNe": "बिग बेन, राता बस र टेम्स नदी भएको बेलायतको राजधानी।"
+      },
+      {
+        "word": "Dubai",
+        "hint": "A desert skyline reaching high",
+        "wordNe": "दुबई",
+        "hints": {
+          "easy": "Burj",
+          "medium": "Skyscrapers",
+          "hard": "Desert"
+        },
+        "hintsNe": {
+          "easy": "बुर्ज",
+          "medium": "गगनचुम्बी",
+          "hard": "मरुभूमि"
+        },
+        "hintNe": "मरुभूमिमा अग्लिँदै गएको सहर",
+        "description": "A desert city known for the Burj Khalifa and huge shopping malls.",
+        "descriptionNe": "बुर्ज खलिफा र विशाल किनमेल केन्द्रका लागि परिचित मरुभूमिको सहर।"
+      },
+      {
+        "word": "Venice",
+        "hint": "A city of canals",
+        "wordNe": "भेनिस",
+        "hints": {
+          "easy": "Canals",
+          "medium": "Gondola",
+          "hard": "Lagoon"
+        },
+        "hintsNe": {
+          "easy": "नहर",
+          "medium": "गोन्डोला",
+          "hard": "ताल"
+        },
+        "hintNe": "नहरहरूको सहर",
+        "description": "An Italian city where gondolas travel along canals instead of roads.",
+        "descriptionNe": "सडकको सट्टा नहरमा गोन्डोला चल्ने इटालीको सहर।"
+      },
+      {
+        "word": "Kathmandu",
+        "hint": "Temples in a Himalayan valley",
+        "wordNe": "काठमाडौँ",
+        "hints": {
+          "easy": "Swayambhu",
+          "medium": "Temples",
+          "hard": "Valley"
+        },
+        "hintsNe": {
+          "easy": "स्वयम्भू",
+          "medium": "मन्दिर",
+          "hard": "उपत्यका"
+        },
+        "hintNe": "हिमाली उपत्यकाका मन्दिर",
+        "description": "A capital in a Himalayan valley with Swayambhu and old palace squares.",
+        "descriptionNe": "स्वयम्भू र पुराना दरबार क्षेत्र भएको हिमाली उपत्यकाको राजधानी।"
+      },
+      {
+        "word": "Sydney",
+        "hint": "An opera house by the harbor",
+        "wordNe": "सिड्नी",
+        "hints": {
+          "easy": "Opera",
+          "medium": "Harbor",
+          "hard": "Australia"
+        },
+        "hintsNe": {
+          "easy": "ओपेरा",
+          "medium": "बन्दरगाह",
+          "hard": "अस्ट्रेलिया"
+        },
+        "hintNe": "बन्दरगाहछेउको ओपेरा घर",
+        "description": "An Australian harbor city famous for its sail-shaped opera house.",
+        "descriptionNe": "पालको आकारको ओपेरा घरका लागि चर्चित अस्ट्रेलियाली बन्दरगाह सहर।"
+      },
+      {
+        "word": "Rome",
+        "hint": "Ancient ruins in a modern capital",
+        "wordNe": "रोम",
+        "hints": {
+          "easy": "Colosseum",
+          "medium": "Ruins",
+          "hard": "Empire"
+        },
+        "hintsNe": {
+          "easy": "कोलोसियम",
+          "medium": "भग्नावशेष",
+          "hard": "साम्राज्य"
+        },
+        "hintNe": "आधुनिक राजधानीका पुराना भग्नावशेष",
+        "description": "The Italian capital with the Colosseum and ancient ruins.",
+        "descriptionNe": "कोलोसियम र प्राचीन भग्नावशेष भएको इटालीको राजधानी।"
+      },
+      {
+        "word": "Mumbai",
+        "hint": "The heart of Bollywood",
+        "wordNe": "मुम्बई",
+        "hints": {
+          "easy": "Bollywood",
+          "medium": "Seafront",
+          "hard": "India"
+        },
+        "hintsNe": {
+          "easy": "बलिउड",
+          "medium": "समुद्रतट",
+          "hard": "भारत"
+        },
+        "hintNe": "बलिउडको मुटु",
+        "description": "A busy Indian coastal city known as the home of Bollywood.",
+        "descriptionNe": "बलिउडको घर भनेर चिनिने भारतको व्यस्त समुद्री सहर।"
+      },
+      {
+        "word": "Singapore",
+        "hint": "A garden metropolis near the equator",
+        "wordNe": "सिङ्गापुर",
+        "hints": {
+          "easy": "Merlion",
+          "medium": "Gardens",
+          "hard": "Port"
+        },
+        "hintsNe": {
+          "easy": "मर्लायन",
+          "medium": "बगैँचा",
+          "hard": "बन्दरगाह"
+        },
+        "hintNe": "भूमध्यरेखानजिकको बगैँचा सहर",
+        "description": "An island city-state known for the Merlion and Gardens by the Bay.",
+        "descriptionNe": "मर्लायन र गार्डेन्स बाइ द बेका लागि परिचित टापु सहरराज्य।"
+      },
+      {
+        "word": "Pokhara",
+        "hint": "Lakes beside the Himalayas",
+        "wordNe": "पोखरा",
+        "hints": {
+          "easy": "Phewa",
+          "medium": "Boating",
+          "hard": "Mountains"
+        },
+        "hintsNe": {
+          "easy": "फेवा",
+          "medium": "डुङ्गा",
+          "hard": "हिमाल"
+        },
+        "hintNe": "हिमालछेउका तालहरू",
+        "description": "A Nepali city beside Phewa Lake with views of the Annapurna range.",
+        "descriptionNe": "फेवा तालछेउको अन्नपूर्ण हिमशृङ्खला देखिने नेपाली सहर।"
+      }
+    ],
+    "nameNe": "सहरहरू"
+  },
+  {
+    "id": "nepal",
+    "name": "Nepal",
+    "icon": "mountain",
+    "color": "#F1E1D9",
+    "description": "A little closer to home. 🇳🇵",
+    "words": [
+      {
+        "word": "Mount Everest",
+        "hint": "The highest place on Earth",
+        "wordNe": "सगरमाथा",
+        "hints": {
+          "easy": "Summit",
+          "medium": "Climbing",
+          "hard": "Altitude"
+        },
+        "hintsNe": {
+          "easy": "शिखर",
+          "medium": "आरोहण",
+          "hard": "उचाइ"
+        },
+        "hintNe": "पृथ्वीको सबैभन्दा अग्लो ठाउँ",
+        "description": "The world's highest mountain rises between Nepal and Tibet.",
+        "descriptionNe": "नेपाल र तिब्बतबीच उठेको संसारको सबैभन्दा अग्लो हिमाल।"
+      },
+      {
+        "word": "Dashain",
+        "hint": "Blessings, swings, and family visits",
+        "wordNe": "दसैँ",
+        "hints": {
+          "easy": "Tika",
+          "medium": "Swings",
+          "hard": "Family"
+        },
+        "hintsNe": {
+          "easy": "टीका",
+          "medium": "पिङ",
+          "hard": "परिवार"
+        },
+        "hintNe": "आशीर्वाद, पिङ र पारिवारिक भेटघाट",
+        "description": "A major Nepali festival with tika, jamara, family visits, and bamboo swings.",
+        "descriptionNe": "टीका, जमरा, पारिवारिक भेटघाट र बाँसका पिङ हुने ठूलो नेपाली चाड।"
+      },
+      {
+        "word": "Tihar",
+        "hint": "A festival glowing with lamps",
+        "wordNe": "तिहार",
+        "hints": {
+          "easy": "Diyo",
+          "medium": "Deusi",
+          "hard": "Festival"
+        },
+        "hintsNe": {
+          "easy": "दियो",
+          "medium": "देउसी",
+          "hard": "पर्व"
+        },
+        "hintNe": "दियोले झिलिमिली भएको चाड",
+        "description": "A Nepali festival of lamps, colorful patterns, and blessings between siblings.",
+        "descriptionNe": "दियो, रङ्गोली र दाजुभाइ तथा दिदीबहिनीको आशीर्वादको नेपाली चाड।"
+      },
+      {
+        "word": "Lumbini",
+        "hint": "A birthplace of peace",
+        "wordNe": "लुम्बिनी",
+        "hints": {
+          "easy": "Buddha",
+          "medium": "Birthplace",
+          "hard": "Peace"
+        },
+        "hintsNe": {
+          "easy": "बुद्ध",
+          "medium": "जन्मस्थल",
+          "hard": "शान्ति"
+        },
+        "hintNe": "शान्तिको जन्मस्थल",
+        "description": "A sacred site in Nepal known as the birthplace of the Buddha.",
+        "descriptionNe": "बुद्धको जन्मस्थल भनेर चिनिने नेपालको पवित्र ठाउँ।"
+      },
+      {
+        "word": "Pashupatinath",
+        "hint": "A sacred site beside the Bagmati",
+        "wordNe": "पशुपतिनाथ",
+        "hints": {
+          "easy": "Shiva",
+          "medium": "Bagmati",
+          "hard": "Devotion"
+        },
+        "hintsNe": {
+          "easy": "शिव",
+          "medium": "बागमती",
+          "hard": "भक्ति"
+        },
+        "hintNe": "बागमतीछेउको पवित्र स्थल",
+        "description": "A famous Shiva shrine with golden roofs beside the Bagmati in Kathmandu.",
+        "descriptionNe": "काठमाडौँमा बागमतीछेउ सुनौला छाना भएको शिवको चर्चित मन्दिर।"
+      },
+      {
+        "word": "Rara Lake",
+        "hint": "A remote blue jewel in the west",
+        "wordNe": "रारा ताल",
+        "hints": {
+          "easy": "Mugu",
+          "medium": "Blue",
+          "hard": "Remote"
+        },
+        "hintsNe": {
+          "easy": "मुगु",
+          "medium": "नीलो",
+          "hard": "दुर्गम"
+        },
+        "hintNe": "पश्चिमको दुर्गम नीलो रत्न",
+        "description": "A large blue lake in the remote hills of Mugu in western Nepal.",
+        "descriptionNe": "पश्चिम नेपालको मुगुका दुर्गम पहाडबीच रहेको ठूलो नीलो ताल।"
+      },
+      {
+        "word": "Gundruk",
+        "hint": "A tangy fermented leafy dish",
+        "wordNe": "गुन्द्रुक",
+        "hints": {
+          "easy": "Fermented",
+          "medium": "Leaves",
+          "hard": "Tangy"
+        },
+        "hintsNe": {
+          "easy": "किण्वित",
+          "medium": "साग",
+          "hard": "अमिलो"
+        },
+        "hintNe": "अमिलो किण्वित सागको परिकार",
+        "description": "A tangy Nepali food made by fermenting and drying leafy greens.",
+        "descriptionNe": "सागलाई किण्वित गरेर सुकाई बनाइने अमिलो नेपाली खानेकुरा।"
+      },
+      {
+        "word": "Sel roti",
+        "hint": "A festive ring made from rice",
+        "wordNe": "सेलरोटी",
+        "hints": {
+          "easy": "Ring",
+          "medium": "Rice",
+          "hard": "Festival"
+        },
+        "hintsNe": {
+          "easy": "घेरा",
+          "medium": "चामल",
+          "hard": "पर्व"
+        },
+        "hintNe": "चामलले बनेको चाडपर्वको घेरा",
+        "description": "A sweet ring-shaped bread made from rice batter during festivals.",
+        "descriptionNe": "चाडपर्वमा चामलको घोलबाट बनाइने गुलियो घेराजस्तो रोटी।"
+      },
+      {
+        "word": "Khukuri",
+        "hint": "A curved blade of tradition",
+        "wordNe": "खुकुरी",
+        "hints": {
+          "easy": "Curved",
+          "medium": "Blade",
+          "hard": "Tradition"
+        },
+        "hintsNe": {
+          "easy": "बाङ्गो",
+          "medium": "धार",
+          "hard": "परम्परा"
+        },
+        "hintNe": "परम्पराको घुमाउरो धार",
+        "description": "A traditional Nepali knife with a broad curved blade.",
+        "descriptionNe": "फराकिलो बाङ्गो धार भएको परम्परागत नेपाली चक्कु।"
+      },
+      {
+        "word": "Gurkha",
+        "hint": "A name associated with bravery",
+        "wordNe": "गोर्खाली",
+        "hints": {
+          "easy": "Soldier",
+          "medium": "Bravery",
+          "hard": "Service"
+        },
+        "hintsNe": {
+          "easy": "सैनिक",
+          "medium": "बहादुरी",
+          "hard": "सेवा"
+        },
+        "hintNe": "बहादुरीसँग जोडिएको नाम",
+        "description": "A soldier from Nepal famous around the world for courage.",
+        "descriptionNe": "साहसका लागि संसारभरि चर्चित नेपालका सैनिक।"
+      },
+      {
+        "word": "Janakpur",
+        "hint": "A city tied to Sita’s story",
+        "wordNe": "जनकपुर",
+        "hints": {
+          "easy": "Janaki",
+          "medium": "Mithila",
+          "hard": "Pilgrimage"
+        },
+        "hintsNe": {
+          "easy": "जानकी",
+          "medium": "मिथिला",
+          "hard": "तीर्थ"
+        },
+        "hintNe": "सीताको कथासँग जोडिएको सहर",
+        "description": "A city in the Mithila region famous for its Janaki shrine.",
+        "descriptionNe": "जानकी मन्दिरका लागि प्रसिद्ध मिथिला क्षेत्रको सहर।"
+      },
+      {
+        "word": "Dhaka topi",
+        "hint": "A patterned symbol worn with pride",
+        "wordNe": "ढाकाटोपी",
+        "hints": {
+          "easy": "Pattern",
+          "medium": "Headwear",
+          "hard": "Pride"
+        },
+        "hintsNe": {
+          "easy": "बुट्टा",
+          "medium": "शिरपोश",
+          "hard": "गौरव"
+        },
+        "hintNe": "गर्वका साथ लगाइने बुट्टेदार प्रतीक",
+        "description": "A traditional Nepali cap made from colorful patterned fabric.",
+        "descriptionNe": "रङ्गीन बुट्टेदार कपडाबाट बनाइने परम्परागत नेपाली शिरपोश।"
+      }
+    ],
+    "nameNe": "नेपाल"
+  },
+  {
+    "id": "chitwan",
+    "name": "Chitwan / Gaindakot",
+    "icon": "leaf",
+    "color": "#E5EBD8",
+    "description": "Local legends, local liars.",
+    "words": [
+      {
+        "word": "Maulakalika",
+        "hint": "A hilltop blessing above town",
+        "wordNe": "मौलाकालिका",
+        "hints": {
+          "easy": "Goddess",
+          "medium": "Hilltop",
+          "hard": "Pilgrimage"
+        },
+        "hintsNe": {
+          "easy": "देवी",
+          "medium": "डाँडा",
+          "hard": "तीर्थ"
+        },
+        "hintNe": "सहरमाथिको डाँडाबाट आशीर्वाद",
+        "description": "A hilltop goddess shrine above Gaindakot reached by steps or cable car.",
+        "descriptionNe": "गैँडाकोटमाथि खुड्किला वा केबलकारबाट पुगिने डाँडाको देवी मन्दिर।"
+      },
+      {
+        "word": "Narayani River",
+        "hint": "A wide waterway between two towns",
+        "wordNe": "नारायणी नदी",
+        "hints": {
+          "easy": "Bridge",
+          "medium": "Boats",
+          "hard": "Flow"
+        },
+        "hintsNe": {
+          "easy": "पुल",
+          "medium": "डुङ्गा",
+          "hard": "बहाव"
+        },
+        "hintNe": "दुई सहरबीचको फराकिलो जलमार्ग",
+        "description": "A wide river crossed by the bridge between Narayanghat and Gaindakot.",
+        "descriptionNe": "नारायणगढ र गैँडाकोटबीच पुलले जोडेको फराकिलो जलधारा।"
+      },
+      {
+        "word": "Chitwan National Park",
+        "hint": "A protected home for one-horned wildlife",
+        "wordNe": "चितवन राष्ट्रिय निकुञ्ज",
+        "hints": {
+          "easy": "Rhinos",
+          "medium": "Safari",
+          "hard": "Conservation"
+        },
+        "hintsNe": {
+          "easy": "गैँडा",
+          "medium": "सफारी",
+          "hard": "संरक्षण"
+        },
+        "hintNe": "एकसिङ्गे वन्यजन्तुको संरक्षित घर",
+        "description": "A protected Terai forest known for one-horned rhinos and jungle safaris.",
+        "descriptionNe": "एकसिङ्गे गैँडा र सफारीका लागि परिचित तराईको संरक्षित वन।"
+      },
+      {
+        "word": "Sauraha",
+        "hint": "A gateway to jungle adventures",
+        "wordNe": "सौराहा",
+        "hints": {
+          "easy": "Safari",
+          "medium": "Resorts",
+          "hard": "Jungle"
+        },
+        "hintsNe": {
+          "easy": "सफारी",
+          "medium": "रिसोर्ट",
+          "hard": "जङ्गल"
+        },
+        "hintNe": "जङ्गली साहसिक यात्राको प्रवेशद्वार",
+        "description": "A tourist town beside the Rapti known for jungle lodges and safaris.",
+        "descriptionNe": "राप्तीछेउ जङ्गली रिसोर्ट र सफारीका लागि परिचित पर्यटकीय बस्ती।"
+      },
+      {
+        "word": "Devghat",
+        "hint": "A sacred meeting of rivers",
+        "wordNe": "देवघाट",
+        "hints": {
+          "easy": "Rivers",
+          "medium": "Pilgrims",
+          "hard": "Rituals"
+        },
+        "hintsNe": {
+          "easy": "दोभान",
+          "medium": "तीर्थयात्री",
+          "hard": "अनुष्ठान"
+        },
+        "hintNe": "नदीहरूको पवित्र भेट",
+        "description": "A pilgrimage site where the Kali Gandaki and Trishuli rivers meet.",
+        "descriptionNe": "कालीगण्डकी र त्रिशूली मिसिने तीर्थस्थल।"
+      },
+      {
+        "word": "Narayanghat",
+        "hint": "A busy market beside the water",
+        "wordNe": "नारायणगढ",
+        "hints": {
+          "easy": "Market",
+          "medium": "Bridge",
+          "hard": "Trade"
+        },
+        "hintsNe": {
+          "easy": "बजार",
+          "medium": "पुल",
+          "hard": "व्यापार"
+        },
+        "hintNe": "पानीछेउको व्यस्त बजार",
+        "description": "A busy trading area on the eastern side of the bridge over the Narayani.",
+        "descriptionNe": "नारायणीको पुलको पूर्वतिर पर्ने व्यस्त व्यापारिक क्षेत्र।"
+      },
+      {
+        "word": "Gaindakot",
+        "hint": "A growing town west of the bridge",
+        "wordNe": "गैँडाकोट",
+        "hints": {
+          "easy": "Maulakalika",
+          "medium": "Bridge",
+          "hard": "Town"
+        },
+        "hintsNe": {
+          "easy": "मौलाकालिका",
+          "medium": "पुल",
+          "hard": "नगर"
+        },
+        "hintNe": "पुलको पश्चिममा बढ्दो सहर",
+        "description": "A town west of the Narayani bridge beneath the Maulakalika hill.",
+        "descriptionNe": "नारायणी पुलको पश्चिम र मौलाकालिका डाँडामुनि पर्ने नगर।"
+      },
+      {
+        "word": "Bharatpur",
+        "hint": "A major city in the inner Terai",
+        "wordNe": "भरतपुर",
+        "hints": {
+          "easy": "Hospitals",
+          "medium": "Airport",
+          "hard": "Terai"
+        },
+        "hintsNe": {
+          "easy": "अस्पताल",
+          "medium": "विमानस्थल",
+          "hard": "तराई"
+        },
+        "hintNe": "भित्री तराईको प्रमुख सहर",
+        "description": "A major Chitwan city known for hospitals and an airport.",
+        "descriptionNe": "अस्पताल र विमानस्थलका लागि चिनिने चितवनको प्रमुख सहर।"
+      },
+      {
+        "word": "CG Shashwat Dham",
+        "hint": "A striking spiritual complex at Dumkauli",
+        "wordNe": "सीजी शाश्वतधाम",
+        "hints": {
+          "easy": "Temple",
+          "medium": "Dumkauli",
+          "hard": "Spirituality"
+        },
+        "hintsNe": {
+          "easy": "मन्दिर",
+          "medium": "दुम्कौली",
+          "hard": "आध्यात्मिकता"
+        },
+        "hintNe": "दुम्कौलीको आकर्षक धार्मिक परिसर",
+        "description": "A spiritual complex in Dumkauli with an ornate Shiva shrine.",
+        "descriptionNe": "दुम्कौलीमा कलात्मक शिव मन्दिर भएको धार्मिक परिसर।"
+      },
+      {
+        "word": "Tharu dance",
+        "hint": "A rhythmic celebration of local culture",
+        "wordNe": "थारू नाच",
+        "hints": {
+          "easy": "Sticks",
+          "medium": "Rhythm",
+          "hard": "Heritage"
+        },
+        "hintsNe": {
+          "easy": "लट्ठी",
+          "medium": "लय",
+          "hard": "सम्पदा"
+        },
+        "hintNe": "स्थानीय संस्कृतिको लयबद्ध उत्सव",
+        "description": "A traditional local performance with rhythmic steps and wooden sticks.",
+        "descriptionNe": "लयबद्ध चाल र काठका लट्ठीसहित गरिने स्थानीय परम्परागत प्रस्तुति।"
+      },
+      {
+        "word": "Rhino",
+        "hint": "A one-horned jungle celebrity",
+        "wordNe": "गैँडा",
+        "hints": {
+          "easy": "Horn",
+          "medium": "Armor",
+          "hard": "Grassland"
+        },
+        "hintsNe": {
+          "easy": "सिङ",
+          "medium": "कवच",
+          "hard": "घाँसेमैदान"
+        },
+        "hintNe": "जङ्गलको चर्चित एकसिङ्गे",
+        "description": "A large gray animal with thick skin and a horn on its nose.",
+        "descriptionNe": "बाक्लो छाला र नाकमा सिङ भएको ठूलो खैरो जनावर।"
+      },
+      {
+        "word": "Jalbire waterfall",
+        "hint": "A refreshing cascade near the highway",
+        "wordNe": "जलबिरे झरना",
+        "hints": {
+          "easy": "Cascade",
+          "medium": "Spray",
+          "hard": "Highway"
+        },
+        "hintsNe": {
+          "easy": "धारा",
+          "medium": "छिटा",
+          "hard": "राजमार्ग"
+        },
+        "hintNe": "राजमार्गनजिकको शीतल झरना",
+        "description": "A tall cascade near Mugling where visitors enjoy cool spray and swimming.",
+        "descriptionNe": "मुग्लिननजिक चिसा छिटा र पौडीको आनन्द लिन पुगिने अग्लो जलधारा।"
+      }
+    ],
+    "nameNe": "चितवन / गैँडाकोट"
+  }
+]
